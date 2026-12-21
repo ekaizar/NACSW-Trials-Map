@@ -1,4 +1,4 @@
-const DATA_UPDATED = "December 14, 2026";
+const DATA_UPDATED = "December 21, 2026";
 const TRIALS_DATA = 
 [
   {
@@ -7,8 +7,8 @@ const TRIALS_DATA =
     "Host": "Scent Work Across Texas",
     "TrialTypes": "L1V, L2I, NW1, L2E",
     "EventCount": 4,
-    "Latitude": 30.5615,
-    "Longitude": -97.8232
+    "Latitude": 30.496,
+    "Longitude": -97.799
   },
   {
     "Date": "2024-12-21",
@@ -16,8 +16,8 @@ const TRIALS_DATA =
     "Host": "Right Choice Dog Training, LLC",
     "TrialTypes": "NW2, NW1",
     "EventCount": 2,
-    "Latitude": 33.021,
-    "Longitude": -82.3909
+    "Latitude": 33.0546,
+    "Longitude": -82.4819
   },
   {
     "Date": "2024-12-21",
@@ -25,8 +25,8 @@ const TRIALS_DATA =
     "Host": "Red Huskies",
     "TrialTypes": "ELT-P, ELT-S, NW1",
     "EventCount": 3,
-    "Latitude": 39.3038,
-    "Longitude": -76.8606
+    "Latitude": 39.3248,
+    "Longitude": -76.9284
   },
   {
     "Date": "2024-12-27",
@@ -34,8 +34,8 @@ const TRIALS_DATA =
     "Host": "Red Huskies",
     "TrialTypes": "ELT-P, ELT, ELT-S",
     "EventCount": 3,
-    "Latitude": 39.0117,
-    "Longitude": -76.6327
+    "Latitude": 39.0166,
+    "Longitude": -76.5929
   },
   {
     "Date": "2024-12-28",
@@ -43,8 +43,8 @@ const TRIALS_DATA =
     "Host": "Nose Work Magic",
     "TrialTypes": "L1V, ELT-S, ELT",
     "EventCount": 3,
-    "Latitude": 48.7607,
-    "Longitude": -122.4499
+    "Latitude": 48.7645,
+    "Longitude": -122.4621
   },
   {
     "Date": "2024-12-28",
@@ -52,8 +52,8 @@ const TRIALS_DATA =
     "Host": "Georgia Nosework",
     "TrialTypes": "SMT",
     "EventCount": 1,
-    "Latitude": 34.184,
-    "Longitude": -84.1513
+    "Latitude": 34.1981,
+    "Longitude": -84.0928
   },
   {
     "Date": "2024-12-28",
@@ -61,8 +61,8 @@ const TRIALS_DATA =
     "Host": "Helix Fairweather & Doglandia, LLC",
     "TrialTypes": "ELT",
     "EventCount": 1,
-    "Latitude": 44.9219,
-    "Longitude": -123.0829
+    "Latitude": 44.943,
+    "Longitude": -123.0515
   },
   {
     "Date": "2024-12-28",
@@ -70,8 +70,8 @@ const TRIALS_DATA =
     "Host": "Blockade Runners Flyball",
     "TrialTypes": "NW3, NW2",
     "EventCount": 2,
-    "Latitude": 37.2369,
-    "Longitude": -76.6899
+    "Latitude": 37.3162,
+    "Longitude": -76.7172
   },
   {
     "Date": "2024-12-29",
@@ -79,8 +79,8 @@ const TRIALS_DATA =
     "Host": "Think Pawsitive Dog Training",
     "TrialTypes": "ELT, NW3",
     "EventCount": 2,
-    "Latitude": 43.0382,
-    "Longitude": -88.3032
+    "Latitude": 43.1022,
+    "Longitude": -88.2744
   },
   {
     "Date": "2024-12-31",
@@ -88,8 +88,8 @@ const TRIALS_DATA =
     "Host": "Kudos for Canines, LLC",
     "TrialTypes": "ELT, NW3",
     "EventCount": 2,
-    "Latitude": 39.3662,
-    "Longitude": -88.6295
+    "Latitude": 39.3108,
+    "Longitude": -88.57
   },
   {
     "Date": "2025-01-03",
@@ -97,8 +97,8 @@ const TRIALS_DATA =
     "Host": "Savvy Dog Sports",
     "TrialTypes": "ELT-S, ELT",
     "EventCount": 2,
-    "Latitude": 43.2567,
-    "Longitude": -77.9722
+    "Latitude": 43.2625,
+    "Longitude": -77.934
   },
   {
     "Date": "2025-01-03",
@@ -106,8 +106,8 @@ const TRIALS_DATA =
     "Host": "Red Huskies",
     "TrialTypes": "ELT, ELT-P, ELT-S",
     "EventCount": 3,
-    "Latitude": 39.734,
-    "Longitude": -77.3121
+    "Latitude": 39.719,
+    "Longitude": -77.3445
   },
   {
     "Date": "2025-01-04",
@@ -115,8 +115,8 @@ const TRIALS_DATA =
     "Host": "Linda Buchanan",
     "TrialTypes": "NW2, ELT",
     "EventCount": 2,
-    "Latitude": 33.2961,
-    "Longitude": -117.164
+    "Latitude": 33.2796,
+    "Longitude": -117.2189
   },
   {
     "Date": "2025-01-09",
@@ -124,8 +124,8 @@ const TRIALS_DATA =
     "Host": "Fair Play Labradors",
     "TrialTypes": "ELT-S, NW3, ELT, ELT-P",
     "EventCount": 4,
-    "Latitude": 39.0498,
-    "Longitude": -76.0847
+    "Latitude": 39.0647,
+    "Longitude": -76.1159
   },
   {
     "Date": "2025-01-10",
@@ -133,8 +133,8 @@ const TRIALS_DATA =
     "Host": "Paws Plus Training, LLC",
     "TrialTypes": "NW3, NW1, NW2, ELT",
     "EventCount": 4,
-    "Latitude": 37.5539,
-    "Longitude": -76.412
+    "Latitude": 37.5815,
+    "Longitude": -76.4096
   },
   {
     "Date": "2025-01-11",
@@ -142,8 +142,8 @@ const TRIALS_DATA =
     "Host": "Dog Fun Forever, LLC",
     "TrialTypes": "ELT, ELT-P",
     "EventCount": 2,
-    "Latitude": 36.117,
-    "Longitude": -79.8182
+    "Latitude": 36.054,
+    "Longitude": -79.7596
   },
   {
     "Date": "2025-01-11",
@@ -151,8 +151,8 @@ const TRIALS_DATA =
     "Host": "Hoppin’ in the Hills",
     "TrialTypes": "NW3, ELT",
     "EventCount": 2,
-    "Latitude": 27.8867,
-    "Longitude": -82.2681
+    "Latitude": 27.8166,
+    "Longitude": -82.247
   },
   {
     "Date": "2025-01-13",
@@ -160,8 +160,8 @@ const TRIALS_DATA =
     "Host": "Two Nosey Girls",
     "TrialTypes": "NW3, ELT",
     "EventCount": 2,
-    "Latitude": 37.7256,
-    "Longitude": -120.8779
+    "Latitude": 37.8141,
+    "Longitude": -120.8614
   },
   {
     "Date": "2025-01-18",
@@ -169,8 +169,8 @@ const TRIALS_DATA =
     "Host": "Daphne Melillo",
     "TrialTypes": "NW3",
     "EventCount": 1,
-    "Latitude": 32.8169,
-    "Longitude": -86.6622
+    "Latitude": 32.8491,
+    "Longitude": -86.6634
   },
   {
     "Date": "2025-01-18",
@@ -178,8 +178,8 @@ const TRIALS_DATA =
     "Host": "Wells Creek Dog Training",
     "TrialTypes": "ELT, L1I, NW2",
     "EventCount": 3,
-    "Latitude": 44.1112,
-    "Longitude": -123.3776
+    "Latitude": 44.0496,
+    "Longitude": -123.3571
   },
   {
     "Date": "2025-01-18",
@@ -187,8 +187,8 @@ const TRIALS_DATA =
     "Host": "Shamrock Pot of Gold K9 Scenter",
     "TrialTypes": "ELT-S, L2I, L2C, ELT",
     "EventCount": 4,
-    "Latitude": 40.4946,
-    "Longitude": -74.88
+    "Latitude": 40.5043,
+    "Longitude": -74.8866
   },
   {
     "Date": "2025-01-18",
@@ -196,8 +196,8 @@ const TRIALS_DATA =
     "Host": "Heng Ten K9 Training",
     "TrialTypes": "NW3, NW1, NW2",
     "EventCount": 3,
-    "Latitude": 30.6123,
-    "Longitude": -98.305
+    "Latitude": 30.5809,
+    "Longitude": -98.2703
   },
   {
     "Date": "2025-01-18",
@@ -205,8 +205,8 @@ const TRIALS_DATA =
     "Host": "River Poodles Training, LLC",
     "TrialTypes": "NW3, ELT",
     "EventCount": 2,
-    "Latitude": 29.7291,
-    "Longitude": -82.0604
+    "Latitude": 29.6666,
+    "Longitude": -82.0495
   },
   {
     "Date": "2025-01-18",
@@ -214,8 +214,8 @@ const TRIALS_DATA =
     "Host": "For the Love of Dogs NY, LLC",
     "TrialTypes": "NW2, NW3, ELT-S",
     "EventCount": 3,
-    "Latitude": 40.903,
-    "Longitude": -73.7536
+    "Latitude": 40.8772,
+    "Longitude": -73.8218
   },
   {
     "Date": "2025-01-18",
@@ -223,8 +223,8 @@ const TRIALS_DATA =
     "Host": "Agile Paws Dog Sports",
     "TrialTypes": "ELT, NW2",
     "EventCount": 2,
-    "Latitude": 34.0689,
-    "Longitude": -117.2017
+    "Latitude": 34.0458,
+    "Longitude": -117.1919
   },
   {
     "Date": "2025-01-18",
@@ -232,8 +232,8 @@ const TRIALS_DATA =
     "Host": "Helix Fairweather & Doglandia, LLC",
     "TrialTypes": "NW3, NW1, NW2",
     "EventCount": 3,
-    "Latitude": 45.0566,
-    "Longitude": -123.3541
+    "Latitude": 45.0542,
+    "Longitude": -123.364
   },
   {
     "Date": "2025-01-25",
@@ -241,8 +241,8 @@ const TRIALS_DATA =
     "Host": "Right Choice Dog Training, LLC",
     "TrialTypes": "ELT",
     "EventCount": 1,
-    "Latitude": 34.1413,
-    "Longitude": -83.1991
+    "Latitude": 34.1039,
+    "Longitude": -83.2452
   },
   {
     "Date": "2025-01-25",
@@ -250,8 +250,8 @@ const TRIALS_DATA =
     "Host": "The Doggie Spot, LLC",
     "TrialTypes": "NW3, NW1, NW2",
     "EventCount": 3,
-    "Latitude": 35.2474,
-    "Longitude": -96.8942
+    "Latitude": 35.258,
+    "Longitude": -96.977
   },
   {
     "Date": "2025-01-31",
@@ -259,8 +259,8 @@ const TRIALS_DATA =
     "Host": "Anita Cheesman and Jessica Koester",
     "TrialTypes": "ELT-S, NW3",
     "EventCount": 2,
-    "Latitude": 33.2127,
-    "Longitude": -117.2235
+    "Latitude": 33.2219,
+    "Longitude": -117.2337
   },
   {
     "Date": "2025-02-01",
@@ -268,8 +268,8 @@ const TRIALS_DATA =
     "Host": "Scentwork.org",
     "TrialTypes": "NW3, ELT",
     "EventCount": 2,
-    "Latitude": 34.244,
-    "Longitude": -118.5795
+    "Latitude": 34.2007,
+    "Longitude": -118.5333
   },
   {
     "Date": "2025-02-08",
@@ -277,8 +277,8 @@ const TRIALS_DATA =
     "Host": "Dogs Have Amazing Noses LLC",
     "TrialTypes": "ELT, NW1",
     "EventCount": 2,
-    "Latitude": 35.8472,
-    "Longitude": -86.3609
+    "Latitude": 35.8635,
+    "Longitude": -86.3447
   },
   {
     "Date": "2025-02-08",
@@ -286,8 +286,8 @@ const TRIALS_DATA =
     "Host": "Kiddy Christie",
     "TrialTypes": "NW3, L1C, NW1",
     "EventCount": 3,
-    "Latitude": 44.0196,
-    "Longitude": -123.3535
+    "Latitude": 44.0274,
+    "Longitude": -123.3207
   },
   {
     "Date": "2025-02-14",
@@ -295,8 +295,8 @@ const TRIALS_DATA =
     "Host": "The Sniffing Hound",
     "TrialTypes": "ELT, NW3",
     "EventCount": 2,
-    "Latitude": 40.0976,
-    "Longitude": -75.9365
+    "Latitude": 40.0946,
+    "Longitude": -75.8858
   },
   {
     "Date": "2025-02-15",
@@ -304,8 +304,8 @@ const TRIALS_DATA =
     "Host": "Nose Work Magic",
     "TrialTypes": "NW1, NW2",
     "EventCount": 2,
-    "Latitude": 48.7688,
-    "Longitude": -122.4468
+    "Latitude": 48.706,
+    "Longitude": -122.4602
   },
   {
     "Date": "2025-02-15",
@@ -313,8 +313,8 @@ const TRIALS_DATA =
     "Host": "Shamrock Pot of Gold K9 Scenter",
     "TrialTypes": "NW3, NW1, NW2",
     "EventCount": 3,
-    "Latitude": 40.5111,
-    "Longitude": -74.8235
+    "Latitude": 40.5147,
+    "Longitude": -74.845
   },
   {
     "Date": "2025-02-15",
@@ -322,8 +322,8 @@ const TRIALS_DATA =
     "Host": "Rotts-n-Notts Nosework, LLC",
     "TrialTypes": "ELT, NW3",
     "EventCount": 2,
-    "Latitude": 40.0763,
-    "Longitude": -74.257
+    "Latitude": 40.1034,
+    "Longitude": -74.2522
   },
   {
     "Date": "2025-02-15",
@@ -331,8 +331,8 @@ const TRIALS_DATA =
     "Host": "Red Huskies",
     "TrialTypes": "L3C, L1I, NW2",
     "EventCount": 3,
-    "Latitude": 39.4068,
-    "Longitude": -76.6321
+    "Latitude": 39.4711,
+    "Longitude": -76.6186
   },
   {
     "Date": "2025-02-15",
@@ -340,8 +340,8 @@ const TRIALS_DATA =
     "Host": "Sniff Sniff Hooray",
     "TrialTypes": "NW1, NW2",
     "EventCount": 2,
-    "Latitude": 39.9421,
-    "Longitude": -74.8122
+    "Latitude": 39.8823,
+    "Longitude": -74.8475
   },
   {
     "Date": "2025-02-15",
@@ -349,8 +349,8 @@ const TRIALS_DATA =
     "Host": "Two Nosey Girls",
     "TrialTypes": "NW3, ELT",
     "EventCount": 2,
-    "Latitude": 37.66,
-    "Longitude": -120.9997
+    "Latitude": 37.6422,
+    "Longitude": -121.0167
   },
   {
     "Date": "2025-02-15",
@@ -358,8 +358,8 @@ const TRIALS_DATA =
     "Host": "For the Love of Dogs NY, LLC",
     "TrialTypes": "L1I, L2C, NW3",
     "EventCount": 3,
-    "Latitude": 40.9859,
-    "Longitude": -73.7139
+    "Latitude": 40.9887,
+    "Longitude": -73.7184
   },
   {
     "Date": "2025-02-15",
@@ -367,8 +367,8 @@ const TRIALS_DATA =
     "Host": "Whole Dog Institute, LLC",
     "TrialTypes": "NW3, NW1",
     "EventCount": 2,
-    "Latitude": 35.6652,
-    "Longitude": -77.9568
+    "Latitude": 35.6825,
+    "Longitude": -77.8685
   },
   {
     "Date": "2025-02-16",
@@ -376,8 +376,8 @@ const TRIALS_DATA =
     "Host": "Agile Paws Dog Sports",
     "TrialTypes": "ELT, ELT-S",
     "EventCount": 2,
-    "Latitude": 34.0116,
-    "Longitude": -117.7399
+    "Latitude": 34.0134,
+    "Longitude": -117.7079
   },
   {
     "Date": "2025-02-22",
@@ -385,8 +385,8 @@ const TRIALS_DATA =
     "Host": "The Can Do K9, LLC",
     "TrialTypes": "NW1, NW3",
     "EventCount": 2,
-    "Latitude": 35.1008,
-    "Longitude": -106.647
+    "Latitude": 35.0784,
+    "Longitude": -106.6315
   },
   {
     "Date": "2025-02-23",
@@ -394,8 +394,8 @@ const TRIALS_DATA =
     "Host": "Patience Unlimited Professional Dog Training",
     "TrialTypes": "NW3, ELT-S, NW2",
     "EventCount": 3,
-    "Latitude": 31.9617,
-    "Longitude": -110.3406
+    "Latitude": 31.9659,
+    "Longitude": -110.2705
   },
   {
     "Date": "2025-02-24",
@@ -403,8 +403,8 @@ const TRIALS_DATA =
     "Host": "Gentle Touch Pet Training",
     "TrialTypes": "NW3, L2V, L1V",
     "EventCount": 3,
-    "Latitude": 35.6182,
-    "Longitude": -120.6937
+    "Latitude": 35.6377,
+    "Longitude": -120.696
   },
   {
     "Date": "2025-02-28",
@@ -412,8 +412,8 @@ const TRIALS_DATA =
     "Host": "Marin Humane",
     "TrialTypes": "L1C, ELT-S, ELT",
     "EventCount": 3,
-    "Latitude": 37.9849,
-    "Longitude": -122.5679
+    "Latitude": 38.0079,
+    "Longitude": -122.5015
   },
   {
     "Date": "2025-03-01",
@@ -421,8 +421,8 @@ const TRIALS_DATA =
     "Host": "Shamrock Pot of Gold K9 Scenter",
     "TrialTypes": "NW3, ELT",
     "EventCount": 2,
-    "Latitude": 41.1299,
-    "Longitude": -74.7444
+    "Latitude": 41.1745,
+    "Longitude": -74.7574
   },
   {
     "Date": "2025-03-01",
@@ -430,8 +430,8 @@ const TRIALS_DATA =
     "Host": "River Poodles Training, LLC",
     "TrialTypes": "NW3, ELT-P",
     "EventCount": 2,
-    "Latitude": 29.7597,
-    "Longitude": -82.0176
+    "Latitude": 29.7443,
+    "Longitude": -82.0576
   },
   {
     "Date": "2025-03-01",
@@ -439,8 +439,8 @@ const TRIALS_DATA =
     "Host": "About Face K9 Academy and Let's Talk Dogs, LLC",
     "TrialTypes": "NW3, L1C, L1I",
     "EventCount": 3,
-    "Latitude": 46.8718,
-    "Longitude": -123.2156
+    "Latitude": 46.8126,
+    "Longitude": -123.2153
   },
   {
     "Date": "2025-03-01",
@@ -448,8 +448,8 @@ const TRIALS_DATA =
     "Host": "Nose-It-All, LLC",
     "TrialTypes": "ELT-S, NW2, ELT",
     "EventCount": 3,
-    "Latitude": 38.6186,
-    "Longitude": -77.0042
+    "Latitude": 38.5543,
+    "Longitude": -77.0236
   },
   {
     "Date": "2025-03-01",
@@ -457,8 +457,8 @@ const TRIALS_DATA =
     "Host": "Pink Biscuit K9s",
     "TrialTypes": "NW3, NW1, NW2",
     "EventCount": 3,
-    "Latitude": 34.3215,
-    "Longitude": -119.087
+    "Latitude": 34.3204,
+    "Longitude": -119.0881
   },
   {
     "Date": "2025-03-01",
@@ -466,8 +466,8 @@ const TRIALS_DATA =
     "Host": "Steel City Nosework, LLC",
     "TrialTypes": "ELT, NW3",
     "EventCount": 2,
-    "Latitude": 40.2326,
-    "Longitude": -79.6099
+    "Latitude": 40.2329,
+    "Longitude": -79.5955
   },
   {
     "Date": "2025-03-02",
@@ -475,8 +475,8 @@ const TRIALS_DATA =
     "Host": "The Doggie Spot, LLC",
     "TrialTypes": "NW3, NW2",
     "EventCount": 2,
-    "Latitude": 35.2905,
-    "Longitude": -96.9384
+    "Latitude": 35.3145,
+    "Longitude": -96.9457
   },
   {
     "Date": "2025-03-07",
@@ -484,8 +484,8 @@ const TRIALS_DATA =
     "Host": "For Your K9",
     "TrialTypes": "L1C, L2C, L1I, L2I",
     "EventCount": 4,
-    "Latitude": 41.9904,
-    "Longitude": -88.283
+    "Latitude": 42.0359,
+    "Longitude": -88.3267
   },
   {
     "Date": "2025-03-07",
@@ -493,8 +493,8 @@ const TRIALS_DATA =
     "Host": "Patricia Grassey",
     "TrialTypes": "NW3, ELT, ELT-S, L1I",
     "EventCount": 4,
-    "Latitude": 40.1764,
-    "Longitude": -75.5467
+    "Latitude": 40.1603,
+    "Longitude": -75.5608
   },
   {
     "Date": "2025-03-07",
@@ -502,8 +502,8 @@ const TRIALS_DATA =
     "Host": "K9 Nose Adventures, LLC",
     "TrialTypes": "ELT, NW1, NW2, L1C, L1I",
     "EventCount": 5,
-    "Latitude": 36.2369,
-    "Longitude": -79.9619
+    "Latitude": 36.2793,
+    "Longitude": -79.9324
   },
   {
     "Date": "2025-03-08",
@@ -511,8 +511,8 @@ const TRIALS_DATA =
     "Host": "Paws Plus Training, LLC",
     "TrialTypes": "ELT, ELT-P",
     "EventCount": 2,
-    "Latitude": 37.3478,
-    "Longitude": -78.4014
+    "Latitude": 37.2872,
+    "Longitude": -78.3475
   },
   {
     "Date": "2025-03-08",
@@ -520,8 +520,8 @@ const TRIALS_DATA =
     "Host": "Beyond Elevation K9 Training",
     "TrialTypes": "NW1, NW2, ELT",
     "EventCount": 3,
-    "Latitude": 40.592,
-    "Longitude": -105.0365
+    "Latitude": 40.5581,
+    "Longitude": -105.1059
   },
   {
     "Date": "2025-03-08",
@@ -529,8 +529,8 @@ const TRIALS_DATA =
     "Host": "Bay State Sniffers",
     "TrialTypes": "L1C, ELT-S, L1I, L3I",
     "EventCount": 4,
-    "Latitude": 42.0794,
-    "Longitude": -71.267
+    "Latitude": 42.0677,
+    "Longitude": -71.2412
   },
   {
     "Date": "2025-03-08",
@@ -538,8 +538,8 @@ const TRIALS_DATA =
     "Host": "Southeast Scent Work Alliance, LLC",
     "TrialTypes": "ELT, NW2",
     "EventCount": 2,
-    "Latitude": 34.2075,
-    "Longitude": -85.1493
+    "Latitude": 34.2863,
+    "Longitude": -85.1656
   },
   {
     "Date": "2025-03-08",
@@ -547,8 +547,8 @@ const TRIALS_DATA =
     "Host": "KBP Dog Training",
     "TrialTypes": "NW3, ELT",
     "EventCount": 2,
-    "Latitude": 41.3595,
-    "Longitude": -94.0082
+    "Latitude": 41.3744,
+    "Longitude": -93.9953
   },
   {
     "Date": "2025-03-10",
@@ -556,8 +556,8 @@ const TRIALS_DATA =
     "Host": "Linda Buchanan",
     "TrialTypes": "ELT, ELT-P",
     "EventCount": 2,
-    "Latitude": 34.0297,
-    "Longitude": -117.4183
+    "Latitude": 33.9669,
+    "Longitude": -117.3329
   },
   {
     "Date": "2025-03-14",
@@ -565,8 +565,8 @@ const TRIALS_DATA =
     "Host": "Successful Sniffer",
     "TrialTypes": "NW3, ELT-S, NW1, NW2",
     "EventCount": 4,
-    "Latitude": 33.4637,
-    "Longitude": -112.0727
+    "Latitude": 33.4167,
+    "Longitude": -112.0408
   },
   {
     "Date": "2025-03-14",
@@ -574,8 +574,8 @@ const TRIALS_DATA =
     "Host": "Oriole Dog Training Club",
     "TrialTypes": "NW3, L2I, NW2",
     "EventCount": 3,
-    "Latitude": 39.54,
-    "Longitude": -76.648
+    "Latitude": 39.491,
+    "Longitude": -76.6476
   },
   {
     "Date": "2025-03-15",
@@ -583,8 +583,8 @@ const TRIALS_DATA =
     "Host": "Nose Work Magic",
     "TrialTypes": "ELT, ELT-P",
     "EventCount": 2,
-    "Latitude": 48.9773,
-    "Longitude": -122.7528
+    "Latitude": 49.0012,
+    "Longitude": -122.7314
   },
   {
     "Date": "2025-03-15",
@@ -592,8 +592,8 @@ const TRIALS_DATA =
     "Host": "Shamrock Pot of Gold K9 Scenter",
     "TrialTypes": "NW3, ELT",
     "EventCount": 2,
-    "Latitude": 41.237,
-    "Longitude": -74.0273
+    "Latitude": 41.2005,
+    "Longitude": -74.057
   },
   {
     "Date": "2025-03-15",
@@ -601,8 +601,8 @@ const TRIALS_DATA =
     "Host": "Georgia Nosework",
     "TrialTypes": "NW1, NW2",
     "EventCount": 2,
-    "Latitude": 34.2838,
-    "Longitude": -83.841
+    "Latitude": 34.286,
+    "Longitude": -83.8525
   },
   {
     "Date": "2025-03-15",
@@ -610,8 +610,8 @@ const TRIALS_DATA =
     "Host": "Northwest K9 Sniffers",
     "TrialTypes": "ELT-S, L1V, L1I",
     "EventCount": 3,
-    "Latitude": 47.4261,
-    "Longitude": -122.2534
+    "Latitude": 47.3977,
+    "Longitude": -122.2761
   },
   {
     "Date": "2025-03-15",
@@ -619,8 +619,8 @@ const TRIALS_DATA =
     "Host": "Scent Work Across Texas",
     "TrialTypes": "ELT-S, NW2, L1C, L1E",
     "EventCount": 4,
-    "Latitude": 30.4344,
-    "Longitude": -97.6357
+    "Latitude": 30.405,
+    "Longitude": -97.5888
   },
   {
     "Date": "2025-03-15",
@@ -628,8 +628,8 @@ const TRIALS_DATA =
     "Host": "Canny K9 Companions LLC",
     "TrialTypes": "NW3, ELT",
     "EventCount": 2,
-    "Latitude": 37.3601,
-    "Longitude": -79.6268
+    "Latitude": 37.3828,
+    "Longitude": -79.5733
   },
   {
     "Date": "2025-03-15",
@@ -637,8 +637,8 @@ const TRIALS_DATA =
     "Host": "Red Huskies",
     "TrialTypes": "NW3, ELT",
     "EventCount": 2,
-    "Latitude": 39.6063,
-    "Longitude": -76.9546
+    "Latitude": 39.5848,
+    "Longitude": -76.9755
   },
   {
     "Date": "2025-03-17",
@@ -646,8 +646,8 @@ const TRIALS_DATA =
     "Host": "CalCoastal Dog Owners Group",
     "TrialTypes": "NW2, NW1",
     "EventCount": 2,
-    "Latitude": 37.0437,
-    "Longitude": -121.8293
+    "Latitude": 37.045,
+    "Longitude": -121.7779
   },
   {
     "Date": "2025-03-22",
@@ -655,8 +655,8 @@ const TRIALS_DATA =
     "Host": "My Dog Smells LLC",
     "TrialTypes": "SMT",
     "EventCount": 1,
-    "Latitude": 43.026,
-    "Longitude": -74.3947
+    "Latitude": 43.0046,
+    "Longitude": -74.3531
   },
   {
     "Date": "2025-03-22",
@@ -664,8 +664,8 @@ const TRIALS_DATA =
     "Host": "Loving Paws Dog Training LLC",
     "TrialTypes": "ELT",
     "EventCount": 1,
-    "Latitude": 42.5612,
-    "Longitude": -88.133
+    "Latitude": 42.5765,
+    "Longitude": -88.0794
   },
   {
     "Date": "2025-03-22",
@@ -673,8 +673,8 @@ const TRIALS_DATA =
     "Host": "Dogs Have Amazing Noses LLC",
     "TrialTypes": "NW3, NW2",
     "EventCount": 2,
-    "Latitude": 35.5261,
-    "Longitude": -86.4961
+    "Latitude": 35.4531,
+    "Longitude": -86.4491
   },
   {
     "Date": "2025-03-22",
@@ -682,8 +682,8 @@ const TRIALS_DATA =
     "Host": "Hoppin’ in the Hills",
     "TrialTypes": "NW3, ELT",
     "EventCount": 2,
-    "Latitude": 27.9662,
-    "Longitude": -82.4453
+    "Latitude": 27.9389,
+    "Longitude": -82.5036
   },
   {
     "Date": "2025-03-22",
@@ -691,8 +691,8 @@ const TRIALS_DATA =
     "Host": "Paws Plus Training, LLC",
     "TrialTypes": "NW3, NW1, NW2",
     "EventCount": 3,
-    "Latitude": 36.9331,
-    "Longitude": -76.9491
+    "Latitude": 36.9431,
+    "Longitude": -76.956
   },
   {
     "Date": "2025-03-23",
@@ -700,8 +700,8 @@ const TRIALS_DATA =
     "Host": "Two Paws Up Dog Training, LLC",
     "TrialTypes": "NW1, NW2",
     "EventCount": 2,
-    "Latitude": 44.0393,
-    "Longitude": -103.2679
+    "Latitude": 44.0654,
+    "Longitude": -103.2177
   },
   {
     "Date": "2025-03-23",
@@ -709,8 +709,8 @@ const TRIALS_DATA =
     "Host": "Agile Paws Dog Sports",
     "TrialTypes": "NW1",
     "EventCount": 1,
-    "Latitude": 34.0604,
-    "Longitude": -117.6785
+    "Latitude": 34.1305,
+    "Longitude": -117.6233
   },
   {
     "Date": "2025-03-28",
@@ -718,8 +718,8 @@ const TRIALS_DATA =
     "Host": "For the Love of Dogs NY, LLC",
     "TrialTypes": "ELT, NW3",
     "EventCount": 2,
-    "Latitude": 40.9682,
-    "Longitude": -73.8512
+    "Latitude": 40.9704,
+    "Longitude": -73.9168
   },
   {
     "Date": "2025-03-28",
@@ -727,8 +727,8 @@ const TRIALS_DATA =
     "Host": "Every Dog Nosework",
     "TrialTypes": "SMT, ELT-S, L2I",
     "EventCount": 3,
-    "Latitude": 42.9818,
-    "Longitude": -83.68
+    "Latitude": 42.9809,
+    "Longitude": -83.6702
   },
   {
     "Date": "2025-03-28",
@@ -736,8 +736,8 @@ const TRIALS_DATA =
     "Host": "Red Huskies",
     "TrialTypes": "ELT-P, ELT, ELT-S",
     "EventCount": 3,
-    "Latitude": 39.3915,
-    "Longitude": -77.4287
+    "Latitude": 39.4535,
+    "Longitude": -77.3794
   },
   {
     "Date": "2025-03-28",
@@ -745,8 +745,8 @@ const TRIALS_DATA =
     "Host": "Mountain Dogs, LLC",
     "TrialTypes": "NW3, L1C, NW2, NW1",
     "EventCount": 4,
-    "Latitude": 39.0554,
-    "Longitude": -108.5697
+    "Latitude": 39.1022,
+    "Longitude": -108.5565
   },
   {
     "Date": "2025-03-28",
@@ -754,8 +754,8 @@ const TRIALS_DATA =
     "Host": "Kristina Leipzig, Doglandia LLC and Carol Forsberg",
     "TrialTypes": "ELT-S",
     "EventCount": 1,
-    "Latitude": 44.96,
-    "Longitude": -123.0235
+    "Latitude": 44.9444,
+    "Longitude": -123.0296
   },
   {
     "Date": "2025-03-28",
@@ -763,8 +763,8 @@ const TRIALS_DATA =
     "Host": "Hoppin’ in the Hills",
     "TrialTypes": "NW1, NW2",
     "EventCount": 2,
-    "Latitude": 28.4143,
-    "Longitude": -82.5721
+    "Latitude": 28.4037,
+    "Longitude": -82.5249
   },
   {
     "Date": "2025-03-29",
@@ -772,8 +772,8 @@ const TRIALS_DATA =
     "Host": "George and Shannon Carpenter",
     "TrialTypes": "ELT, NW3",
     "EventCount": 2,
-    "Latitude": 42.513,
-    "Longitude": -88.9087
+    "Latitude": 42.5277,
+    "Longitude": -88.8611
   },
   {
     "Date": "2025-03-29",
@@ -781,8 +781,8 @@ const TRIALS_DATA =
     "Host": "Sniff Sniff Hooray",
     "TrialTypes": "NW2, ELT",
     "EventCount": 2,
-    "Latitude": 40.3589,
-    "Longitude": -75.6285
+    "Latitude": 40.3478,
+    "Longitude": -75.6045
   },
   {
     "Date": "2025-03-29",
@@ -790,8 +790,8 @@ const TRIALS_DATA =
     "Host": "All Fur Fun",
     "TrialTypes": "ELT-P, NW3",
     "EventCount": 2,
-    "Latitude": 34.4316,
-    "Longitude": -119.7925
+    "Latitude": 34.4217,
+    "Longitude": -119.8501
   },
   {
     "Date": "2025-03-29",
@@ -799,8 +799,8 @@ const TRIALS_DATA =
     "Host": "The Sniffing Hound",
     "TrialTypes": "ELT-S, ELT",
     "EventCount": 2,
-    "Latitude": 39.8232,
-    "Longitude": -75.7401
+    "Latitude": 39.8357,
+    "Longitude": -75.7564
   },
   {
     "Date": "2025-03-29",
@@ -808,8 +808,8 @@ const TRIALS_DATA =
     "Host": "Kudos for Canines",
     "TrialTypes": "NW3, L1C, L2I",
     "EventCount": 3,
-    "Latitude": 42.4514,
-    "Longitude": -88.8016
+    "Latitude": 42.4947,
+    "Longitude": -88.7252
   },
   {
     "Date": "2025-03-29",
@@ -817,8 +817,8 @@ const TRIALS_DATA =
     "Host": "Brookside Pet Training Studio for Dogs",
     "TrialTypes": "NW1, NW2",
     "EventCount": 2,
-    "Latitude": 38.9051,
-    "Longitude": -94.787
+    "Latitude": 38.9266,
+    "Longitude": -94.7701
   },
   {
     "Date": "2025-03-30",
@@ -826,8 +826,8 @@ const TRIALS_DATA =
     "Host": "Lucky Dog Events",
     "TrialTypes": "L2V, NW2, NW3",
     "EventCount": 3,
-    "Latitude": 41.9519,
-    "Longitude": -72.6176
+    "Latitude": 41.9552,
+    "Longitude": -72.569
   },
   {
     "Date": "2025-04-03",
@@ -835,8 +835,8 @@ const TRIALS_DATA =
     "Host": "Georgia Nosework",
     "TrialTypes": "NW3",
     "EventCount": 1,
-    "Latitude": 34.0873,
-    "Longitude": -84.2576
+    "Latitude": 34.0481,
+    "Longitude": -84.2625
   },
   {
     "Date": "2025-04-04",
@@ -844,8 +844,8 @@ const TRIALS_DATA =
     "Host": "Fair Play Labradors",
     "TrialTypes": "SMT, L1V, L2V",
     "EventCount": 3,
-    "Latitude": 38.7843,
-    "Longitude": -76.1207
+    "Latitude": 38.7299,
+    "Longitude": -76.0338
   },
   {
     "Date": "2025-04-05",
@@ -853,8 +853,8 @@ const TRIALS_DATA =
     "Host": "Common Scents K9 Scent Work Club of Elgin",
     "TrialTypes": "NW2, NW3",
     "EventCount": 2,
-    "Latitude": 42.1289,
-    "Longitude": -88.7233
+    "Latitude": 42.0949,
+    "Longitude": -88.6629
   },
   {
     "Date": "2025-04-05",
@@ -862,8 +862,8 @@ const TRIALS_DATA =
     "Host": "Steel City Nosework, LLC",
     "TrialTypes": "ELT, ELT-S, NW2",
     "EventCount": 3,
-    "Latitude": 40.833,
-    "Longitude": -79.473
+    "Latitude": 40.8109,
+    "Longitude": -79.5024
   },
   {
     "Date": "2025-04-05",
@@ -871,8 +871,8 @@ const TRIALS_DATA =
     "Host": "Nose Work Magic",
     "TrialTypes": "NW3",
     "EventCount": 1,
-    "Latitude": 48.947,
-    "Longitude": -122.1468
+    "Latitude": 48.9007,
+    "Longitude": -122.1097
   },
   {
     "Date": "2025-04-05",
@@ -880,8 +880,8 @@ const TRIALS_DATA =
     "Host": "Do Over Dog Training",
     "TrialTypes": "ELT-S, L2C, L3E",
     "EventCount": 3,
-    "Latitude": 42.6684,
-    "Longitude": -78.3693
+    "Latitude": 42.7143,
+    "Longitude": -78.3718
   },
   {
     "Date": "2025-04-05",
@@ -889,8 +889,8 @@ const TRIALS_DATA =
     "Host": "Pink Biscuit K9s",
     "TrialTypes": "ELT, ELT-S, NW1",
     "EventCount": 3,
-    "Latitude": 34.273,
-    "Longitude": -119.0235
+    "Latitude": 34.2541,
+    "Longitude": -118.9476
   },
   {
     "Date": "2025-04-05",
@@ -898,8 +898,8 @@ const TRIALS_DATA =
     "Host": "Patience Unlimited Professional Dog Training",
     "TrialTypes": "NW3, ELT",
     "EventCount": 2,
-    "Latitude": 32.2231,
-    "Longitude": -110.9834
+    "Latitude": 32.2715,
+    "Longitude": -111.0139
   },
   {
     "Date": "2025-04-05",
@@ -907,8 +907,8 @@ const TRIALS_DATA =
     "Host": "Northwest Obedience Club Inc.",
     "TrialTypes": "ELT, NW3",
     "EventCount": 2,
-    "Latitude": 42.351,
-    "Longitude": -88.4041
+    "Latitude": 42.3183,
+    "Longitude": -88.4657
   },
   {
     "Date": "2025-04-11",
@@ -916,8 +916,8 @@ const TRIALS_DATA =
     "Host": "Sarah Becker, Sea Change Canine LLC & Carol Forsberg",
     "TrialTypes": "NW2, NW1",
     "EventCount": 2,
-    "Latitude": 48.0921,
-    "Longitude": -123.0893
+    "Latitude": 48.0554,
+    "Longitude": -123.0669
   },
   {
     "Date": "2025-04-12",
@@ -925,8 +925,8 @@ const TRIALS_DATA =
     "Host": "Northwest K9 Sniffers",
     "TrialTypes": "NW3, L1C, L1E",
     "EventCount": 3,
-    "Latitude": 47.3518,
-    "Longitude": -122.2655
+    "Latitude": 47.2768,
+    "Longitude": -122.1899
   },
   {
     "Date": "2025-04-12",
@@ -934,8 +934,8 @@ const TRIALS_DATA =
     "Host": "KBP Dog Training",
     "TrialTypes": "ELT, NW2",
     "EventCount": 2,
-    "Latitude": 42.0372,
-    "Longitude": -93.9751
+    "Latitude": 41.9782,
+    "Longitude": -93.9356
   },
   {
     "Date": "2025-04-12",
@@ -943,8 +943,8 @@ const TRIALS_DATA =
     "Host": "Barns And Noses, LLC",
     "TrialTypes": "ELT, ELT-S, NW1",
     "EventCount": 3,
-    "Latitude": 41.4634,
-    "Longitude": -81.1694
+    "Latitude": 41.458,
+    "Longitude": -81.1104
   },
   {
     "Date": "2025-04-12",
@@ -952,8 +952,8 @@ const TRIALS_DATA =
     "Host": "Nose-It-All, LLC",
     "TrialTypes": "ELT, ELT-S, L2E",
     "EventCount": 3,
-    "Latitude": 40.2289,
-    "Longitude": -77.1616
+    "Latitude": 40.2348,
+    "Longitude": -77.2324
   },
   {
     "Date": "2025-04-12",
@@ -961,8 +961,8 @@ const TRIALS_DATA =
     "Host": "Mountain Dogs, LLC",
     "TrialTypes": "ELT, NW3, ELT-S, NW2",
     "EventCount": 4,
-    "Latitude": 41.2785,
-    "Longitude": -105.6256
+    "Latitude": 41.2943,
+    "Longitude": -105.6059
   },
   {
     "Date": "2025-04-12",
@@ -970,8 +970,8 @@ const TRIALS_DATA =
     "Host": "Indiana Scentwork",
     "TrialTypes": "NW3, ELT-S, NW2",
     "EventCount": 3,
-    "Latitude": 41.67,
-    "Longitude": -86.9233
+    "Latitude": 41.7158,
+    "Longitude": -86.8611
   },
   {
     "Date": "2025-04-12",
@@ -979,8 +979,8 @@ const TRIALS_DATA =
     "Host": "For the Love of Dogs NY, LLC",
     "TrialTypes": "NW1, NW2",
     "EventCount": 2,
-    "Latitude": 41.2866,
-    "Longitude": -73.9199
+    "Latitude": 41.3164,
+    "Longitude": -73.9332
   },
   {
     "Date": "2025-04-12",
@@ -988,8 +988,8 @@ const TRIALS_DATA =
     "Host": "Top Notch Dogs, LLC",
     "TrialTypes": "ELT, L1C, L2C",
     "EventCount": 3,
-    "Latitude": 41.8904,
-    "Longitude": -73.9427
+    "Latitude": 41.9259,
+    "Longitude": -73.8657
   },
   {
     "Date": "2025-04-12",
@@ -997,8 +997,8 @@ const TRIALS_DATA =
     "Host": "River Poodles Training, LLC",
     "TrialTypes": "ELT, NW3",
     "EventCount": 2,
-    "Latitude": 29.9335,
-    "Longitude": -82.0979
+    "Latitude": 29.9679,
+    "Longitude": -82.0698
   },
   {
     "Date": "2025-04-14",
@@ -1006,8 +1006,8 @@ const TRIALS_DATA =
     "Host": "Two Nosey Girls",
     "TrialTypes": "L2E, L3E, ELT",
     "EventCount": 3,
-    "Latitude": 38.5762,
-    "Longitude": -121.499
+    "Latitude": 38.6273,
+    "Longitude": -121.4848
   },
   {
     "Date": "2025-04-18",
@@ -1015,8 +1015,8 @@ const TRIALS_DATA =
     "Host": "K9 Nose Adventures, LLC",
     "TrialTypes": "ELT, NW3, ELT-S, L2C",
     "EventCount": 4,
-    "Latitude": 35.6872,
-    "Longitude": -79.7691
+    "Latitude": 35.7204,
+    "Longitude": -79.7779
   },
   {
     "Date": "2025-04-18",
@@ -1024,8 +1024,8 @@ const TRIALS_DATA =
     "Host": "Mountain Dogs, LLC",
     "TrialTypes": "ELT, NW3, NW1, NW2",
     "EventCount": 4,
-    "Latitude": 39.044,
-    "Longitude": -108.5377
+    "Latitude": 39.0324,
+    "Longitude": -108.6123
   },
   {
     "Date": "2025-04-18",
@@ -1033,8 +1033,8 @@ const TRIALS_DATA =
     "Host": "HeavenScent Sniffers",
     "TrialTypes": "ELT, NW3, NW1, NW2",
     "EventCount": 4,
-    "Latitude": 42.173,
-    "Longitude": -72.3256
+    "Latitude": 42.1613,
+    "Longitude": -72.3296
   },
   {
     "Date": "2025-04-18",
@@ -1042,8 +1042,8 @@ const TRIALS_DATA =
     "Host": "Tami Sullivan",
     "TrialTypes": "NW3, NW2",
     "EventCount": 2,
-    "Latitude": 43.166,
-    "Longitude": -77.6187
+    "Latitude": 43.1836,
+    "Longitude": -77.6288
   },
   {
     "Date": "2025-04-19",
@@ -1051,8 +1051,8 @@ const TRIALS_DATA =
     "Host": "Hoppin’ in the Hills",
     "TrialTypes": "NW3, ELT",
     "EventCount": 2,
-    "Latitude": 28.5151,
-    "Longitude": -82.3417
+    "Latitude": 28.5871,
+    "Longitude": -82.4293
   },
   {
     "Date": "2025-04-19",
@@ -1060,8 +1060,8 @@ const TRIALS_DATA =
     "Host": "Paws n' Sniff",
     "TrialTypes": "NW3, L3E, ELT-S",
     "EventCount": 3,
-    "Latitude": 40.7998,
-    "Longitude": -75.4941
+    "Latitude": 40.8691,
+    "Longitude": -75.432
   },
   {
     "Date": "2025-04-24",
@@ -1069,8 +1069,8 @@ const TRIALS_DATA =
     "Host": "The Bay Team",
     "TrialTypes": "NW3",
     "EventCount": 1,
-    "Latitude": 37.9883,
-    "Longitude": -121.9947
+    "Latitude": 37.9946,
+    "Longitude": -121.9938
   },
   {
     "Date": "2025-04-25",
@@ -1078,8 +1078,8 @@ const TRIALS_DATA =
     "Host": "St Paul Dog Training Club",
     "TrialTypes": "ELT, NW2, L2C, L3I",
     "EventCount": 4,
-    "Latitude": 44.8287,
-    "Longitude": -93.1936
+    "Latitude": 44.834,
+    "Longitude": -93.1464
   },
   {
     "Date": "2025-04-26",
@@ -1087,8 +1087,8 @@ const TRIALS_DATA =
     "Host": "Right Choice Dog Training LLC",
     "TrialTypes": "L1C, L1I",
     "EventCount": 2,
-    "Latitude": 30.8883,
-    "Longitude": -84.5309
+    "Latitude": 30.8706,
+    "Longitude": -84.5463
   },
   {
     "Date": "2025-04-26",
@@ -1096,8 +1096,8 @@ const TRIALS_DATA =
     "Host": "Do Over Dog Training",
     "TrialTypes": "NW3, ELT",
     "EventCount": 2,
-    "Latitude": 42.3163,
-    "Longitude": -78.6281
+    "Latitude": 42.2482,
+    "Longitude": -78.6491
   },
   {
     "Date": "2025-04-26",
@@ -1105,8 +1105,8 @@ const TRIALS_DATA =
     "Host": "Obedience Training Club of Palm Beach County",
     "TrialTypes": "L1E, NW2, NW1, L1C",
     "EventCount": 4,
-    "Latitude": 27.4127,
-    "Longitude": -80.3244
+    "Latitude": 27.49,
+    "Longitude": -80.3636
   },
   {
     "Date": "2025-04-26",
@@ -1114,8 +1114,8 @@ const TRIALS_DATA =
     "Host": "Loving Paws Dog Training LLC",
     "TrialTypes": "NW3, NW2",
     "EventCount": 2,
-    "Latitude": 42.9484,
-    "Longitude": -87.9918
+    "Latitude": 42.9969,
+    "Longitude": -87.9318
   },
   {
     "Date": "2025-04-26",
@@ -1123,8 +1123,8 @@ const TRIALS_DATA =
     "Host": "Dog Gone Right",
     "TrialTypes": "NW1, NW2, ELT",
     "EventCount": 3,
-    "Latitude": 30.4949,
-    "Longitude": -90.4595
+    "Latitude": 30.5519,
+    "Longitude": -90.4675
   },
   {
     "Date": "2025-04-26",
@@ -1132,8 +1132,8 @@ const TRIALS_DATA =
     "Host": "The Big Sniff, LLC",
     "TrialTypes": "NW3",
     "EventCount": 1,
-    "Latitude": 42.9075,
-    "Longitude": -71.0262
+    "Latitude": 42.9097,
+    "Longitude": -71.0045
   },
   {
     "Date": "2025-04-26",
@@ -1141,8 +1141,8 @@ const TRIALS_DATA =
     "Host": "Canine Discovery Corps",
     "TrialTypes": "L1I, L2C, ELT",
     "EventCount": 3,
-    "Latitude": 44.7605,
-    "Longitude": -122.6181
+    "Latitude": 44.783,
+    "Longitude": -122.6631
   },
   {
     "Date": "2025-04-26",
@@ -1150,8 +1150,8 @@ const TRIALS_DATA =
     "Host": "K9 Nosen Around, LLC",
     "TrialTypes": "L1V, NW1, L2V, NW2",
     "EventCount": 4,
-    "Latitude": 40.2597,
-    "Longitude": -74.9562
+    "Latitude": 40.1806,
+    "Longitude": -74.951
   },
   {
     "Date": "2025-04-26",
@@ -1159,8 +1159,8 @@ const TRIALS_DATA =
     "Host": "Lucky Dog Events",
     "TrialTypes": "ELT-P, ELT-S, L1C",
     "EventCount": 3,
-    "Latitude": 42.2841,
-    "Longitude": -72.5971
+    "Latitude": 42.2922,
+    "Longitude": -72.6446
   },
   {
     "Date": "2025-04-26",
@@ -1168,8 +1168,8 @@ const TRIALS_DATA =
     "Host": "Camelot Shepherds, Inc.",
     "TrialTypes": "NW1, NW2, NW3",
     "EventCount": 3,
-    "Latitude": 35.1129,
-    "Longitude": -84.7529
+    "Latitude": 35.087,
+    "Longitude": -84.6919
   },
   {
     "Date": "2025-04-26",
@@ -1177,8 +1177,8 @@ const TRIALS_DATA =
     "Host": "Beyond Elevation K9",
     "TrialTypes": "NW2, NW3",
     "EventCount": 2,
-    "Latitude": 40.7651,
-    "Longitude": -105.5982
+    "Latitude": 40.8129,
+    "Longitude": -105.5744
   },
   {
     "Date": "2025-04-26",
@@ -1186,8 +1186,8 @@ const TRIALS_DATA =
     "Host": "Every Dog Nosework",
     "TrialTypes": "NW3, NW1, NW2",
     "EventCount": 3,
-    "Latitude": 44.7292,
-    "Longitude": -85.6297
+    "Latitude": 44.7116,
+    "Longitude": -85.5965
   },
   {
     "Date": "2025-04-26",
@@ -1195,8 +1195,8 @@ const TRIALS_DATA =
     "Host": "Red Huskies",
     "TrialTypes": "NW1, NW2, L2V, L1C",
     "EventCount": 4,
-    "Latitude": 39.2637,
-    "Longitude": -76.925
+    "Latitude": 39.2897,
+    "Longitude": -76.904
   },
   {
     "Date": "2025-05-01",
@@ -1204,8 +1204,8 @@ const TRIALS_DATA =
     "Host": "Georgia Nosework",
     "TrialTypes": "ELT, ELT-P",
     "EventCount": 2,
-    "Latitude": 34.2818,
-    "Longitude": -83.7815
+    "Latitude": 34.3069,
+    "Longitude": -83.8445
   },
   {
     "Date": "2025-05-02",
@@ -1213,8 +1213,8 @@ const TRIALS_DATA =
     "Host": "St Paul Dog Training Club",
     "TrialTypes": "NW3, ELT-P, L3E, L3C",
     "EventCount": 4,
-    "Latitude": 43.6424,
-    "Longitude": -93.9752
+    "Latitude": 43.6847,
+    "Longitude": -93.9463
   },
   {
     "Date": "2025-05-02",
@@ -1222,8 +1222,8 @@ const TRIALS_DATA =
     "Host": "Waggin Work",
     "TrialTypes": "NW3, ELT, ELT-S",
     "EventCount": 3,
-    "Latitude": 41.0958,
-    "Longitude": -73.9179
+    "Latitude": 41.0519,
+    "Longitude": -73.9535
   },
   {
     "Date": "2025-05-03",
@@ -1231,8 +1231,8 @@ const TRIALS_DATA =
     "Host": "Kudos for Canines",
     "TrialTypes": "NW3, ELT-P",
     "EventCount": 2,
-    "Latitude": 41.1018,
-    "Longitude": -90.5506
+    "Latitude": 41.1045,
+    "Longitude": -90.5634
   },
   {
     "Date": "2025-05-03",
@@ -1240,8 +1240,8 @@ const TRIALS_DATA =
     "Host": "Carolyn Barney dba Dogs!",
     "TrialTypes": "NW1, NW2",
     "EventCount": 2,
-    "Latitude": 42.7189,
-    "Longitude": -71.8324
+    "Latitude": 42.6355,
+    "Longitude": -71.8688
   },
   {
     "Date": "2025-05-03",
@@ -1249,8 +1249,8 @@ const TRIALS_DATA =
     "Host": "Canine Connection",
     "TrialTypes": "NW3, ELT",
     "EventCount": 2,
-    "Latitude": 45.6846,
-    "Longitude": -109.2328
+    "Latitude": 45.6723,
+    "Longitude": -109.2355
   },
   {
     "Date": "2025-05-03",
@@ -1258,8 +1258,8 @@ const TRIALS_DATA =
     "Host": "Foothills Canine Academy, LLC",
     "TrialTypes": "L1V, NW1, NW3",
     "EventCount": 3,
-    "Latitude": 34.6538,
-    "Longitude": -82.1353
+    "Latitude": 34.6002,
+    "Longitude": -82.0986
   },
   {
     "Date": "2025-05-03",
@@ -1267,8 +1267,8 @@ const TRIALS_DATA =
     "Host": "B. L. McMutts",
     "TrialTypes": "NW2, NW1",
     "EventCount": 2,
-    "Latitude": 37.4636,
-    "Longitude": -122.2115
+    "Latitude": 37.5089,
+    "Longitude": -122.2455
   },
   {
     "Date": "2025-05-03",
@@ -1276,8 +1276,8 @@ const TRIALS_DATA =
     "Host": "Trust Your Dog K9 Events",
     "TrialTypes": "NW2, NW3",
     "EventCount": 2,
-    "Latitude": 45.3952,
-    "Longitude": -122.2198
+    "Latitude": 45.4422,
+    "Longitude": -122.2808
   },
   {
     "Date": "2025-05-03",
@@ -1285,8 +1285,8 @@ const TRIALS_DATA =
     "Host": "Pink Biscuit K9s",
     "TrialTypes": "ELT, NW1, NW2",
     "EventCount": 3,
-    "Latitude": 34.4038,
-    "Longitude": -119.0106
+    "Latitude": 34.3493,
+    "Longitude": -119.044
   },
   {
     "Date": "2025-05-03",
@@ -1294,8 +1294,8 @@ const TRIALS_DATA =
     "Host": "Trisha Thompson and Sharon Smith",
     "TrialTypes": "ELT, ELT-P",
     "EventCount": 2,
-    "Latitude": 45.7086,
-    "Longitude": -121.4536
+    "Latitude": 45.7399,
+    "Longitude": -121.4824
   },
   {
     "Date": "2025-05-09",
@@ -1303,8 +1303,8 @@ const TRIALS_DATA =
     "Host": "Paws n' Sniff",
     "TrialTypes": "L3C, L2I, NW2",
     "EventCount": 3,
-    "Latitude": 41.3072,
-    "Longitude": -75.3193
+    "Latitude": 41.294,
+    "Longitude": -75.3679
   },
   {
     "Date": "2025-05-09",
@@ -1312,8 +1312,8 @@ const TRIALS_DATA =
     "Host": "Top Notch Dogs, LLC",
     "TrialTypes": "NW3, ELT",
     "EventCount": 2,
-    "Latitude": 41.2473,
-    "Longitude": -74.3965
+    "Latitude": 41.2454,
+    "Longitude": -74.3306
   },
   {
     "Date": "2025-05-10",
@@ -1321,8 +1321,8 @@ const TRIALS_DATA =
     "Host": "Do Over Dog Training",
     "TrialTypes": "L1V, L2I, L1C, L3V",
     "EventCount": 4,
-    "Latitude": 42.9113,
-    "Longitude": -78.272
+    "Latitude": 42.9243,
+    "Longitude": -78.2304
   },
   {
     "Date": "2025-05-10",
@@ -1330,8 +1330,8 @@ const TRIALS_DATA =
     "Host": "Fair Play Labradors",
     "TrialTypes": "NW3, ELT-S",
     "EventCount": 2,
-    "Latitude": 38.8671,
-    "Longitude": -75.7909
+    "Latitude": 38.9079,
+    "Longitude": -75.8143
   },
   {
     "Date": "2025-05-10",
@@ -1339,8 +1339,8 @@ const TRIALS_DATA =
     "Host": "Virginia Howe",
     "TrialTypes": "NW2, ELT",
     "EventCount": 2,
-    "Latitude": 43.9838,
-    "Longitude": -70.3906
+    "Latitude": 44.0105,
+    "Longitude": -70.4046
   },
   {
     "Date": "2025-05-10",
@@ -1348,8 +1348,8 @@ const TRIALS_DATA =
     "Host": "Rachelle Bailey-Austin/About Face K9 Academy & Dorothy Turley/Let's Talk Dogs, LLC",
     "TrialTypes": "ELT-S, NW2",
     "EventCount": 2,
-    "Latitude": 46.9012,
-    "Longitude": -122.6729
+    "Latitude": 46.8735,
+    "Longitude": -122.657
   },
   {
     "Date": "2025-05-10",
@@ -1357,8 +1357,8 @@ const TRIALS_DATA =
     "Host": "All Fur Fun",
     "TrialTypes": "NW3, ELT",
     "EventCount": 2,
-    "Latitude": 34.4115,
-    "Longitude": -119.7517
+    "Latitude": 34.3778,
+    "Longitude": -119.7202
   },
   {
     "Date": "2025-05-13",
@@ -1366,8 +1366,8 @@ const TRIALS_DATA =
     "Host": "Gentle Touch Pet Training",
     "TrialTypes": "L2C, NW1",
     "EventCount": 2,
-    "Latitude": 35.5889,
-    "Longitude": -120.7262
+    "Latitude": 35.6628,
+    "Longitude": -120.7152
   },
   {
     "Date": "2025-05-16",
@@ -1375,8 +1375,8 @@ const TRIALS_DATA =
     "Host": "Mountain Dogs, LLC",
     "TrialTypes": "ELT, NW3, ELT-P",
     "EventCount": 3,
-    "Latitude": 38.4847,
-    "Longitude": -107.9048
+    "Latitude": 38.4752,
+    "Longitude": -107.8749
   },
   {
     "Date": "2025-05-16",
@@ -1384,8 +1384,8 @@ const TRIALS_DATA =
     "Host": "CalCoastal Dog Owners Group",
     "TrialTypes": "ELT-S, L2C, L3C",
     "EventCount": 3,
-    "Latitude": 36.8869,
-    "Longitude": -121.7507
+    "Latitude": 36.9173,
+    "Longitude": -121.7993
   },
   {
     "Date": "2025-05-17",
@@ -1393,8 +1393,8 @@ const TRIALS_DATA =
     "Host": "Northwest K9 Sniffers",
     "TrialTypes": "ELT, L2V, L2I",
     "EventCount": 3,
-    "Latitude": 47.44,
-    "Longitude": -122.3026
+    "Latitude": 47.5026,
+    "Longitude": -122.3244
   },
   {
     "Date": "2025-05-17",
@@ -1402,8 +1402,8 @@ const TRIALS_DATA =
     "Host": "The Brainy Canine",
     "TrialTypes": "SMT",
     "EventCount": 1,
-    "Latitude": 42.6588,
-    "Longitude": -74.4432
+    "Latitude": 42.637,
+    "Longitude": -74.444
   },
   {
     "Date": "2025-05-17",
@@ -1411,8 +1411,8 @@ const TRIALS_DATA =
     "Host": "Red Huskies",
     "TrialTypes": "SMT",
     "EventCount": 1,
-    "Latitude": 39.7397,
-    "Longitude": -77.3345
+    "Latitude": 39.678,
+    "Longitude": -77.3207
   },
   {
     "Date": "2025-05-17",
@@ -1420,8 +1420,8 @@ const TRIALS_DATA =
     "Host": "N.E.W K9 Scent Work LLC",
     "TrialTypes": "L1C, NW1, NW2",
     "EventCount": 3,
-    "Latitude": 44.2615,
-    "Longitude": -88.1322
+    "Latitude": 44.1805,
+    "Longitude": -88.1324
   },
   {
     "Date": "2025-05-17",
@@ -1429,8 +1429,8 @@ const TRIALS_DATA =
     "Host": "Dogs Make Scents",
     "TrialTypes": "NW3, NW1",
     "EventCount": 2,
-    "Latitude": 41.9237,
-    "Longitude": -71.1902
+    "Latitude": 41.9538,
+    "Longitude": -71.1497
   },
   {
     "Date": "2025-05-17",
@@ -1438,8 +1438,8 @@ const TRIALS_DATA =
     "Host": "Lucky Dog Events",
     "TrialTypes": "NW3, ELT",
     "EventCount": 2,
-    "Latitude": 42.4359,
-    "Longitude": -73.01
+    "Latitude": 42.4463,
+    "Longitude": -73.0331
   },
   {
     "Date": "2025-05-17",
@@ -1447,8 +1447,8 @@ const TRIALS_DATA =
     "Host": "Sniff Sniff Hooray",
     "TrialTypes": "NW1, ELT",
     "EventCount": 2,
-    "Latitude": 40.1117,
-    "Longitude": -75.5019
+    "Latitude": 40.0586,
+    "Longitude": -75.4933
   },
   {
     "Date": "2025-05-23",
@@ -1456,8 +1456,8 @@ const TRIALS_DATA =
     "Host": "Anita Cheesman and Jessica Koester",
     "TrialTypes": "ELT, ELT-P",
     "EventCount": 2,
-    "Latitude": 32.8782,
-    "Longitude": -117.2872
+    "Latitude": 32.8327,
+    "Longitude": -117.2999
   },
   {
     "Date": "2025-05-24",
@@ -1465,8 +1465,8 @@ const TRIALS_DATA =
     "Host": "My Dog Smells LLC",
     "TrialTypes": "ELT, NW2",
     "EventCount": 2,
-    "Latitude": 42.7267,
-    "Longitude": -74.0225
+    "Latitude": 42.6971,
+    "Longitude": -74.0476
   },
   {
     "Date": "2025-05-24",
@@ -1474,8 +1474,8 @@ const TRIALS_DATA =
     "Host": "Do Over Dog Training",
     "TrialTypes": "ELT-P, L1I, L3I",
     "EventCount": 3,
-    "Latitude": 42.9903,
-    "Longitude": -78.1743
+    "Latitude": 43.0457,
+    "Longitude": -78.2212
   },
   {
     "Date": "2025-05-24",
@@ -1483,8 +1483,8 @@ const TRIALS_DATA =
     "Host": "Nose-It-All, LLC",
     "TrialTypes": "L3I, NW2, ELT",
     "EventCount": 3,
-    "Latitude": 40.0348,
-    "Longitude": -76.289
+    "Latitude": 40.0237,
+    "Longitude": -76.3298
   },
   {
     "Date": "2025-05-24",
@@ -1492,8 +1492,8 @@ const TRIALS_DATA =
     "Host": "For the Love of Dogs NY LLC",
     "TrialTypes": "ELT-S, NW2, NW3, ELT",
     "EventCount": 4,
-    "Latitude": 41.5364,
-    "Longitude": -72.1053
+    "Latitude": 41.5083,
+    "Longitude": -72.1255
   },
   {
     "Date": "2025-05-24",
@@ -1501,8 +1501,8 @@ const TRIALS_DATA =
     "Host": "Shamrock Pot of Gold K9 Scenter",
     "TrialTypes": "NW3, ELT-S, NW1, ELT-P",
     "EventCount": 4,
-    "Latitude": 40.8734,
-    "Longitude": -74.5092
+    "Latitude": 40.931,
+    "Longitude": -74.5611
   },
   {
     "Date": "2025-05-24",
@@ -1510,8 +1510,8 @@ const TRIALS_DATA =
     "Host": "Think Pawsitive Dog Training",
     "TrialTypes": "NW1, L1V, L1C",
     "EventCount": 3,
-    "Latitude": 43.0188,
-    "Longitude": -88.3435
+    "Latitude": 43.1052,
+    "Longitude": -88.3426
   },
   {
     "Date": "2025-05-24",
@@ -1519,8 +1519,8 @@ const TRIALS_DATA =
     "Host": "Trust Your Dog K9 Events",
     "TrialTypes": "ELT, NW3",
     "EventCount": 2,
-    "Latitude": 45.3209,
-    "Longitude": -121.93
+    "Latitude": 45.3567,
+    "Longitude": -121.9497
   },
   {
     "Date": "2025-05-29",
@@ -1528,8 +1528,8 @@ const TRIALS_DATA =
     "Host": "Wag Between Barks",
     "TrialTypes": "ELT-S, ELT, NW3",
     "EventCount": 3,
-    "Latitude": 37.2134,
-    "Longitude": -107.5728
+    "Latitude": 37.2008,
+    "Longitude": -107.6017
   },
   {
     "Date": "2025-05-30",
@@ -1537,8 +1537,8 @@ const TRIALS_DATA =
     "Host": "Your Dog's Place, LLC",
     "TrialTypes": "NW3, ELT, ELT-S, NW2",
     "EventCount": 4,
-    "Latitude": 41.5908,
-    "Longitude": -75.2565
+    "Latitude": 41.5482,
+    "Longitude": -75.288
   },
   {
     "Date": "2025-05-30",
@@ -1546,8 +1546,8 @@ const TRIALS_DATA =
     "Host": "Fur Better Fur Worse Dog Training",
     "TrialTypes": "NW3",
     "EventCount": 1,
-    "Latitude": 41.4777,
-    "Longitude": -90.5102
+    "Latitude": 41.5316,
+    "Longitude": -90.5061
   },
   {
     "Date": "2025-05-31",
@@ -1555,8 +1555,8 @@ const TRIALS_DATA =
     "Host": "Do Over Dog Training",
     "TrialTypes": "NW2, ELT-S, NW1",
     "EventCount": 3,
-    "Latitude": 42.9532,
-    "Longitude": -78.7961
+    "Latitude": 43.007,
+    "Longitude": -78.7612
   },
   {
     "Date": "2025-05-31",
@@ -1564,8 +1564,8 @@ const TRIALS_DATA =
     "Host": "Canine Connection",
     "TrialTypes": "L1V, NW1, NW3",
     "EventCount": 3,
-    "Latitude": 45.6286,
-    "Longitude": -109.2507
+    "Latitude": 45.6302,
+    "Longitude": -109.2284
   },
   {
     "Date": "2025-05-31",
@@ -1573,8 +1573,8 @@ const TRIALS_DATA =
     "Host": "The K9 Nose",
     "TrialTypes": "NW1, L1I, L2I",
     "EventCount": 3,
-    "Latitude": 44.8606,
-    "Longitude": -93.4929
+    "Latitude": 44.8129,
+    "Longitude": -93.4811
   },
   {
     "Date": "2025-05-31",
@@ -1582,8 +1582,8 @@ const TRIALS_DATA =
     "Host": "Napa Valley Dog Training Club",
     "TrialTypes": "NW2, NW1",
     "EventCount": 2,
-    "Latitude": 38.4762,
-    "Longitude": -122.3644
+    "Latitude": 38.5225,
+    "Longitude": -122.3586
   },
   {
     "Date": "2025-05-31",
@@ -1591,8 +1591,8 @@ const TRIALS_DATA =
     "Host": "Steel City Nosework, LLC",
     "TrialTypes": "SMT",
     "EventCount": 1,
-    "Latitude": 41.0944,
-    "Longitude": -80.3272
+    "Latitude": 41.1236,
+    "Longitude": -80.3392
   },
   {
     "Date": "2025-05-31",
@@ -1600,8 +1600,8 @@ const TRIALS_DATA =
     "Host": "2 Nose You Is 2 Loves You",
     "TrialTypes": "NW3, ELT",
     "EventCount": 2,
-    "Latitude": 40.99,
-    "Longitude": -85.7263
+    "Latitude": 40.9841,
+    "Longitude": -85.798
   },
   {
     "Date": "2025-06-06",
@@ -1609,8 +1609,8 @@ const TRIALS_DATA =
     "Host": "Mountain Dogs, LLC",
     "TrialTypes": "SMT, ELT",
     "EventCount": 2,
-    "Latitude": 38.2739,
-    "Longitude": -104.6454
+    "Latitude": 38.2174,
+    "Longitude": -104.6018
   },
   {
     "Date": "2025-06-06",
@@ -1618,8 +1618,8 @@ const TRIALS_DATA =
     "Host": "Waggin’ Work",
     "TrialTypes": "ELT, NW2, L2C",
     "EventCount": 3,
-    "Latitude": 41.8992,
-    "Longitude": -73.0496
+    "Latitude": 41.9759,
+    "Longitude": -73.0499
   },
   {
     "Date": "2025-06-07",
@@ -1627,8 +1627,8 @@ const TRIALS_DATA =
     "Host": "Nosework Breakfast Club",
     "TrialTypes": "NW2, NW3",
     "EventCount": 2,
-    "Latitude": 46.4274,
-    "Longitude": -112.0167
+    "Latitude": 46.4968,
+    "Longitude": -111.968
   },
   {
     "Date": "2025-06-07",
@@ -1636,8 +1636,8 @@ const TRIALS_DATA =
     "Host": "Georgia Nosework",
     "TrialTypes": "ELT",
     "EventCount": 1,
-    "Latitude": 34.167,
-    "Longitude": -84.1413
+    "Latitude": 34.1673,
+    "Longitude": -84.1707
   },
   {
     "Date": "2025-06-07",
@@ -1645,8 +1645,8 @@ const TRIALS_DATA =
     "Host": "Fur Better Fur Worse Dog Training",
     "TrialTypes": "ELT-S, NW2, NW1",
     "EventCount": 3,
-    "Latitude": 41.5341,
-    "Longitude": -90.5786
+    "Latitude": 41.5213,
+    "Longitude": -90.5984
   },
   {
     "Date": "2025-06-07",
@@ -1654,8 +1654,8 @@ const TRIALS_DATA =
     "Host": "Country K9 Nosework, LLC",
     "TrialTypes": "NW3, ELT",
     "EventCount": 2,
-    "Latitude": 45.4181,
-    "Longitude": -117.251
+    "Latitude": 45.4336,
+    "Longitude": -117.2552
   },
   {
     "Date": "2025-06-07",
@@ -1663,8 +1663,8 @@ const TRIALS_DATA =
     "Host": "Nose Work Detectives",
     "TrialTypes": "SMT",
     "EventCount": 1,
-    "Latitude": 42.469,
-    "Longitude": -123.3543
+    "Latitude": 42.4563,
+    "Longitude": -123.3584
   },
   {
     "Date": "2025-06-07",
@@ -1672,8 +1672,8 @@ const TRIALS_DATA =
     "Host": "Patricia Grassey",
     "TrialTypes": "NW1, NW2, ELT-S, ELT",
     "EventCount": 4,
-    "Latitude": 40.1121,
-    "Longitude": -75.069
+    "Latitude": 40.0892,
+    "Longitude": -75.0552
   },
   {
     "Date": "2025-06-07",
@@ -1681,8 +1681,8 @@ const TRIALS_DATA =
     "Host": "Your Dog Knows, LLC",
     "TrialTypes": "NW1, L1I",
     "EventCount": 2,
-    "Latitude": 37.893,
-    "Longitude": -78.2601
+    "Latitude": 37.8752,
+    "Longitude": -78.2226
   },
   {
     "Date": "2025-06-07",
@@ -1690,8 +1690,8 @@ const TRIALS_DATA =
     "Host": "N.E.W. K9 Scent Work, LLC",
     "TrialTypes": "ELT-P, L2C, L3I",
     "EventCount": 3,
-    "Latitude": 44.294,
-    "Longitude": -88.1168
+    "Latitude": 44.3367,
+    "Longitude": -88.1993
   },
   {
     "Date": "2025-06-13",
@@ -1699,8 +1699,8 @@ const TRIALS_DATA =
     "Host": "St Paul Dog Training Club",
     "TrialTypes": "NW3, ELT-S, L1V, L2E, L3V",
     "EventCount": 5,
-    "Latitude": 44.6917,
-    "Longitude": -93.6624
+    "Latitude": 44.6909,
+    "Longitude": -93.6646
   },
   {
     "Date": "2025-06-14",
@@ -1708,8 +1708,8 @@ const TRIALS_DATA =
     "Host": "Lucky Dog Events",
     "TrialTypes": "ELT-P, ELT-S, L2C",
     "EventCount": 3,
-    "Latitude": 42.464,
-    "Longitude": -72.872
+    "Latitude": 42.4375,
+    "Longitude": -72.8968
   },
   {
     "Date": "2025-06-14",
@@ -1717,8 +1717,8 @@ const TRIALS_DATA =
     "Host": "Everydog, LLC",
     "TrialTypes": "L2I, NW2, NW1",
     "EventCount": 3,
-    "Latitude": 42.546,
-    "Longitude": -70.8903
+    "Latitude": 42.5887,
+    "Longitude": -70.9406
   },
   {
     "Date": "2025-06-14",
@@ -1726,8 +1726,8 @@ const TRIALS_DATA =
     "Host": "The Brainy Canine",
     "TrialTypes": "ELT-P, ELT",
     "EventCount": 2,
-    "Latitude": 42.4207,
-    "Longitude": -76.5265
+    "Latitude": 42.4691,
+    "Longitude": -76.5039
   },
   {
     "Date": "2025-06-14",
@@ -1735,8 +1735,8 @@ const TRIALS_DATA =
     "Host": "Every Dog Nosework",
     "TrialTypes": "NW1, ELT-P",
     "EventCount": 2,
-    "Latitude": 42.8004,
-    "Longitude": -83.8001
+    "Latitude": 42.7993,
+    "Longitude": -83.8081
   },
   {
     "Date": "2025-06-20",
@@ -1744,8 +1744,8 @@ const TRIALS_DATA =
     "Host": "Beyond Elevation K9",
     "TrialTypes": "NW1, NW2",
     "EventCount": 2,
-    "Latitude": 40.3949,
-    "Longitude": -104.6874
+    "Latitude": 40.4425,
+    "Longitude": -104.7292
   },
   {
     "Date": "2025-06-20",
@@ -1753,8 +1753,8 @@ const TRIALS_DATA =
     "Host": "Central Coast Nosework Club of California, Inc.",
     "TrialTypes": "NW2, ELT",
     "EventCount": 2,
-    "Latitude": 35.3391,
-    "Longitude": -120.3509
+    "Latitude": 35.3769,
+    "Longitude": -120.3792
   },
   {
     "Date": "2025-06-20",
@@ -1762,8 +1762,8 @@ const TRIALS_DATA =
     "Host": "Agile Paws Dog Sports",
     "TrialTypes": "NW3, NW2",
     "EventCount": 2,
-    "Latitude": 34.0976,
-    "Longitude": -117.6197
+    "Latitude": 34.0496,
+    "Longitude": -117.6528
   },
   {
     "Date": "2025-06-20",
@@ -1771,8 +1771,8 @@ const TRIALS_DATA =
     "Host": "For the Love of Dogs NY LLC",
     "TrialTypes": "ELT, NW3",
     "EventCount": 2,
-    "Latitude": 41.2979,
-    "Longitude": -74.3334
+    "Latitude": 41.2724,
+    "Longitude": -74.3774
   },
   {
     "Date": "2025-06-21",
@@ -1780,8 +1780,8 @@ const TRIALS_DATA =
     "Host": "Columbia Canine Sports Center",
     "TrialTypes": "ELT, NW1, NW2",
     "EventCount": 3,
-    "Latitude": 39.1837,
-    "Longitude": -92.6699
+    "Latitude": 39.153,
+    "Longitude": -92.6578
   },
   {
     "Date": "2025-06-21",
@@ -1789,8 +1789,8 @@ const TRIALS_DATA =
     "Host": "Outside The Box Dog Training, LLC",
     "TrialTypes": "L1C, NW2, ELT",
     "EventCount": 3,
-    "Latitude": 44.8431,
-    "Longitude": -92.997
+    "Latitude": 44.8449,
+    "Longitude": -93.0129
   },
   {
     "Date": "2025-06-21",
@@ -1798,8 +1798,8 @@ const TRIALS_DATA =
     "Host": "Think Pawsitive Dog Training",
     "TrialTypes": "NW2",
     "EventCount": 1,
-    "Latitude": 43.0055,
-    "Longitude": -88.7368
+    "Latitude": 43.0082,
+    "Longitude": -88.7508
   },
   {
     "Date": "2025-06-21",
@@ -1807,8 +1807,8 @@ const TRIALS_DATA =
     "Host": "Robin Ford Dog Training, LLC",
     "TrialTypes": "NW3, NW2",
     "EventCount": 2,
-    "Latitude": 41.6205,
-    "Longitude": -83.5298
+    "Latitude": 41.6496,
+    "Longitude": -83.5438
   },
   {
     "Date": "2025-06-21",
@@ -1816,8 +1816,8 @@ const TRIALS_DATA =
     "Host": "Georgia Nosework LLC",
     "TrialTypes": "NW3, L2C, NW1",
     "EventCount": 3,
-    "Latitude": 34.108,
-    "Longitude": -84.4841
+    "Latitude": 34.0909,
+    "Longitude": -84.5063
   },
   {
     "Date": "2025-06-25",
@@ -1825,8 +1825,8 @@ const TRIALS_DATA =
     "Host": "Peninsula Dog Obedience Group",
     "TrialTypes": "NW1, NW2, NW3, ELT",
     "EventCount": 4,
-    "Latitude": 60.5521,
-    "Longitude": -151.2214
+    "Latitude": 60.5385,
+    "Longitude": -151.2448
   },
   {
     "Date": "2025-06-28",
@@ -1834,8 +1834,8 @@ const TRIALS_DATA =
     "Host": "K9 InScentives",
     "TrialTypes": "NW1, NW2",
     "EventCount": 2,
-    "Latitude": 40.0112,
-    "Longitude": -75.0023
+    "Latitude": 40.0266,
+    "Longitude": -74.9665
   },
   {
     "Date": "2025-06-28",
@@ -1843,8 +1843,8 @@ const TRIALS_DATA =
     "Host": "Nose Work Magic",
     "TrialTypes": "NW3, ELT",
     "EventCount": 2,
-    "Latitude": 48.8794,
-    "Longitude": -122.2378
+    "Latitude": 48.8318,
+    "Longitude": -122.2502
   },
   {
     "Date": "2025-06-28",
@@ -1852,8 +1852,8 @@ const TRIALS_DATA =
     "Host": "Loving Paws Dog Training LLC",
     "TrialTypes": "NW3, NW1",
     "EventCount": 2,
-    "Latitude": 42.5514,
-    "Longitude": -87.8113
+    "Latitude": 42.5584,
+    "Longitude": -87.8389
   },
   {
     "Date": "2025-06-28",
@@ -1861,8 +1861,8 @@ const TRIALS_DATA =
     "Host": "HeavenScent Sniffers",
     "TrialTypes": "ELT, L1V, NW1",
     "EventCount": 3,
-    "Latitude": 41.9772,
-    "Longitude": -72.4487
+    "Latitude": 41.9748,
+    "Longitude": -72.4274
   },
   {
     "Date": "2025-06-28",
@@ -1870,8 +1870,8 @@ const TRIALS_DATA =
     "Host": "Bark and Bond LLC",
     "TrialTypes": "SMT",
     "EventCount": 1,
-    "Latitude": 44.9734,
-    "Longitude": -93.0729
+    "Latitude": 44.9168,
+    "Longitude": -93.1149
   },
   {
     "Date": "2025-06-28",
@@ -1879,8 +1879,8 @@ const TRIALS_DATA =
     "Host": "Sharon Smith",
     "TrialTypes": "NW1, NW2",
     "EventCount": 2,
-    "Latitude": 45.7238,
-    "Longitude": -121.8789
+    "Latitude": 45.7118,
+    "Longitude": -121.8765
   },
   {
     "Date": "2025-07-04",
@@ -1888,8 +1888,8 @@ const TRIALS_DATA =
     "Host": "Shamrock Pot Of Gold K9 Scenter",
     "TrialTypes": "ELT, NW3, L2I, ELT-S",
     "EventCount": 4,
-    "Latitude": 42.265,
-    "Longitude": -72.835
+    "Latitude": 42.1967,
+    "Longitude": -72.9264
   },
   {
     "Date": "2025-07-05",
@@ -1897,8 +1897,8 @@ const TRIALS_DATA =
     "Host": "Ev-ry Earthdog, LLC",
     "TrialTypes": "NW3, NW1, NW2, ELT",
     "EventCount": 4,
-    "Latitude": 40.0101,
-    "Longitude": -74.9601
+    "Latitude": 40.0046,
+    "Longitude": -74.9102
   },
   {
     "Date": "2025-07-11",
@@ -1906,8 +1906,8 @@ const TRIALS_DATA =
     "Host": "Mountain Dogs LLC",
     "TrialTypes": "ELT, NW3, ELT-S, NW2",
     "EventCount": 4,
-    "Latitude": 39.293,
-    "Longitude": -106.2599
+    "Latitude": 39.2703,
+    "Longitude": -106.3114
   },
   {
     "Date": "2025-07-12",
@@ -1915,8 +1915,8 @@ const TRIALS_DATA =
     "Host": "Nose 2 Tail Dog Training LLC",
     "TrialTypes": "NW1, NW2",
     "EventCount": 2,
-    "Latitude": 46.3294,
-    "Longitude": -94.1686
+    "Latitude": 46.3941,
+    "Longitude": -94.1979
   },
   {
     "Date": "2025-07-12",
@@ -1924,8 +1924,8 @@ const TRIALS_DATA =
     "Host": "Every Dog Nosework",
     "TrialTypes": "NW3, ELT",
     "EventCount": 2,
-    "Latitude": 42.4142,
-    "Longitude": -83.3552
+    "Latitude": 42.3637,
+    "Longitude": -83.3117
   },
   {
     "Date": "2025-07-18",
@@ -1933,8 +1933,8 @@ const TRIALS_DATA =
     "Host": "Mountain Dogs, LLC",
     "TrialTypes": "NW3, NW1, NW2, L1C, L1I",
     "EventCount": 5,
-    "Latitude": 39.2414,
-    "Longitude": -106.2461
+    "Latitude": 39.2342,
+    "Longitude": -106.2585
   },
   {
     "Date": "2025-07-19",
@@ -1942,8 +1942,8 @@ const TRIALS_DATA =
     "Host": "Your Dog's Place, LLC",
     "TrialTypes": "ELT-S, NW1, L1C",
     "EventCount": 3,
-    "Latitude": 41.4358,
-    "Longitude": -75.659
+    "Latitude": 41.4313,
+    "Longitude": -75.6264
   },
   {
     "Date": "2025-07-19",
@@ -1951,8 +1951,8 @@ const TRIALS_DATA =
     "Host": "Columbia Canine Sports Center",
     "TrialTypes": "NW3, L1C, L1I",
     "EventCount": 3,
-    "Latitude": 39.1776,
-    "Longitude": -92.6634
+    "Latitude": 39.1713,
+    "Longitude": -92.651
   },
   {
     "Date": "2025-07-19",
@@ -1960,8 +1960,8 @@ const TRIALS_DATA =
     "Host": "Gretchen Hofheins-Wackerfuss",
     "TrialTypes": "NW1, ELT-S, ELT-P",
     "EventCount": 3,
-    "Latitude": 45.053,
-    "Longitude": -92.7499
+    "Latitude": 45.0685,
+    "Longitude": -92.8008
   },
   {
     "Date": "2025-07-19",
@@ -1969,8 +1969,8 @@ const TRIALS_DATA =
     "Host": "MasterPeace Dog Training",
     "TrialTypes": "ELT, NW3",
     "EventCount": 2,
-    "Latitude": 42.1129,
-    "Longitude": -71.268
+    "Latitude": 42.1632,
+    "Longitude": -71.2502
   },
   {
     "Date": "2025-07-21",
@@ -1978,8 +1978,8 @@ const TRIALS_DATA =
     "Host": "For the Love of Dogs NY LLC",
     "TrialTypes": "NW3, ELT",
     "EventCount": 2,
-    "Latitude": 42.9311,
-    "Longitude": -74.4217
+    "Latitude": 42.8706,
+    "Longitude": -74.3804
   },
   {
     "Date": "2025-08-02",
@@ -1987,8 +1987,8 @@ const TRIALS_DATA =
     "Host": "Kudos for Canines, LLC",
     "TrialTypes": "NW3, NW1, NW2",
     "EventCount": 3,
-    "Latitude": 39.0719,
-    "Longitude": -88.7247
+    "Latitude": 39.0413,
+    "Longitude": -88.7033
   },
   {
     "Date": "2025-08-02",
@@ -1996,8 +1996,8 @@ const TRIALS_DATA =
     "Host": "Alaska Dog Sports, LLC",
     "TrialTypes": "NW3, NW2, NW1",
     "EventCount": 3,
-    "Latitude": 61.1887,
-    "Longitude": -149.9246
+    "Latitude": 61.2365,
+    "Longitude": -149.9367
   },
   {
     "Date": "2025-08-02",
@@ -2005,8 +2005,8 @@ const TRIALS_DATA =
     "Host": "Fur Better Fur Worse Dog Training",
     "TrialTypes": "ELT",
     "EventCount": 1,
-    "Latitude": 41.4813,
-    "Longitude": -90.5233
+    "Latitude": 41.524,
+    "Longitude": -90.465
   },
   {
     "Date": "2025-08-02",
@@ -2014,8 +2014,8 @@ const TRIALS_DATA =
     "Host": "Think Pawsitive Dog Training LLC",
     "TrialTypes": "NW3",
     "EventCount": 1,
-    "Latitude": 42.9737,
-    "Longitude": -88.7453
+    "Latitude": 43.0471,
+    "Longitude": -88.7963
   },
   {
     "Date": "2025-08-02",
@@ -2023,8 +2023,8 @@ const TRIALS_DATA =
     "Host": "Nose 2 Tail Dog Training, LLC",
     "TrialTypes": "NW3, ELT",
     "EventCount": 2,
-    "Latitude": 46.3014,
-    "Longitude": -94.4827
+    "Latitude": 46.3276,
+    "Longitude": -94.4962
   },
   {
     "Date": "2025-08-02",
@@ -2032,8 +2032,8 @@ const TRIALS_DATA =
     "Host": "Canine Connection",
     "TrialTypes": "L1I, ELT-S, ELT",
     "EventCount": 3,
-    "Latitude": 45.1984,
-    "Longitude": -109.2379
+    "Latitude": 45.1909,
+    "Longitude": -109.2432
   },
   {
     "Date": "2025-08-02",
@@ -2041,8 +2041,8 @@ const TRIALS_DATA =
     "Host": "Suzan Tessier",
     "TrialTypes": "ELT",
     "EventCount": 1,
-    "Latitude": 43.1731,
-    "Longitude": -77.6307
+    "Latitude": 43.1457,
+    "Longitude": -77.5885
   },
   {
     "Date": "2025-08-11",
@@ -2050,8 +2050,8 @@ const TRIALS_DATA =
     "Host": "Gentle Touch Pet Training",
     "TrialTypes": "L1C, L2I, ELT",
     "EventCount": 3,
-    "Latitude": 35.5614,
-    "Longitude": -121.1193
+    "Latitude": 35.53,
+    "Longitude": -121.0753
   },
   {
     "Date": "2025-08-15",
@@ -2059,8 +2059,8 @@ const TRIALS_DATA =
     "Host": "JavaK9s, LLC",
     "TrialTypes": "ELT-P, L1C, L1I",
     "EventCount": 3,
-    "Latitude": 33.7129,
-    "Longitude": -118.0097
+    "Latitude": 33.6537,
+    "Longitude": -118.0185
   },
   {
     "Date": "2025-08-16",
@@ -2068,8 +2068,8 @@ const TRIALS_DATA =
     "Host": "Red Huskies",
     "TrialTypes": "L3C, ELT-S, NW2, ELT",
     "EventCount": 4,
-    "Latitude": 39.1183,
-    "Longitude": -76.9582
+    "Latitude": 39.0646,
+    "Longitude": -77.0387
   },
   {
     "Date": "2025-08-16",
@@ -2077,8 +2077,8 @@ const TRIALS_DATA =
     "Host": "For the Love of Dogs, LLC",
     "TrialTypes": "L2I, NW2, L1I, NW1",
     "EventCount": 4,
-    "Latitude": 41.2404,
-    "Longitude": -73.7299
+    "Latitude": 41.2219,
+    "Longitude": -73.7217
   },
   {
     "Date": "2025-08-16",
@@ -2086,8 +2086,8 @@ const TRIALS_DATA =
     "Host": "Kiddy Christie",
     "TrialTypes": "ELT",
     "EventCount": 1,
-    "Latitude": 43.7428,
-    "Longitude": -124.122
+    "Latitude": 43.7298,
+    "Longitude": -124.1085
   },
   {
     "Date": "2025-08-22",
@@ -2095,8 +2095,8 @@ const TRIALS_DATA =
     "Host": "Force Free Dale, LLC",
     "TrialTypes": "NW3, NW2, NW1",
     "EventCount": 3,
-    "Latitude": 42.3146,
-    "Longitude": -84.0338
+    "Latitude": 42.3079,
+    "Longitude": -84.0245
   },
   {
     "Date": "2025-08-23",
@@ -2104,8 +2104,8 @@ const TRIALS_DATA =
     "Host": "Helix Fairweather & Doglandia, LLC",
     "TrialTypes": "NW3",
     "EventCount": 1,
-    "Latitude": 45.1509,
-    "Longitude": -122.9122
+    "Latitude": 45.1228,
+    "Longitude": -122.8592
   },
   {
     "Date": "2025-08-23",
@@ -2113,8 +2113,8 @@ const TRIALS_DATA =
     "Host": "My Dog Smells, LLC",
     "TrialTypes": "NW3, ELT",
     "EventCount": 2,
-    "Latitude": 43.0443,
-    "Longitude": -74.3223
+    "Latitude": 43.0218,
+    "Longitude": -74.3774
   },
   {
     "Date": "2025-08-23",
@@ -2122,8 +2122,8 @@ const TRIALS_DATA =
     "Host": "Spot-On K9 Coaching",
     "TrialTypes": "NW3, L1C, L1I",
     "EventCount": 3,
-    "Latitude": 42.7065,
-    "Longitude": -71.4463
+    "Latitude": 42.6446,
+    "Longitude": -71.4246
   },
   {
     "Date": "2025-08-29",
@@ -2131,8 +2131,8 @@ const TRIALS_DATA =
     "Host": "Canine Connection",
     "TrialTypes": "NW1, L2I, NW3",
     "EventCount": 3,
-    "Latitude": 45.2645,
-    "Longitude": -108.8674
+    "Latitude": 45.2775,
+    "Longitude": -108.9418
   },
   {
     "Date": "2025-08-30",
@@ -2140,8 +2140,8 @@ const TRIALS_DATA =
     "Host": "McLean Pups, LLC",
     "TrialTypes": "L1V, L1E",
     "EventCount": 2,
-    "Latitude": 43.096,
-    "Longitude": -70.7856
+    "Latitude": 43.1224,
+    "Longitude": -70.7437
   },
   {
     "Date": "2025-08-30",
@@ -2149,8 +2149,8 @@ const TRIALS_DATA =
     "Host": "North Texas Nosework Club",
     "TrialTypes": "NW3, NW1, NW2",
     "EventCount": 3,
-    "Latitude": 32.7501,
-    "Longitude": -97.3638
+    "Latitude": 32.7889,
+    "Longitude": -97.2986
   },
   {
     "Date": "2025-08-30",
@@ -2158,8 +2158,8 @@ const TRIALS_DATA =
     "Host": "HeavenScent Sniffers",
     "TrialTypes": "NW3, NW2, NW1",
     "EventCount": 3,
-    "Latitude": 41.8844,
-    "Longitude": -71.975
+    "Latitude": 41.8812,
+    "Longitude": -71.9586
   },
   {
     "Date": "2025-08-31",
@@ -2167,8 +2167,8 @@ const TRIALS_DATA =
     "Host": "Nosework Breakfast Club",
     "TrialTypes": "NW2, NW3",
     "EventCount": 2,
-    "Latitude": 46.5947,
-    "Longitude": -112.0188
+    "Latitude": 46.5539,
+    "Longitude": -111.9944
   },
   {
     "Date": "2025-09-05",
@@ -2176,8 +2176,8 @@ const TRIALS_DATA =
     "Host": "Fair Play Labradors",
     "TrialTypes": "ELT, NW3, ELT-S",
     "EventCount": 3,
-    "Latitude": 39.0727,
-    "Longitude": -76.0906
+    "Latitude": 39.0838,
+    "Longitude": -76.0772
   },
   {
     "Date": "2025-09-06",
@@ -2185,8 +2185,8 @@ const TRIALS_DATA =
     "Host": "Do Over Dog Training",
     "TrialTypes": "NW3, NW1, NW2",
     "EventCount": 3,
-    "Latitude": 42.4662,
-    "Longitude": -79.347
+    "Latitude": 42.5238,
+    "Longitude": -79.3358
   },
   {
     "Date": "2025-09-06",
@@ -2194,8 +2194,8 @@ const TRIALS_DATA =
     "Host": "The Bay Team",
     "TrialTypes": "NW3",
     "EventCount": 1,
-    "Latitude": 37.2436,
-    "Longitude": -122.3307
+    "Latitude": 37.3014,
+    "Longitude": -122.2917
   },
   {
     "Date": "2025-09-06",
@@ -2203,8 +2203,8 @@ const TRIALS_DATA =
     "Host": "Northwest K9 Sniffers",
     "TrialTypes": "NW2, L2E, L2C",
     "EventCount": 3,
-    "Latitude": 47.4546,
-    "Longitude": -121.7913
+    "Latitude": 47.4526,
+    "Longitude": -121.7513
   },
   {
     "Date": "2025-09-12",
@@ -2212,8 +2212,8 @@ const TRIALS_DATA =
     "Host": "Red Huskies",
     "TrialTypes": "NW3, ELT, ELT-S",
     "EventCount": 3,
-    "Latitude": 39.3746,
-    "Longitude": -77.4006
+    "Latitude": 39.4551,
+    "Longitude": -77.429
   },
   {
     "Date": "2025-09-12",
@@ -2221,8 +2221,8 @@ const TRIALS_DATA =
     "Host": "Patricia Grassey",
     "TrialTypes": "ELT, ELT-S, NW3",
     "EventCount": 3,
-    "Latitude": 40.0918,
-    "Longitude": -75.9189
+    "Latitude": 40.1132,
+    "Longitude": -75.9298
   },
   {
     "Date": "2025-09-12",
@@ -2230,8 +2230,8 @@ const TRIALS_DATA =
     "Host": "St Paul Dog Training Club",
     "TrialTypes": "ELT, NW2, NW1",
     "EventCount": 3,
-    "Latitude": 44.676,
-    "Longitude": -93.2787
+    "Latitude": 44.6576,
+    "Longitude": -93.2245
   },
   {
     "Date": "2025-09-12",
@@ -2239,8 +2239,8 @@ const TRIALS_DATA =
     "Host": "Your Dog's Place, LLC",
     "TrialTypes": "ELT-P, ELT-S, L2V, L1E",
     "EventCount": 4,
-    "Latitude": 41.8573,
-    "Longitude": -75.6879
+    "Latitude": 41.893,
+    "Longitude": -75.6866
   },
   {
     "Date": "2025-09-13",
@@ -2248,8 +2248,8 @@ const TRIALS_DATA =
     "Host": "KBP Dog Training",
     "TrialTypes": "ELT-S, ELT",
     "EventCount": 2,
-    "Latitude": 42.0406,
-    "Longitude": -93.6612
+    "Latitude": 42.0071,
+    "Longitude": -93.5846
   },
   {
     "Date": "2025-09-13",
@@ -2257,8 +2257,8 @@ const TRIALS_DATA =
     "Host": "For the Love of Dogs, LLC",
     "TrialTypes": "NW3, ELT",
     "EventCount": 2,
-    "Latitude": 41.9816,
-    "Longitude": -73.0823
+    "Latitude": 42.0072,
+    "Longitude": -73.1057
   },
   {
     "Date": "2025-09-13",
@@ -2266,8 +2266,8 @@ const TRIALS_DATA =
     "Host": "Two Paws Up Dog Training, LLC",
     "TrialTypes": "NW3, L1C, L1I",
     "EventCount": 3,
-    "Latitude": 43.8508,
-    "Longitude": -103.2338
+    "Latitude": 43.8046,
+    "Longitude": -103.1783
   },
   {
     "Date": "2025-09-13",
@@ -2275,8 +2275,8 @@ const TRIALS_DATA =
     "Host": "Right Choice Dog Training, LLC",
     "TrialTypes": "L2V, NW2, ELT-S, L1C",
     "EventCount": 4,
-    "Latitude": 33.0844,
-    "Longitude": -82.4265
+    "Latitude": 33.0776,
+    "Longitude": -82.4235
   },
   {
     "Date": "2025-09-13",
@@ -2284,8 +2284,8 @@ const TRIALS_DATA =
     "Host": "Steel City Nosework, LLC",
     "TrialTypes": "NW3, ELT",
     "EventCount": 2,
-    "Latitude": 40.4556,
-    "Longitude": -79.9739
+    "Latitude": 40.4412,
+    "Longitude": -80.0374
   },
   {
     "Date": "2025-09-15",
@@ -2293,8 +2293,8 @@ const TRIALS_DATA =
     "Host": "Sniff Sniff Hooray",
     "TrialTypes": "SMT",
     "EventCount": 1,
-    "Latitude": 40.372,
-    "Longitude": -75.4268
+    "Latitude": 40.3387,
+    "Longitude": -75.4487
   },
   {
     "Date": "2025-09-19",
@@ -2302,8 +2302,8 @@ const TRIALS_DATA =
     "Host": "Every Dog Nosework",
     "TrialTypes": "NW3, ELT-S, L1C, NW2",
     "EventCount": 4,
-    "Latitude": 42.9727,
-    "Longitude": -83.7336
+    "Latitude": 43.0229,
+    "Longitude": -83.6938
   },
   {
     "Date": "2025-09-19",
@@ -2311,8 +2311,8 @@ const TRIALS_DATA =
     "Host": "Mountain Dogs LLC",
     "TrialTypes": "ELT, NW3, NW2",
     "EventCount": 3,
-    "Latitude": 39.1885,
-    "Longitude": -108.7779
+    "Latitude": 39.1485,
+    "Longitude": -108.7424
   },
   {
     "Date": "2025-09-20",
@@ -2320,8 +2320,8 @@ const TRIALS_DATA =
     "Host": "Georgia Nosework",
     "TrialTypes": "NW3, ELT-S, L2I, ELT",
     "EventCount": 4,
-    "Latitude": 34.2552,
-    "Longitude": -84.1027
+    "Latitude": 34.2195,
+    "Longitude": -84.1313
   },
   {
     "Date": "2025-09-20",
@@ -2329,8 +2329,8 @@ const TRIALS_DATA =
     "Host": "Firezone GS",
     "TrialTypes": "NW3, L1E, NW2",
     "EventCount": 3,
-    "Latitude": 39.649,
-    "Longitude": -76.161
+    "Latitude": 39.6908,
+    "Longitude": -76.2539
   },
   {
     "Date": "2025-09-20",
@@ -2338,8 +2338,8 @@ const TRIALS_DATA =
     "Host": "Rotts-n-Notts Nosework, LLC",
     "TrialTypes": "NW3, L2I, NW2",
     "EventCount": 3,
-    "Latitude": 39.5068,
-    "Longitude": -74.6361
+    "Latitude": 39.5719,
+    "Longitude": -74.6438
   },
   {
     "Date": "2025-09-20",
@@ -2347,8 +2347,8 @@ const TRIALS_DATA =
     "Host": "Top Notch Dogs, LLC",
     "TrialTypes": "NW3, ELT",
     "EventCount": 2,
-    "Latitude": 41.4903,
-    "Longitude": -73.8785
+    "Latitude": 41.5154,
+    "Longitude": -73.8949
   },
   {
     "Date": "2025-09-20",
@@ -2356,8 +2356,8 @@ const TRIALS_DATA =
     "Host": "All About The Nose",
     "TrialTypes": "NW1, NW2",
     "EventCount": 2,
-    "Latitude": 32.7962,
-    "Longitude": -96.5548
+    "Latitude": 32.7404,
+    "Longitude": -96.5714
   },
   {
     "Date": "2025-09-20",
@@ -2365,8 +2365,8 @@ const TRIALS_DATA =
     "Host": "Marin Humane",
     "TrialTypes": "NW1, NW2, NW3",
     "EventCount": 3,
-    "Latitude": 38.0982,
-    "Longitude": -122.5271
+    "Latitude": 38.1548,
+    "Longitude": -122.5205
   },
   {
     "Date": "2025-09-20",
@@ -2374,8 +2374,8 @@ const TRIALS_DATA =
     "Host": "Canine Discovery Corps",
     "TrialTypes": "NW1, NW2, NW3",
     "EventCount": 3,
-    "Latitude": 43.8898,
-    "Longitude": -121.4172
+    "Latitude": 43.8907,
+    "Longitude": -121.4551
   },
   {
     "Date": "2025-09-20",
@@ -2383,8 +2383,8 @@ const TRIALS_DATA =
     "Host": "The Big Sniff, LLC",
     "TrialTypes": "NW2, L2E, L2V",
     "EventCount": 3,
-    "Latitude": 43.6488,
-    "Longitude": -71.3193
+    "Latitude": 43.72,
+    "Longitude": -71.2963
   },
   {
     "Date": "2025-09-20",
@@ -2392,8 +2392,8 @@ const TRIALS_DATA =
     "Host": "Sharon Smith",
     "TrialTypes": "NW1, NW2, NW3",
     "EventCount": 3,
-    "Latitude": 45.7516,
-    "Longitude": -121.5243
+    "Latitude": 45.7579,
+    "Longitude": -121.5361
   },
   {
     "Date": "2025-09-26",
@@ -2401,8 +2401,8 @@ const TRIALS_DATA =
     "Host": "Patricia Grassey",
     "TrialTypes": "L2E, NW2, NW1, L2I, NW3",
     "EventCount": 5,
-    "Latitude": 39.7959,
-    "Longitude": -75.6874
+    "Latitude": 39.7967,
+    "Longitude": -75.678
   },
   {
     "Date": "2025-09-27",
@@ -2410,8 +2410,8 @@ const TRIALS_DATA =
     "Host": "Saints2Source, LLC",
     "TrialTypes": "NW3, ELT-P, ELT",
     "EventCount": 3,
-    "Latitude": 42.1369,
-    "Longitude": -73.5549
+    "Latitude": 42.0814,
+    "Longitude": -73.5138
   },
   {
     "Date": "2025-09-27",
@@ -2419,8 +2419,8 @@ const TRIALS_DATA =
     "Host": "Happy Dog Concepts, LLC",
     "TrialTypes": "ELT, NW3",
     "EventCount": 2,
-    "Latitude": 38.7735,
-    "Longitude": -90.3067
+    "Latitude": 38.7791,
+    "Longitude": -90.3104
   },
   {
     "Date": "2025-09-27",
@@ -2428,8 +2428,8 @@ const TRIALS_DATA =
     "Host": "Red Huskies",
     "TrialTypes": "ELT, ELT-S, NW2",
     "EventCount": 3,
-    "Latitude": 37.685,
-    "Longitude": -76.4107
+    "Latitude": 37.7264,
+    "Longitude": -76.4126
   },
   {
     "Date": "2025-09-27",
@@ -2437,8 +2437,8 @@ const TRIALS_DATA =
     "Host": "Dogs Makes Scents",
     "TrialTypes": "NW3",
     "EventCount": 1,
-    "Latitude": 43.7128,
-    "Longitude": -71.3506
+    "Latitude": 43.77,
+    "Longitude": -71.445
   },
   {
     "Date": "2025-09-27",
@@ -2446,8 +2446,8 @@ const TRIALS_DATA =
     "Host": "Wells Creek Dog Training",
     "TrialTypes": "NW3, ELT",
     "EventCount": 2,
-    "Latitude": 43.6972,
-    "Longitude": -124.0836
+    "Latitude": 43.7259,
+    "Longitude": -124.1362
   },
   {
     "Date": "2025-09-27",
@@ -2455,8 +2455,8 @@ const TRIALS_DATA =
     "Host": "Nose-It-All, LLC",
     "TrialTypes": "L3E, NW2, ELT",
     "EventCount": 3,
-    "Latitude": 39.7553,
-    "Longitude": -77.5341
+    "Latitude": 39.8001,
+    "Longitude": -77.5479
   },
   {
     "Date": "2025-10-03",
@@ -2464,8 +2464,8 @@ const TRIALS_DATA =
     "Host": "For the Love of Dogs NY LLC",
     "TrialTypes": "NW3, ELT-S, ELT",
     "EventCount": 3,
-    "Latitude": 41.5253,
-    "Longitude": -73.1366
+    "Latitude": 41.5528,
+    "Longitude": -73.098
   },
   {
     "Date": "2025-10-04",
@@ -2473,8 +2473,8 @@ const TRIALS_DATA =
     "Host": "Nose 2 Tail Dog Training LLC",
     "TrialTypes": "NW3, ELT",
     "EventCount": 2,
-    "Latitude": 46.7019,
-    "Longitude": -94.0668
+    "Latitude": 46.622,
+    "Longitude": -94.0804
   },
   {
     "Date": "2025-10-04",
@@ -2482,8 +2482,8 @@ const TRIALS_DATA =
     "Host": "The Big Sniff, LLC",
     "TrialTypes": "ELT, L3I, L2C",
     "EventCount": 3,
-    "Latitude": 42.7801,
-    "Longitude": -71.4883
+    "Latitude": 42.8154,
+    "Longitude": -71.4634
   },
   {
     "Date": "2025-10-04",
@@ -2491,8 +2491,8 @@ const TRIALS_DATA =
     "Host": "Top Notch Dogs, LLC",
     "TrialTypes": "NW3, NW1, NW2",
     "EventCount": 3,
-    "Latitude": 41.7579,
-    "Longitude": -74.1315
+    "Latitude": 41.7305,
+    "Longitude": -74.0438
   },
   {
     "Date": "2025-10-04",
@@ -2500,8 +2500,8 @@ const TRIALS_DATA =
     "Host": "Steel City Nosework, LLC",
     "TrialTypes": "NW2, ELT",
     "EventCount": 2,
-    "Latitude": 40.1799,
-    "Longitude": -79.7462
+    "Latitude": 40.1465,
+    "Longitude": -79.717
   },
   {
     "Date": "2025-10-06",
@@ -2509,8 +2509,8 @@ const TRIALS_DATA =
     "Host": "CalCoastal Dog Owners Group",
     "TrialTypes": "ELT-S, NW1, L2I, NW2",
     "EventCount": 4,
-    "Latitude": 36.1827,
-    "Longitude": -121.3865
+    "Latitude": 36.206,
+    "Longitude": -121.3942
   },
   {
     "Date": "2025-10-10",
@@ -2518,8 +2518,8 @@ const TRIALS_DATA =
     "Host": "Think Pawsitive Dog Training LLC",
     "TrialTypes": "ELT, L2C, L1E",
     "EventCount": 3,
-    "Latitude": 43.4388,
-    "Longitude": -88.2275
+    "Latitude": 43.3961,
+    "Longitude": -88.1712
   },
   {
     "Date": "2025-10-11",
@@ -2527,8 +2527,8 @@ const TRIALS_DATA =
     "Host": "St Paul Dog Training Club",
     "TrialTypes": "ELT-P, ELT-S",
     "EventCount": 2,
-    "Latitude": 44.8023,
-    "Longitude": -93.3322
+    "Latitude": 44.8194,
+    "Longitude": -93.3261
   },
   {
     "Date": "2025-10-11",
@@ -2536,8 +2536,8 @@ const TRIALS_DATA =
     "Host": "KBP Dog Training",
     "TrialTypes": "NW1, NW2, NW3",
     "EventCount": 3,
-    "Latitude": 41.6748,
-    "Longitude": -93.2577
+    "Latitude": 41.6564,
+    "Longitude": -93.2569
   },
   {
     "Date": "2025-10-11",
@@ -2545,8 +2545,8 @@ const TRIALS_DATA =
     "Host": "Canine Connection",
     "TrialTypes": "L1C, NW2, NW3",
     "EventCount": 3,
-    "Latitude": 45.6617,
-    "Longitude": -109.2231
+    "Latitude": 45.6115,
+    "Longitude": -109.2201
   },
   {
     "Date": "2025-10-11",
@@ -2554,8 +2554,8 @@ const TRIALS_DATA =
     "Host": "Whole Dog Institute, LLC",
     "TrialTypes": "NW3, ELT",
     "EventCount": 2,
-    "Latitude": 35.9867,
-    "Longitude": -78.8857
+    "Latitude": 36.0023,
+    "Longitude": -78.8995
   },
   {
     "Date": "2025-10-11",
@@ -2563,8 +2563,8 @@ const TRIALS_DATA =
     "Host": "Nose Work Magic",
     "TrialTypes": "NW1, NW2",
     "EventCount": 2,
-    "Latitude": 48.8143,
-    "Longitude": -122.5439
+    "Latitude": 48.8491,
+    "Longitude": -122.6314
   },
   {
     "Date": "2025-10-11",
@@ -2572,8 +2572,8 @@ const TRIALS_DATA =
     "Host": "Paws 4 Thought Dog Training, LLC",
     "TrialTypes": "ELT, NW3",
     "EventCount": 2,
-    "Latitude": 40.3708,
-    "Longitude": -105.0798
+    "Latitude": 40.387,
+    "Longitude": -105.0298
   },
   {
     "Date": "2025-10-11",
@@ -2581,8 +2581,8 @@ const TRIALS_DATA =
     "Host": "Saints2Source, LLC",
     "TrialTypes": "NW2, NW3, ELT",
     "EventCount": 3,
-    "Latitude": 41.1742,
-    "Longitude": -73.9765
+    "Latitude": 41.1496,
+    "Longitude": -73.9456
   },
   {
     "Date": "2025-10-11",
@@ -2590,8 +2590,8 @@ const TRIALS_DATA =
     "Host": "Marin Humane",
     "TrialTypes": "ELT, ELT-P",
     "EventCount": 2,
-    "Latitude": 38.3842,
-    "Longitude": -122.9483
+    "Latitude": 38.3937,
+    "Longitude": -122.9417
   },
   {
     "Date": "2025-10-11",
@@ -2599,8 +2599,8 @@ const TRIALS_DATA =
     "Host": "Canine Discovery Corps",
     "TrialTypes": "ELT",
     "EventCount": 1,
-    "Latitude": 43.2549,
-    "Longitude": -123.3055
+    "Latitude": 43.1933,
+    "Longitude": -123.317
   },
   {
     "Date": "2025-10-11",
@@ -2608,8 +2608,8 @@ const TRIALS_DATA =
     "Host": "Successful Sniffer",
     "TrialTypes": "ELT-P, ELT, NW3",
     "EventCount": 3,
-    "Latitude": 34.8543,
-    "Longitude": -111.8065
+    "Latitude": 34.8295,
+    "Longitude": -111.7543
   },
   {
     "Date": "2025-10-17",
@@ -2617,8 +2617,8 @@ const TRIALS_DATA =
     "Host": "Beyond Elevation K9",
     "TrialTypes": "NW3, ELT",
     "EventCount": 2,
-    "Latitude": 39.3743,
-    "Longitude": -104.5611
+    "Latitude": 39.3993,
+    "Longitude": -104.6303
   },
   {
     "Date": "2025-10-17",
@@ -2626,8 +2626,8 @@ const TRIALS_DATA =
     "Host": "Chestnut Hill Canine Sports",
     "TrialTypes": "NW3, L2C, NW1",
     "EventCount": 3,
-    "Latitude": 33.9671,
-    "Longitude": -83.9504
+    "Latitude": 34.001,
+    "Longitude": -83.9448
   },
   {
     "Date": "2025-10-17",
@@ -2635,8 +2635,8 @@ const TRIALS_DATA =
     "Host": "Your Dog's Place, LLC",
     "TrialTypes": "L1V, ELT-S, L2C, L2E",
     "EventCount": 4,
-    "Latitude": 41.297,
-    "Longitude": -75.333
+    "Latitude": 41.2646,
+    "Longitude": -75.3118
   },
   {
     "Date": "2025-10-18",
@@ -2644,8 +2644,8 @@ const TRIALS_DATA =
     "Host": "Rachelle Bailey-Austin/About Face K9 Academy & Dorothy Turley/Let's Talk Dogs, LLC",
     "TrialTypes": "L3I, L2C, NW2",
     "EventCount": 3,
-    "Latitude": 46.7553,
-    "Longitude": -122.9974
+    "Latitude": 46.7114,
+    "Longitude": -123.0019
   },
   {
     "Date": "2025-10-18",
@@ -2653,8 +2653,8 @@ const TRIALS_DATA =
     "Host": "Do Over Dog Training",
     "TrialTypes": "ELT, ELT-S, NW2",
     "EventCount": 3,
-    "Latitude": 42.4505,
-    "Longitude": -78.4751
+    "Latitude": 42.5248,
+    "Longitude": -78.5125
   },
   {
     "Date": "2025-10-18",
@@ -2662,8 +2662,8 @@ const TRIALS_DATA =
     "Host": "Sniff Sniff Hooray",
     "TrialTypes": "ELT",
     "EventCount": 1,
-    "Latitude": 40.0561,
-    "Longitude": -75.2738
+    "Latitude": 40.1067,
+    "Longitude": -75.3017
   },
   {
     "Date": "2025-10-18",
@@ -2671,8 +2671,8 @@ const TRIALS_DATA =
     "Host": "Lucky Dog Events",
     "TrialTypes": "NW2, NW3",
     "EventCount": 2,
-    "Latitude": 43.3912,
-    "Longitude": -70.9735
+    "Latitude": 43.4031,
+    "Longitude": -71.0292
   },
   {
     "Date": "2025-10-18",
@@ -2680,8 +2680,8 @@ const TRIALS_DATA =
     "Host": "Sierra Sniffing Canines",
     "TrialTypes": "L1I, L2I, ELT",
     "EventCount": 3,
-    "Latitude": 39.2419,
-    "Longitude": -120.9856
+    "Latitude": 39.2144,
+    "Longitude": -121.0651
   },
   {
     "Date": "2025-10-18",
@@ -2689,8 +2689,8 @@ const TRIALS_DATA =
     "Host": "Willoughby Training",
     "TrialTypes": "NW2, NW1",
     "EventCount": 2,
-    "Latitude": 41.6694,
-    "Longitude": -72.9725
+    "Latitude": 41.6665,
+    "Longitude": -72.9771
   },
   {
     "Date": "2025-10-18",
@@ -2698,8 +2698,8 @@ const TRIALS_DATA =
     "Host": "Your Dog Knows, LLC",
     "TrialTypes": "ELT, L1V, L2V",
     "EventCount": 3,
-    "Latitude": 37.9932,
-    "Longitude": -78.2291
+    "Latitude": 37.9035,
+    "Longitude": -78.2818
   },
   {
     "Date": "2025-10-18",
@@ -2707,8 +2707,8 @@ const TRIALS_DATA =
     "Host": "CalCoastal Dog Owners Group",
     "TrialTypes": "L3V, L2V, L1V",
     "EventCount": 3,
-    "Latitude": 36.8971,
-    "Longitude": -121.7488
+    "Latitude": 36.9502,
+    "Longitude": -121.7988
   },
   {
     "Date": "2025-10-19",
@@ -2716,8 +2716,8 @@ const TRIALS_DATA =
     "Host": "B.L. McMutts",
     "TrialTypes": "L1V, L3V",
     "EventCount": 2,
-    "Latitude": 37.084,
-    "Longitude": -121.6225
+    "Latitude": 37.0831,
+    "Longitude": -121.6143
   },
   {
     "Date": "2025-10-24",
@@ -2725,8 +2725,8 @@ const TRIALS_DATA =
     "Host": "Mountain Dogs, LLC",
     "TrialTypes": "ELT, SMT",
     "EventCount": 2,
-    "Latitude": 39.0814,
-    "Longitude": -104.251
+    "Latitude": 39.0296,
+    "Longitude": -104.3309
   },
   {
     "Date": "2025-10-24",
@@ -2734,8 +2734,8 @@ const TRIALS_DATA =
     "Host": "Fair Play Point Labradors",
     "TrialTypes": "ELT, ELT-S, L2V, L2C, L3C",
     "EventCount": 5,
-    "Latitude": 38.7987,
-    "Longitude": -76.0637
+    "Latitude": 38.7434,
+    "Longitude": -76.0412
   },
   {
     "Date": "2025-10-24",
@@ -2743,8 +2743,8 @@ const TRIALS_DATA =
     "Host": "Paws Plus Training, LLC",
     "TrialTypes": "NW3, NW1, NW2, ELT-P",
     "EventCount": 4,
-    "Latitude": 37.8811,
-    "Longitude": -78.3076
+    "Latitude": 37.828,
+    "Longitude": -78.2254
   },
   {
     "Date": "2025-10-24",
@@ -2752,8 +2752,8 @@ const TRIALS_DATA =
     "Host": "Every Dog Nosework",
     "TrialTypes": "ELT, ELT-P",
     "EventCount": 2,
-    "Latitude": 42.1947,
-    "Longitude": -83.5799
+    "Latitude": 42.2171,
+    "Longitude": -83.6254
   },
   {
     "Date": "2025-10-25",
@@ -2761,8 +2761,8 @@ const TRIALS_DATA =
     "Host": "Northwest K9 Sniffers",
     "TrialTypes": "SMT",
     "EventCount": 1,
-    "Latitude": 47.2708,
-    "Longitude": -122.2039
+    "Latitude": 47.3438,
+    "Longitude": -122.2314
   },
   {
     "Date": "2025-10-25",
@@ -2770,8 +2770,8 @@ const TRIALS_DATA =
     "Host": "Top Notch Dogs, LLC",
     "TrialTypes": "NW3, ELT",
     "EventCount": 2,
-    "Latitude": 41.4858,
-    "Longitude": -73.8666
+    "Latitude": 41.5755,
+    "Longitude": -73.8776
   },
   {
     "Date": "2025-10-25",
@@ -2779,8 +2779,8 @@ const TRIALS_DATA =
     "Host": "Trust Your Dog K9 Events",
     "TrialTypes": "NW3, L3I, L3C",
     "EventCount": 3,
-    "Latitude": 45.7031,
-    "Longitude": -121.3319
+    "Latitude": 45.7194,
+    "Longitude": -121.3201
   },
   {
     "Date": "2025-10-25",
@@ -2788,8 +2788,8 @@ const TRIALS_DATA =
     "Host": "Kudos for Canines, LLC",
     "TrialTypes": "NW3, ELT",
     "EventCount": 2,
-    "Latitude": 39.8523,
-    "Longitude": -89.1934
+    "Latitude": 39.8368,
+    "Longitude": -89.1699
   },
   {
     "Date": "2025-10-25",
@@ -2797,8 +2797,8 @@ const TRIALS_DATA =
     "Host": "Virginia Howe",
     "TrialTypes": "NW1, NW3",
     "EventCount": 2,
-    "Latitude": 44.0502,
-    "Longitude": -70.366
+    "Latitude": 44.0507,
+    "Longitude": -70.3273
   },
   {
     "Date": "2025-10-25",
@@ -2806,8 +2806,8 @@ const TRIALS_DATA =
     "Host": "Red Huskies",
     "TrialTypes": "NW3, NW1, L1C",
     "EventCount": 3,
-    "Latitude": 39.2539,
-    "Longitude": -76.9536
+    "Latitude": 39.3379,
+    "Longitude": -76.9863
   },
   {
     "Date": "2025-10-27",
@@ -2815,8 +2815,8 @@ const TRIALS_DATA =
     "Host": "Right Choice Dog Training LLC",
     "TrialTypes": "NW3, ELT, ELT-P",
     "EventCount": 3,
-    "Latitude": 33.5233,
-    "Longitude": -84.3507
+    "Latitude": 33.473,
+    "Longitude": -84.3602
   },
   {
     "Date": "2025-10-27",
@@ -2824,8 +2824,8 @@ const TRIALS_DATA =
     "Host": "Two Nosey Girls",
     "TrialTypes": "NW2, ELT-P",
     "EventCount": 2,
-    "Latitude": 36.7552,
-    "Longitude": -121.27
+    "Latitude": 36.7707,
+    "Longitude": -121.2762
   },
   {
     "Date": "2025-10-31",
@@ -2833,8 +2833,8 @@ const TRIALS_DATA =
     "Host": "St Paul Dog Training Club",
     "TrialTypes": "SMT, NW3",
     "EventCount": 2,
-    "Latitude": 44.5418,
-    "Longitude": -92.9031
+    "Latitude": 44.5451,
+    "Longitude": -92.9311
   },
   {
     "Date": "2025-10-31",
@@ -2842,8 +2842,8 @@ const TRIALS_DATA =
     "Host": "Dog Gone Right",
     "TrialTypes": "NW3, NW1, NW2",
     "EventCount": 3,
-    "Latitude": 30.6393,
-    "Longitude": -90.368
+    "Latitude": 30.6572,
+    "Longitude": -90.4241
   },
   {
     "Date": "2025-10-31",
@@ -2851,8 +2851,8 @@ const TRIALS_DATA =
     "Host": "Mountain Dogs LLC",
     "TrialTypes": "ELT, NW3, NW1, NW2",
     "EventCount": 4,
-    "Latitude": 40.0862,
-    "Longitude": -107.9008
+    "Latitude": 40.0168,
+    "Longitude": -107.8805
   },
   {
     "Date": "2025-10-31",
@@ -2860,8 +2860,8 @@ const TRIALS_DATA =
     "Host": "Canine Discovery Corps",
     "TrialTypes": "ELT, NW1, L3C",
     "EventCount": 3,
-    "Latitude": 45.0277,
-    "Longitude": -122.701
+    "Latitude": 45.0606,
+    "Longitude": -122.6595
   },
   {
     "Date": "2025-11-01",
@@ -2869,8 +2869,8 @@ const TRIALS_DATA =
     "Host": "George Carpenter",
     "TrialTypes": "ELT",
     "EventCount": 1,
-    "Latitude": 42.4833,
-    "Longitude": -88.9966
+    "Latitude": 42.4803,
+    "Longitude": -89.0512
   },
   {
     "Date": "2025-11-01",
@@ -2878,8 +2878,8 @@ const TRIALS_DATA =
     "Host": "HeavenScent Sniffers",
     "TrialTypes": "NW3, ELT",
     "EventCount": 2,
-    "Latitude": 42.1273,
-    "Longitude": -71.926
+    "Latitude": 42.1772,
+    "Longitude": -72.0039
   },
   {
     "Date": "2025-11-01",
@@ -2887,8 +2887,8 @@ const TRIALS_DATA =
     "Host": "Elizabeth Dutton",
     "TrialTypes": "SMT",
     "EventCount": 1,
-    "Latitude": 43.4055,
-    "Longitude": -70.4501
+    "Latitude": 43.359,
+    "Longitude": -70.5179
   },
   {
     "Date": "2025-11-01",
@@ -2896,8 +2896,8 @@ const TRIALS_DATA =
     "Host": "Foothills Canine Academy, LLC",
     "TrialTypes": "NW1, NW2, ELT",
     "EventCount": 3,
-    "Latitude": 35.3168,
-    "Longitude": -82.1572
+    "Latitude": 35.3196,
+    "Longitude": -82.1266
   },
   {
     "Date": "2025-11-01",
@@ -2905,8 +2905,8 @@ const TRIALS_DATA =
     "Host": "Firezone GS",
     "TrialTypes": "NW3, ELT",
     "EventCount": 2,
-    "Latitude": 39.5932,
-    "Longitude": -76.6645
+    "Latitude": 39.5464,
+    "Longitude": -76.6043
   },
   {
     "Date": "2025-11-01",
@@ -2914,8 +2914,8 @@ const TRIALS_DATA =
     "Host": "Top Notch Dogs, LLC",
     "TrialTypes": "ELT, ELT-P",
     "EventCount": 2,
-    "Latitude": 41.6069,
-    "Longitude": -73.9404
+    "Latitude": 41.5843,
+    "Longitude": -73.95
   },
   {
     "Date": "2025-11-01",
@@ -2923,8 +2923,8 @@ const TRIALS_DATA =
     "Host": "Georgia Nosework LLC",
     "TrialTypes": "L1C, L3I, L3C, L1I",
     "EventCount": 4,
-    "Latitude": 34.0684,
-    "Longitude": -84.5434
+    "Latitude": 34.1493,
+    "Longitude": -84.4995
   },
   {
     "Date": "2025-11-01",
@@ -2932,8 +2932,8 @@ const TRIALS_DATA =
     "Host": "Nose Work Detectives",
     "TrialTypes": "ELT-S, L1C",
     "EventCount": 2,
-    "Latitude": 45.1969,
-    "Longitude": -123.172
+    "Latitude": 45.2459,
+    "Longitude": -123.2632
   },
   {
     "Date": "2025-11-05",
@@ -2941,8 +2941,8 @@ const TRIALS_DATA =
     "Host": "Pink Biscuit K9s",
     "TrialTypes": "NW3, ELT",
     "EventCount": 2,
-    "Latitude": 34.4389,
-    "Longitude": -119.0607
+    "Latitude": 34.4048,
+    "Longitude": -119.1253
   },
   {
     "Date": "2025-11-07",
@@ -2950,8 +2950,8 @@ const TRIALS_DATA =
     "Host": "Mountain Dogs LLC",
     "TrialTypes": "ELT-S, NW2, ELT",
     "EventCount": 3,
-    "Latitude": 38.5172,
-    "Longitude": -107.827
+    "Latitude": 38.4492,
+    "Longitude": -107.868
   },
   {
     "Date": "2025-11-07",
@@ -2959,8 +2959,8 @@ const TRIALS_DATA =
     "Host": "Agile Paws Dog Sports",
     "TrialTypes": "NW1, NW2",
     "EventCount": 2,
-    "Latitude": 34.1337,
-    "Longitude": -117.5565
+    "Latitude": 34.1289,
+    "Longitude": -117.6141
   },
   {
     "Date": "2025-11-08",
@@ -2968,8 +2968,8 @@ const TRIALS_DATA =
     "Host": "Kiddy Christie",
     "TrialTypes": "NW1, NW2, ELT-S, L1E",
     "EventCount": 4,
-    "Latitude": 44.1837,
-    "Longitude": -123.0915
+    "Latitude": 44.1033,
+    "Longitude": -123.0831
   },
   {
     "Date": "2025-11-08",
@@ -2977,8 +2977,8 @@ const TRIALS_DATA =
     "Host": "Loving Paws Dog Training LLC",
     "TrialTypes": "ELT, NW2",
     "EventCount": 2,
-    "Latitude": 42.6238,
-    "Longitude": -88.5189
+    "Latitude": 42.7219,
+    "Longitude": -88.5382
   },
   {
     "Date": "2025-11-08",
@@ -2986,8 +2986,8 @@ const TRIALS_DATA =
     "Host": "Jen Huot",
     "TrialTypes": "NW3, ELT, ELT-P",
     "EventCount": 3,
-    "Latitude": 38.4795,
-    "Longitude": -122.9772
+    "Latitude": 38.5628,
+    "Longitude": -123.0175
   },
   {
     "Date": "2025-11-08",
@@ -2995,8 +2995,8 @@ const TRIALS_DATA =
     "Host": "Rotts-n-Notts Nosework, LLC",
     "TrialTypes": "NW3, L2E, NW2",
     "EventCount": 3,
-    "Latitude": 39.4849,
-    "Longitude": -74.741
+    "Latitude": 39.4138,
+    "Longitude": -74.6879
   },
   {
     "Date": "2025-11-08",
@@ -3004,8 +3004,8 @@ const TRIALS_DATA =
     "Host": "Paws n' Sniff",
     "TrialTypes": "ELT-P, NW3",
     "EventCount": 2,
-    "Latitude": 40.5882,
-    "Longitude": -76.4161
+    "Latitude": 40.505,
+    "Longitude": -76.3852
   },
   {
     "Date": "2025-11-08",
@@ -3013,8 +3013,8 @@ const TRIALS_DATA =
     "Host": "Patience Unlimited Professional Dog Training",
     "TrialTypes": "NW3, L2C, NW2",
     "EventCount": 3,
-    "Latitude": 32.2043,
-    "Longitude": -110.9711
+    "Latitude": 32.1986,
+    "Longitude": -111.0084
   },
   {
     "Date": "2025-11-11",
@@ -3022,8 +3022,8 @@ const TRIALS_DATA =
     "Host": "Jen Huot",
     "TrialTypes": "ELT-P",
     "EventCount": 1,
-    "Latitude": 38.5336,
-    "Longitude": -122.9654
+    "Latitude": 38.4929,
+    "Longitude": -122.9857
   },
   {
     "Date": "2025-11-12",
@@ -3031,8 +3031,8 @@ const TRIALS_DATA =
     "Host": "Nose Work Detectives, LLC",
     "TrialTypes": "ELT, ELT-P",
     "EventCount": 2,
-    "Latitude": 46.1494,
-    "Longitude": -123.874
+    "Latitude": 46.1507,
+    "Longitude": -123.8322
   },
   {
     "Date": "2025-11-14",
@@ -3040,8 +3040,8 @@ const TRIALS_DATA =
     "Host": "Common Scents K9",
     "TrialTypes": "L1C, L2C, L1I, L2I, NW1",
     "EventCount": 5,
-    "Latitude": 41.9979,
-    "Longitude": -88.234
+    "Latitude": 42.0695,
+    "Longitude": -88.3183
   },
   {
     "Date": "2025-11-14",
@@ -3049,8 +3049,8 @@ const TRIALS_DATA =
     "Host": "Firezone GS",
     "TrialTypes": "ELT, NW3, ELT-S, NW2",
     "EventCount": 4,
-    "Latitude": 39.6976,
-    "Longitude": -76.7041
+    "Latitude": 39.775,
+    "Longitude": -76.7373
   },
   {
     "Date": "2025-11-15",
@@ -3058,8 +3058,8 @@ const TRIALS_DATA =
     "Host": "New Mexico Canine Scent Work, LLC",
     "TrialTypes": "NW3, L1C, NW2",
     "EventCount": 3,
-    "Latitude": 35.0703,
-    "Longitude": -106.6695
+    "Latitude": 35.1321,
+    "Longitude": -106.6144
   },
   {
     "Date": "2025-11-15",
@@ -3067,8 +3067,8 @@ const TRIALS_DATA =
     "Host": "All About The Nose",
     "TrialTypes": "NW3, ELT",
     "EventCount": 2,
-    "Latitude": 33.6195,
-    "Longitude": -96.1501
+    "Latitude": 33.5729,
+    "Longitude": -96.1924
   },
   {
     "Date": "2025-11-15",
@@ -3076,8 +3076,8 @@ const TRIALS_DATA =
     "Host": "Hoppin' in the Hills",
     "TrialTypes": "NW1, NW2",
     "EventCount": 2,
-    "Latitude": 27.482,
-    "Longitude": -82.62
+    "Latitude": 27.4792,
+    "Longitude": -82.5412
   },
   {
     "Date": "2025-11-15",
@@ -3085,8 +3085,8 @@ const TRIALS_DATA =
     "Host": "Your Dog's Place, LLC",
     "TrialTypes": "L1I, NW2, L3I, L3C",
     "EventCount": 4,
-    "Latitude": 41.5622,
-    "Longitude": -74.8357
+    "Latitude": 41.5238,
+    "Longitude": -74.8617
   },
   {
     "Date": "2025-11-15",
@@ -3094,8 +3094,8 @@ const TRIALS_DATA =
     "Host": "Kaye Stevenson",
     "TrialTypes": "NW2, NW1, L1E",
     "EventCount": 3,
-    "Latitude": 32.7201,
-    "Longitude": -86.4139
+    "Latitude": 32.6397,
+    "Longitude": -86.4149
   },
   {
     "Date": "2025-11-15",
@@ -3103,8 +3103,8 @@ const TRIALS_DATA =
     "Host": "By A Nose Nosework",
     "TrialTypes": "ELT",
     "EventCount": 1,
-    "Latitude": 32.3623,
-    "Longitude": -86.2996
+    "Latitude": 32.3909,
+    "Longitude": -86.3122
   },
   {
     "Date": "2025-11-15",
@@ -3112,8 +3112,8 @@ const TRIALS_DATA =
     "Host": "Trust Your Dog K9 Events",
     "TrialTypes": "NW3, ELT",
     "EventCount": 2,
-    "Latitude": 45.3125,
-    "Longitude": -121.9575
+    "Latitude": 45.3672,
+    "Longitude": -121.9862
   },
   {
     "Date": "2025-11-17",
@@ -3121,8 +3121,8 @@ const TRIALS_DATA =
     "Host": "For the Love of Dogs NY LLC",
     "TrialTypes": "NW3, ELT",
     "EventCount": 2,
-    "Latitude": 42.3472,
-    "Longitude": -71.5903
+    "Latitude": 42.3911,
+    "Longitude": -71.58
   },
   {
     "Date": "2025-11-21",
@@ -3130,8 +3130,8 @@ const TRIALS_DATA =
     "Host": "Shamrock Pot Of Gold K9 Scenter",
     "TrialTypes": "NW3, ELT-S, NW2, NW1, L1C, ELT",
     "EventCount": 6,
-    "Latitude": 38.912,
-    "Longitude": -75.5457
+    "Latitude": 38.893,
+    "Longitude": -75.5889
   },
   {
     "Date": "2025-11-21",
@@ -3139,8 +3139,8 @@ const TRIALS_DATA =
     "Host": "Gentle Touch Pet Training",
     "TrialTypes": "NW3",
     "EventCount": 1,
-    "Latitude": 35.3309,
-    "Longitude": -120.3937
+    "Latitude": 35.3593,
+    "Longitude": -120.3978
   },
   {
     "Date": "2025-11-22",
@@ -3148,8 +3148,8 @@ const TRIALS_DATA =
     "Host": "Red Huskies",
     "TrialTypes": "SMT",
     "EventCount": 1,
-    "Latitude": 39.0625,
-    "Longitude": -76.5548
+    "Latitude": 39.0109,
+    "Longitude": -76.639
   },
   {
     "Date": "2025-11-22",
@@ -3157,8 +3157,8 @@ const TRIALS_DATA =
     "Host": "Linda Culliton",
     "TrialTypes": "NW3, ELT",
     "EventCount": 2,
-    "Latitude": 30.7145,
-    "Longitude": -86.1433
+    "Latitude": 30.7259,
+    "Longitude": -86.1042
   },
   {
     "Date": "2025-11-22",
@@ -3166,8 +3166,8 @@ const TRIALS_DATA =
     "Host": "Mountain Dogs, LLC",
     "TrialTypes": "ELT, NW3, ELT-S, NW2",
     "EventCount": 4,
-    "Latitude": 38.8156,
-    "Longitude": -107.8368
+    "Latitude": 38.8754,
+    "Longitude": -107.8911
   },
   {
     "Date": "2025-11-22",
@@ -3175,8 +3175,8 @@ const TRIALS_DATA =
     "Host": "MasterPeace Dog Training",
     "TrialTypes": "L3C, NW1, NW2",
     "EventCount": 3,
-    "Latitude": 42.0316,
-    "Longitude": -71.2012
+    "Latitude": 42.0674,
+    "Longitude": -71.2847
   },
   {
     "Date": "2025-11-22",
@@ -3184,8 +3184,8 @@ const TRIALS_DATA =
     "Host": "Paws n' Sniff",
     "TrialTypes": "L1C, NW1, L2I, L2E",
     "EventCount": 4,
-    "Latitude": 40.6067,
-    "Longitude": -75.2161
+    "Latitude": 40.5706,
+    "Longitude": -75.2159
   },
   {
     "Date": "2025-11-22",
@@ -3193,8 +3193,8 @@ const TRIALS_DATA =
     "Host": "Scent Work Across Texas",
     "TrialTypes": "ELT-S, NW2, NW1, L1I",
     "EventCount": 4,
-    "Latitude": 30.5819,
-    "Longitude": -98.2574
+    "Latitude": 30.6187,
+    "Longitude": -98.2709
   },
   {
     "Date": "2025-11-22",
@@ -3202,8 +3202,8 @@ const TRIALS_DATA =
     "Host": "K9 InScentives",
     "TrialTypes": "NW3, NW2",
     "EventCount": 2,
-    "Latitude": 39.9218,
-    "Longitude": -74.8065
+    "Latitude": 39.8576,
+    "Longitude": -74.8621
   },
   {
     "Date": "2025-11-22",
@@ -3211,8 +3211,8 @@ const TRIALS_DATA =
     "Host": "Dogs Make Scents",
     "TrialTypes": "ELT, L1E, L1C",
     "EventCount": 3,
-    "Latitude": 41.9524,
-    "Longitude": -71.237
+    "Latitude": 41.9507,
+    "Longitude": -71.1404
   },
   {
     "Date": "2025-11-22",
@@ -3220,8 +3220,8 @@ const TRIALS_DATA =
     "Host": "Loving Paws Dog Training, LLC",
     "TrialTypes": "ELT, ELT-P",
     "EventCount": 2,
-    "Latitude": 42.4945,
-    "Longitude": -88.0836
+    "Latitude": 42.5646,
+    "Longitude": -88.0686
   },
   {
     "Date": "2025-11-22",
@@ -3229,8 +3229,8 @@ const TRIALS_DATA =
     "Host": "Dogs Have Amazing Noses, LLC",
     "TrialTypes": "NW3, ELT",
     "EventCount": 2,
-    "Latitude": 35.9367,
-    "Longitude": -86.5301
+    "Latitude": 36.0096,
+    "Longitude": -86.4878
   },
   {
     "Date": "2025-11-28",
@@ -3238,8 +3238,8 @@ const TRIALS_DATA =
     "Host": "JavaK9s, LLC",
     "TrialTypes": "NW3, ELT-S",
     "EventCount": 2,
-    "Latitude": 33.4916,
-    "Longitude": -117.7431
+    "Latitude": 33.4219,
+    "Longitude": -117.6996
   },
   {
     "Date": "2025-11-28",
@@ -3247,8 +3247,8 @@ const TRIALS_DATA =
     "Host": "The Bay Team",
     "TrialTypes": "NW2, NW1",
     "EventCount": 2,
-    "Latitude": 37.3324,
-    "Longitude": -121.8496
+    "Latitude": 37.2883,
+    "Longitude": -121.9026
   },
   {
     "Date": "2025-11-29",
@@ -3256,8 +3256,8 @@ const TRIALS_DATA =
     "Host": "Georgia Nosework",
     "TrialTypes": "ELT",
     "EventCount": 1,
-    "Latitude": 34.0961,
-    "Longitude": -84.2883
+    "Latitude": 34.0612,
+    "Longitude": -84.3018
   },
   {
     "Date": "2025-11-29",
@@ -3265,8 +3265,8 @@ const TRIALS_DATA =
     "Host": "Savvy Dog Sports",
     "TrialTypes": "ELT, NW2",
     "EventCount": 2,
-    "Latitude": 42.8845,
-    "Longitude": -77.2904
+    "Latitude": 42.8269,
+    "Longitude": -77.3191
   },
   {
     "Date": "2025-11-29",
@@ -3274,8 +3274,8 @@ const TRIALS_DATA =
     "Host": "Gretchen Hofheins-Wackerfuss",
     "TrialTypes": "ELT-S, ELT-P",
     "EventCount": 2,
-    "Latitude": 44.867,
-    "Longitude": -92.9833
+    "Latitude": 44.8136,
+    "Longitude": -92.9442
   },
   {
     "Date": "2025-11-29",
@@ -3283,8 +3283,8 @@ const TRIALS_DATA =
     "Host": "Sirius K9 Solutions",
     "TrialTypes": "NW3, L3I, ELT-S",
     "EventCount": 3,
-    "Latitude": 40.6116,
-    "Longitude": -74.8041
+    "Latitude": 40.636,
+    "Longitude": -74.8632
   },
   {
     "Date": "2025-12-05",
@@ -3292,8 +3292,8 @@ const TRIALS_DATA =
     "Host": "Red Huskies",
     "TrialTypes": "ELT, ELT-P, ELT-S",
     "EventCount": 3,
-    "Latitude": 38.9225,
-    "Longitude": -76.7044
+    "Latitude": 38.904,
+    "Longitude": -76.7724
   },
   {
     "Date": "2025-12-06",
@@ -3301,8 +3301,8 @@ const TRIALS_DATA =
     "Host": "Chesapeake Search Dogs",
     "TrialTypes": "NW3, NW2, L2C",
     "EventCount": 3,
-    "Latitude": 38.9949,
-    "Longitude": -76.534
+    "Latitude": 39.0117,
+    "Longitude": -76.5212
   },
   {
     "Date": "2025-12-06",
@@ -3310,8 +3310,8 @@ const TRIALS_DATA =
     "Host": "Northwest K9 Sniffers",
     "TrialTypes": "L1C, L2C, NW3",
     "EventCount": 3,
-    "Latitude": 47.2657,
-    "Longitude": -122.2748
+    "Latitude": 47.3336,
+    "Longitude": -122.1815
   },
   {
     "Date": "2025-12-06",
@@ -3319,8 +3319,8 @@ const TRIALS_DATA =
     "Host": "About Face K9 Academy and Let's Talk Dogs",
     "TrialTypes": "NW3, NW1",
     "EventCount": 2,
-    "Latitude": 46.7504,
-    "Longitude": -122.9643
+    "Latitude": 46.7404,
+    "Longitude": -122.9569
   },
   {
     "Date": "2025-12-06",
@@ -3328,8 +3328,8 @@ const TRIALS_DATA =
     "Host": "Pink Biscuit K9s",
     "TrialTypes": "NW1, NW2, ELT",
     "EventCount": 3,
-    "Latitude": 34.4107,
-    "Longitude": -118.872
+    "Latitude": 34.409,
+    "Longitude": -118.8972
   },
   {
     "Date": "2025-12-06",
@@ -3337,8 +3337,8 @@ const TRIALS_DATA =
     "Host": "Southeast Scent Work Alliance, LLC",
     "TrialTypes": "ELT, NW3",
     "EventCount": 2,
-    "Latitude": 33.3829,
-    "Longitude": -86.844
+    "Latitude": 33.3057,
+    "Longitude": -86.8645
   },
   {
     "Date": "2025-12-06",
@@ -3346,8 +3346,8 @@ const TRIALS_DATA =
     "Host": "Steel City Nosework, LLC",
     "TrialTypes": "NW3, ELT-S, NW1",
     "EventCount": 3,
-    "Latitude": 40.7855,
-    "Longitude": -79.5077
+    "Latitude": 40.8379,
+    "Longitude": -79.5329
   },
   {
     "Date": "2025-12-06",
@@ -3355,8 +3355,8 @@ const TRIALS_DATA =
     "Host": "Your Dog's Place, LLC",
     "TrialTypes": "L2I, L3V, NW3",
     "EventCount": 3,
-    "Latitude": 41.2854,
-    "Longitude": -75.2716
+    "Latitude": 41.296,
+    "Longitude": -75.3419
   },
   {
     "Date": "2025-12-07",
@@ -3364,8 +3364,8 @@ const TRIALS_DATA =
     "Host": "Your Dog Knows, LLC",
     "TrialTypes": "NW1",
     "EventCount": 1,
-    "Latitude": 26.5661,
-    "Longitude": -81.9721
+    "Latitude": 26.5486,
+    "Longitude": -81.9755
   },
   {
     "Date": "2025-12-12",
@@ -3373,8 +3373,8 @@ const TRIALS_DATA =
     "Host": "Patricia Grassey",
     "TrialTypes": "NW3, ELT, ELT-P",
     "EventCount": 3,
-    "Latitude": 40.2143,
-    "Longitude": -75.7689
+    "Latitude": 40.2573,
+    "Longitude": -75.7268
   },
   {
     "Date": "2025-12-12",
@@ -3382,8 +3382,8 @@ const TRIALS_DATA =
     "Host": "Shamrock Pot Of Gold K9 Scenter",
     "TrialTypes": "NW3, ELT, ELT-S, NW1",
     "EventCount": 4,
-    "Latitude": 40.5752,
-    "Longitude": -74.9392
+    "Latitude": 40.6113,
+    "Longitude": -74.9471
   },
   {
     "Date": "2025-12-13",
@@ -3391,8 +3391,8 @@ const TRIALS_DATA =
     "Host": "River Poodles Training, LLC",
     "TrialTypes": "ELT-P, ELT-S, L2C",
     "EventCount": 3,
-    "Latitude": 29.1685,
-    "Longitude": -81.3201
+    "Latitude": 29.1095,
+    "Longitude": -81.371
   },
   {
     "Date": "2025-12-13",
@@ -3400,8 +3400,8 @@ const TRIALS_DATA =
     "Host": "South Coast Scent Dogs",
     "TrialTypes": "NW3, ELT",
     "EventCount": 2,
-    "Latitude": 42.0571,
-    "Longitude": -71.1466
+    "Latitude": 41.9943,
+    "Longitude": -71.1067
   },
   {
     "Date": "2025-12-13",
@@ -3409,8 +3409,8 @@ const TRIALS_DATA =
     "Host": "Uber Dog and Rewarding Rover LLC",
     "TrialTypes": "NW2",
     "EventCount": 1,
-    "Latitude": 33.1706,
-    "Longitude": -117.1112
+    "Latitude": 33.1185,
+    "Longitude": -117.1218
   },
   {
     "Date": "2025-12-13",
@@ -3418,8 +3418,8 @@ const TRIALS_DATA =
     "Host": "Trained to Trust LLC",
     "TrialTypes": "ELT, ELT-S, NW2",
     "EventCount": 3,
-    "Latitude": 34.9808,
-    "Longitude": -82.1946
+    "Latitude": 34.9714,
+    "Longitude": -82.2601
   },
   {
     "Date": "2025-12-13",
@@ -3427,8 +3427,8 @@ const TRIALS_DATA =
     "Host": "Doglandia, LLC",
     "TrialTypes": "NW3, ELT",
     "EventCount": 2,
-    "Latitude": 44.8816,
-    "Longitude": -123.2176
+    "Latitude": 44.8501,
+    "Longitude": -123.2131
   },
   {
     "Date": "2025-12-13",
@@ -3436,8 +3436,8 @@ const TRIALS_DATA =
     "Host": "Red Huskies",
     "TrialTypes": "NW3, ELT",
     "EventCount": 2,
-    "Latitude": 39.6117,
-    "Longitude": -77.0061
+    "Latitude": 39.5968,
+    "Longitude": -77.0257
   },
   {
     "Date": "2025-12-16",
@@ -3445,8 +3445,8 @@ const TRIALS_DATA =
     "Host": "Right Choice Dog Training LLC",
     "TrialTypes": "ELT",
     "EventCount": 1,
-    "Latitude": 33.9801,
-    "Longitude": -84.194
+    "Latitude": 34.003,
+    "Longitude": -84.1064
   },
   {
     "Date": "2025-12-20",
@@ -3454,8 +3454,8 @@ const TRIALS_DATA =
     "Host": "Georgia Nosework LLC",
     "TrialTypes": "SMT, ELT",
     "EventCount": 2,
-    "Latitude": 34.2122,
-    "Longitude": -84.1507
+    "Latitude": 34.2395,
+    "Longitude": -84.1016
   },
   {
     "Date": "2025-12-20",
@@ -3463,8 +3463,8 @@ const TRIALS_DATA =
     "Host": "Happy Dog Concepts, LLC",
     "TrialTypes": "ELT-P",
     "EventCount": 1,
-    "Latitude": 38.8382,
-    "Longitude": -90.3655
+    "Latitude": 38.8414,
+    "Longitude": -90.3536
   },
   {
     "Date": "2025-12-20",
@@ -3472,8 +3472,8 @@ const TRIALS_DATA =
     "Host": "Helix Fairweather & Doglandia, LLC",
     "TrialTypes": "NW3, ELT",
     "EventCount": 2,
-    "Latitude": 44.9379,
-    "Longitude": -123.0054
+    "Latitude": 44.9671,
+    "Longitude": -123.0019
   },
   {
     "Date": "2025-12-20",
@@ -3481,8 +3481,8 @@ const TRIALS_DATA =
     "Host": "WestInn Kennels",
     "TrialTypes": "NW1, NW2, NW3",
     "EventCount": 3,
-    "Latitude": 39.0834,
-    "Longitude": -91.0911
+    "Latitude": 39.0801,
+    "Longitude": -91.0378
   },
   {
     "Date": "2025-12-20",
@@ -3490,8 +3490,8 @@ const TRIALS_DATA =
     "Host": "Two Nosey Girls",
     "TrialTypes": "NW3, NW1",
     "EventCount": 2,
-    "Latitude": 37.9093,
-    "Longitude": -121.3336
+    "Latitude": 37.9969,
+    "Longitude": -121.295
   },
   {
     "Date": "2025-12-27",
@@ -3499,8 +3499,8 @@ const TRIALS_DATA =
     "Host": "Daphne Melillo",
     "TrialTypes": "NW2, NW1",
     "EventCount": 2,
-    "Latitude": 32.6456,
-    "Longitude": -85.4982
+    "Latitude": 32.5663,
+    "Longitude": -85.504
   },
   {
     "Date": "2025-12-27",
@@ -3508,8 +3508,8 @@ const TRIALS_DATA =
     "Host": "Paws 4 Thought Dog Training, LLC",
     "TrialTypes": "L1V, NW2, NW1, L1I",
     "EventCount": 4,
-    "Latitude": 40.2232,
-    "Longitude": -103.8025
+    "Latitude": 40.2701,
+    "Longitude": -103.8261
   },
   {
     "Date": "2025-12-27",
@@ -3517,8 +3517,8 @@ const TRIALS_DATA =
     "Host": "For the Love of Dogs NY LLC",
     "TrialTypes": "NW3, ELT-S, ELT",
     "EventCount": 3,
-    "Latitude": 40.8967,
-    "Longitude": -73.8071
+    "Latitude": 40.8891,
+    "Longitude": -73.7393
   },
   {
     "Date": "2025-12-27",
@@ -3526,8 +3526,8 @@ const TRIALS_DATA =
     "Host": "Saints2Source",
     "TrialTypes": "NW1, NW2, L2E, L2C",
     "EventCount": 4,
-    "Latitude": 41.0457,
-    "Longitude": -73.7778
+    "Latitude": 41.0415,
+    "Longitude": -73.7803
   },
   {
     "Date": "2025-12-28",
@@ -3535,8 +3535,8 @@ const TRIALS_DATA =
     "Host": "Patricia Grassey",
     "TrialTypes": "ELT, ELT-P, NW3",
     "EventCount": 3,
-    "Latitude": 39.9928,
-    "Longitude": -75.6333
+    "Latitude": 40.0028,
+    "Longitude": -75.5995
   },
   {
     "Date": "2025-12-28",
@@ -3544,8 +3544,8 @@ const TRIALS_DATA =
     "Host": "Think Pawsitive Dog Training",
     "TrialTypes": "NW2, NW1",
     "EventCount": 2,
-    "Latitude": 43.0153,
-    "Longitude": -88.3548
+    "Latitude": 43.107,
+    "Longitude": -88.3554
   },
   {
     "Date": "2025-12-29",
@@ -3553,8 +3553,8 @@ const TRIALS_DATA =
     "Host": "Bay State Sniffers",
     "TrialTypes": "ELT, ELT-P",
     "EventCount": 2,
-    "Latitude": 41.6953,
-    "Longitude": -71.2689
+    "Latitude": 41.7059,
+    "Longitude": -71.291
   },
   {
     "Date": "2026-01-02",
@@ -3562,8 +3562,8 @@ const TRIALS_DATA =
     "Host": "Red Huskies",
     "TrialTypes": "NW3, ELT, ELT-S",
     "EventCount": 3,
-    "Latitude": 39.7186,
-    "Longitude": -77.2927
+    "Latitude": 39.7061,
+    "Longitude": -77.3678
   },
   {
     "Date": "2026-01-03",
@@ -3571,8 +3571,8 @@ const TRIALS_DATA =
     "Host": "Linda Buchanan",
     "TrialTypes": "NW3, ELT-P",
     "EventCount": 2,
-    "Latitude": 33.2553,
-    "Longitude": -117.1861
+    "Latitude": 33.303,
+    "Longitude": -117.2385
   },
   {
     "Date": "2026-01-03",
@@ -3580,8 +3580,8 @@ const TRIALS_DATA =
     "Host": "Hoppin' in the Hills",
     "TrialTypes": "NW3, ELT",
     "EventCount": 2,
-    "Latitude": 29.9569,
-    "Longitude": -81.6426
+    "Latitude": 29.9676,
+    "Longitude": -81.6587
   },
   {
     "Date": "2026-01-03",
@@ -3589,8 +3589,8 @@ const TRIALS_DATA =
     "Host": "Rachel Hawkins",
     "TrialTypes": "NW3, NW2",
     "EventCount": 2,
-    "Latitude": 35.7228,
-    "Longitude": -83.988
+    "Latitude": 35.7682,
+    "Longitude": -83.9714
   },
   {
     "Date": "2026-01-03",
@@ -3598,8 +3598,8 @@ const TRIALS_DATA =
     "Host": "Southeast Scent Work Alliance, LLC",
     "TrialTypes": "NW1",
     "EventCount": 1,
-    "Latitude": 33.1093,
-    "Longitude": -86.8258
+    "Latitude": 33.0681,
+    "Longitude": -86.8189
   },
   {
     "Date": "2026-01-09",
@@ -3607,8 +3607,8 @@ const TRIALS_DATA =
     "Host": "Paws Plus Training, LLC",
     "TrialTypes": "NW3, NW1, NW2, ELT",
     "EventCount": 4,
-    "Latitude": 37.5028,
-    "Longitude": -76.4812
+    "Latitude": 37.5345,
+    "Longitude": -76.4904
   },
   {
     "Date": "2026-01-09",
@@ -3616,8 +3616,8 @@ const TRIALS_DATA =
     "Host": "Patricia Grassey",
     "TrialTypes": "NW3, NW2, NW1, L2I",
     "EventCount": 4,
-    "Latitude": 40.173,
-    "Longitude": -75.5789
+    "Latitude": 40.1929,
+    "Longitude": -75.5707
   },
   {
     "Date": "2026-01-10",
@@ -3625,8 +3625,8 @@ const TRIALS_DATA =
     "Host": "Run Spot Jump Dog Training",
     "TrialTypes": "ELT",
     "EventCount": 1,
-    "Latitude": 34.1879,
-    "Longitude": -84.5076
+    "Latitude": 34.2414,
+    "Longitude": -84.5342
   },
   {
     "Date": "2026-01-10",
@@ -3634,8 +3634,8 @@ const TRIALS_DATA =
     "Host": "Scent Work Across Texas",
     "TrialTypes": "ELT-S, L2C, NW3",
     "EventCount": 3,
-    "Latitude": 30.4425,
-    "Longitude": -97.606
+    "Latitude": 30.4537,
+    "Longitude": -97.5844
   },
   {
     "Date": "2026-01-10",
@@ -3643,8 +3643,8 @@ const TRIALS_DATA =
     "Host": "Pink Biscuit K9s",
     "TrialTypes": "NW1, NW2, ELT",
     "EventCount": 3,
-    "Latitude": 34.4025,
-    "Longitude": -118.601
+    "Latitude": 34.4495,
+    "Longitude": -118.5701
   },
   {
     "Date": "2026-01-17",
@@ -3652,8 +3652,8 @@ const TRIALS_DATA =
     "Host": "By A Nose Nosework",
     "TrialTypes": "NW3",
     "EventCount": 1,
-    "Latitude": 32.8143,
-    "Longitude": -86.6507
+    "Latitude": 32.7894,
+    "Longitude": -86.6499
   },
   {
     "Date": "2026-01-17",
@@ -3661,8 +3661,8 @@ const TRIALS_DATA =
     "Host": "River Poodles Training, LLC",
     "TrialTypes": "NW1, NW2, L1V, L1E",
     "EventCount": 4,
-    "Latitude": 29.6825,
-    "Longitude": -82.0246
+    "Latitude": 29.7353,
+    "Longitude": -82.09
   },
   {
     "Date": "2026-01-17",
@@ -3670,8 +3670,8 @@ const TRIALS_DATA =
     "Host": "For the Love of Dogs NY LLC",
     "TrialTypes": "NW3, ELT",
     "EventCount": 2,
-    "Latitude": 40.9522,
-    "Longitude": -73.7888
+    "Latitude": 40.9144,
+    "Longitude": -73.8043
   },
   {
     "Date": "2026-01-17",
@@ -3679,8 +3679,8 @@ const TRIALS_DATA =
     "Host": "Rewarding Rover LLC and Uberdog",
     "TrialTypes": "ELT, NW3",
     "EventCount": 2,
-    "Latitude": 33.1084,
-    "Longitude": -117.2066
+    "Latitude": 33.1374,
+    "Longitude": -117.1965
   },
   {
     "Date": "2026-01-17",
@@ -3688,8 +3688,8 @@ const TRIALS_DATA =
     "Host": "The Doggie Spot, LLC",
     "TrialTypes": "ELT, NW3, NW2",
     "EventCount": 3,
-    "Latitude": 35.2649,
-    "Longitude": -96.973
+    "Latitude": 35.3024,
+    "Longitude": -96.9768
   },
   {
     "Date": "2026-01-19",
@@ -3697,8 +3697,8 @@ const TRIALS_DATA =
     "Host": "Agile Paws Dog Sports",
     "TrialTypes": "NW3, ELT-P",
     "EventCount": 2,
-    "Latitude": 34.0192,
-    "Longitude": -117.1377
+    "Latitude": 34.0286,
+    "Longitude": -117.1407
   },
   {
     "Date": "2026-01-20",
@@ -3706,8 +3706,8 @@ const TRIALS_DATA =
     "Host": "Dogs Have Amazing Noses, LLC",
     "TrialTypes": "ELT",
     "EventCount": 1,
-    "Latitude": 35.8662,
-    "Longitude": -86.3639
+    "Latitude": 35.8141,
+    "Longitude": -86.3916
   },
   {
     "Date": "2026-01-23",
@@ -3715,8 +3715,8 @@ const TRIALS_DATA =
     "Host": "Georgia Nosework, LLC",
     "TrialTypes": "NW3, ELT",
     "EventCount": 2,
-    "Latitude": 34.3045,
-    "Longitude": -85.1875
+    "Latitude": 34.235,
+    "Longitude": -85.1862
   },
   {
     "Date": "2026-01-30",
@@ -3724,8 +3724,8 @@ const TRIALS_DATA =
     "Host": "Beyond Elevation K9 Training",
     "TrialTypes": "NW1, NW2",
     "EventCount": 2,
-    "Latitude": 40.4161,
-    "Longitude": -104.7043
+    "Latitude": 40.3847,
+    "Longitude": -104.7109
   },
   {
     "Date": "2026-01-31",
@@ -3733,8 +3733,8 @@ const TRIALS_DATA =
     "Host": "Fair Play Labradors",
     "TrialTypes": "ELT-S, L2C, NW1, L1E",
     "EventCount": 4,
-    "Latitude": 38.9137,
-    "Longitude": -75.82
+    "Latitude": 38.8944,
+    "Longitude": -75.8263
   },
   {
     "Date": "2026-01-31",
@@ -3742,8 +3742,8 @@ const TRIALS_DATA =
     "Host": "Patience Unlimited Professional Dog Training",
     "TrialTypes": "NW3, ELT-S, L1V",
     "EventCount": 3,
-    "Latitude": 32.2312,
-    "Longitude": -110.9297
+    "Latitude": 32.1918,
+    "Longitude": -110.9679
   },
   {
     "Date": "2026-02-07",
@@ -3751,8 +3751,8 @@ const TRIALS_DATA =
     "Host": "Rotts n Notts Nosework",
     "TrialTypes": "ELT, NW3",
     "EventCount": 2,
-    "Latitude": 40.1388,
-    "Longitude": -74.1968
+    "Latitude": 40.1216,
+    "Longitude": -74.2257
   },
   {
     "Date": "2026-02-07",
@@ -3760,8 +3760,8 @@ const TRIALS_DATA =
     "Host": "Dogs Have Amazing Noses, LLC",
     "TrialTypes": "ELT, NW1",
     "EventCount": 2,
-    "Latitude": 35.8293,
-    "Longitude": -86.3518
+    "Latitude": 35.8398,
+    "Longitude": -86.3555
   },
   {
     "Date": "2026-02-13",
@@ -3769,8 +3769,8 @@ const TRIALS_DATA =
     "Host": "Firezone GS",
     "TrialTypes": "ELT-P, NW3, L3I, NW2",
     "EventCount": 4,
-    "Latitude": 39.5519,
-    "Longitude": -76.1274
+    "Latitude": 39.5469,
+    "Longitude": -76.1071
   },
   {
     "Date": "2026-02-13",
@@ -3778,8 +3778,8 @@ const TRIALS_DATA =
     "Host": "Rewarding Rover LLC and Uberdog",
     "TrialTypes": "ELT, L1C, L2C",
     "EventCount": 3,
-    "Latitude": 33.2183,
-    "Longitude": -117.2694
+    "Latitude": 33.2157,
+    "Longitude": -117.2718
   },
   {
     "Date": "2026-02-14",
@@ -3787,8 +3787,8 @@ const TRIALS_DATA =
     "Host": "Right Choice Dog Training, LLC",
     "TrialTypes": "NW3",
     "EventCount": 1,
-    "Latitude": 34.6081,
-    "Longitude": -83.5319
+    "Latitude": 34.6462,
+    "Longitude": -83.5462
   },
   {
     "Date": "2026-02-14",
@@ -3796,8 +3796,8 @@ const TRIALS_DATA =
     "Host": "Red Huskies",
     "TrialTypes": "L1C, NW1, ELT-S, ELT",
     "EventCount": 4,
-    "Latitude": 39.0804,
-    "Longitude": -77.0208
+    "Latitude": 39.1123,
+    "Longitude": -77.0233
   },
   {
     "Date": "2026-02-14",
@@ -3805,8 +3805,8 @@ const TRIALS_DATA =
     "Host": "Shamrock Pot Of Gold K9 Scenter",
     "TrialTypes": "ELT, ELT-S, NW1",
     "EventCount": 3,
-    "Latitude": 40.5065,
-    "Longitude": -74.8937
+    "Latitude": 40.5249,
+    "Longitude": -74.8213
   },
   {
     "Date": "2026-02-14",
@@ -3814,8 +3814,8 @@ const TRIALS_DATA =
     "Host": "SCENTwork.org",
     "TrialTypes": "NW2, ELT",
     "EventCount": 2,
-    "Latitude": 34.2184,
-    "Longitude": -118.5075
+    "Latitude": 34.198,
+    "Longitude": -118.5223
   },
   {
     "Date": "2026-02-14",
@@ -3823,8 +3823,8 @@ const TRIALS_DATA =
     "Host": "All About The Nose",
     "TrialTypes": "NW3, NW2, NW1",
     "EventCount": 3,
-    "Latitude": 33.7569,
-    "Longitude": -96.7104
+    "Latitude": 33.7959,
+    "Longitude": -96.6362
   },
   {
     "Date": "2026-02-14",
@@ -3832,8 +3832,8 @@ const TRIALS_DATA =
     "Host": "The Sniffing Hound",
     "TrialTypes": "NW3, ELT, ELT-P",
     "EventCount": 3,
-    "Latitude": 40.0192,
-    "Longitude": -75.4289
+    "Latitude": 40.0459,
+    "Longitude": -75.4359
   },
   {
     "Date": "2026-02-15",
@@ -3841,8 +3841,8 @@ const TRIALS_DATA =
     "Host": "Agile Paws Dog Sports",
     "TrialTypes": "NW3",
     "EventCount": 1,
-    "Latitude": 33.9967,
-    "Longitude": -117.6759
+    "Latitude": 33.9951,
+    "Longitude": -117.6833
   },
   {
     "Date": "2026-02-15",
@@ -3850,8 +3850,8 @@ const TRIALS_DATA =
     "Host": "For the Love of Dogs NY LLC",
     "TrialTypes": "ELT-P, NW3, ELT",
     "EventCount": 3,
-    "Latitude": 40.9134,
-    "Longitude": -73.8136
+    "Latitude": 40.9278,
+    "Longitude": -73.7789
   },
   {
     "Date": "2026-02-20",
@@ -3859,8 +3859,8 @@ const TRIALS_DATA =
     "Host": "Marin Humane",
     "TrialTypes": "L2C, L1I, NW3",
     "EventCount": 3,
-    "Latitude": 38.0111,
-    "Longitude": -122.3357
+    "Latitude": 38.0029,
+    "Longitude": -122.4184
   },
   {
     "Date": "2026-02-21",
@@ -3868,8 +3868,8 @@ const TRIALS_DATA =
     "Host": "Hoppin' in the Hills",
     "TrialTypes": "NW3, ELT",
     "EventCount": 2,
-    "Latitude": 27.9456,
-    "Longitude": -82.7989
+    "Latitude": 27.9702,
+    "Longitude": -82.7777
   },
   {
     "Date": "2026-02-21",
@@ -3877,8 +3877,8 @@ const TRIALS_DATA =
     "Host": "Wells Creek Dog Training",
     "TrialTypes": "NW1, NW2",
     "EventCount": 2,
-    "Latitude": 44.0897,
-    "Longitude": -123.3639
+    "Latitude": 44.059,
+    "Longitude": -123.3769
   },
   {
     "Date": "2026-02-22",
@@ -3886,8 +3886,8 @@ const TRIALS_DATA =
     "Host": "Patience Unlimited Professional Dog Training",
     "TrialTypes": "ELT, ELT-P",
     "EventCount": 2,
-    "Latitude": 31.9629,
-    "Longitude": -110.2704
+    "Latitude": 32.0152,
+    "Longitude": -110.325
   },
   {
     "Date": "2026-02-24",
@@ -3895,8 +3895,8 @@ const TRIALS_DATA =
     "Host": "Gentle Touch Pet Training",
     "TrialTypes": "ELT-S, L3I",
     "EventCount": 2,
-    "Latitude": 35.6376,
-    "Longitude": -120.7349
+    "Latitude": 35.6561,
+    "Longitude": -120.6465
   },
   {
     "Date": "2026-02-28",
@@ -3904,8 +3904,8 @@ const TRIALS_DATA =
     "Host": "Right Choice Dog Training, LLC",
     "TrialTypes": "NW1, L2I, NW2",
     "EventCount": 3,
-    "Latitude": 34.081,
-    "Longitude": -83.2478
+    "Latitude": 34.103,
+    "Longitude": -83.2305
   },
   {
     "Date": "2026-02-28",
@@ -3913,8 +3913,8 @@ const TRIALS_DATA =
     "Host": "River Poodles Training, LLC",
     "TrialTypes": "SMT",
     "EventCount": 1,
-    "Latitude": 29.8103,
-    "Longitude": -82.0362
+    "Latitude": 29.7701,
+    "Longitude": -82.0406
   },
   {
     "Date": "2026-02-28",
@@ -3922,8 +3922,8 @@ const TRIALS_DATA =
     "Host": "Red Huskies",
     "TrialTypes": "L3C, L1I, NW2",
     "EventCount": 3,
-    "Latitude": 39.374,
-    "Longitude": -76.5748
+    "Latitude": 39.3909,
+    "Longitude": -76.6132
   },
   {
     "Date": "2026-02-28",
@@ -3931,8 +3931,8 @@ const TRIALS_DATA =
     "Host": "Nose Work Detectives, LLC",
     "TrialTypes": "SMT",
     "EventCount": 1,
-    "Latitude": 45.2836,
-    "Longitude": -121.2183
+    "Latitude": 45.2879,
+    "Longitude": -121.1939
   },
   {
     "Date": "2026-02-28",
@@ -3940,8 +3940,8 @@ const TRIALS_DATA =
     "Host": "Whole Dog Institute, LLC",
     "TrialTypes": "ELT, ELT-S, NW1",
     "EventCount": 3,
-    "Latitude": 35.6943,
-    "Longitude": -77.883
+    "Latitude": 35.6813,
+    "Longitude": -77.8706
   },
   {
     "Date": "2026-03-06",
@@ -3949,8 +3949,8 @@ const TRIALS_DATA =
     "Host": "Paws Plus Training, LLC",
     "TrialTypes": "NW3, NW1, NW2, ELT",
     "EventCount": 4,
-    "Latitude": 37.3973,
-    "Longitude": -77.5331
+    "Latitude": 37.3622,
+    "Longitude": -77.6037
   },
   {
     "Date": "2026-03-06",
@@ -3958,8 +3958,8 @@ const TRIALS_DATA =
     "Host": "For Your K9, Inc",
     "TrialTypes": "NW3, NW1, NW2",
     "EventCount": 3,
-    "Latitude": 42.0163,
-    "Longitude": -88.3264
+    "Latitude": 42.0075,
+    "Longitude": -88.2711
   },
   {
     "Date": "2026-03-06",
@@ -3967,8 +3967,8 @@ const TRIALS_DATA =
     "Host": "JavaK9s, LLC",
     "TrialTypes": "NW3, ELT",
     "EventCount": 2,
-    "Latitude": 34.1717,
-    "Longitude": -118.7801
+    "Latitude": 34.1229,
+    "Longitude": -118.7633
   },
   {
     "Date": "2026-03-07",
@@ -3976,8 +3976,8 @@ const TRIALS_DATA =
     "Host": "Georgia Nosework LLC",
     "TrialTypes": "NW3",
     "EventCount": 1,
-    "Latitude": 34.255,
-    "Longitude": -84.0942
+    "Latitude": 34.24,
+    "Longitude": -84.1474
   },
   {
     "Date": "2026-03-07",
@@ -3985,8 +3985,8 @@ const TRIALS_DATA =
     "Host": "Your Dog's Place, LLC",
     "TrialTypes": "L3C, ELT, ELT-S, L3I",
     "EventCount": 4,
-    "Latitude": 41.5693,
-    "Longitude": -75.2371
+    "Latitude": 41.6193,
+    "Longitude": -75.2244
   },
   {
     "Date": "2026-03-07",
@@ -3994,8 +3994,8 @@ const TRIALS_DATA =
     "Host": "New Mexico Canine Scent Work, LLC",
     "TrialTypes": "NW3, L1I, NW1",
     "EventCount": 3,
-    "Latitude": 34.9753,
-    "Longitude": -106.0758
+    "Latitude": 34.9495,
+    "Longitude": -106.0288
   },
   {
     "Date": "2026-03-07",
@@ -4003,8 +4003,8 @@ const TRIALS_DATA =
     "Host": "Kudos for Canines",
     "TrialTypes": "ELT, NW3",
     "EventCount": 2,
-    "Latitude": 39.9539,
-    "Longitude": -89.0232
+    "Latitude": 39.9121,
+    "Longitude": -89.0656
   },
   {
     "Date": "2026-03-13",
@@ -4012,8 +4012,8 @@ const TRIALS_DATA =
     "Host": "Fair Play Point Labradors",
     "TrialTypes": "SMT, L2C, L3C",
     "EventCount": 3,
-    "Latitude": 39.0897,
-    "Longitude": -76.0322
+    "Latitude": 39.091,
+    "Longitude": -76.0479
   },
   {
     "Date": "2026-03-13",
@@ -4021,8 +4021,8 @@ const TRIALS_DATA =
     "Host": "For the Love of Dogs NY LLC",
     "TrialTypes": "NW3, SMT",
     "EventCount": 2,
-    "Latitude": 42.0337,
-    "Longitude": -73.0867
+    "Latitude": 41.9551,
+    "Longitude": -73.0941
   },
   {
     "Date": "2026-03-13",
@@ -4030,8 +4030,8 @@ const TRIALS_DATA =
     "Host": "K9 Nose Adventures, LLC",
     "TrialTypes": "ELT, NW3, NW1, NW2",
     "EventCount": 4,
-    "Latitude": 36.2689,
-    "Longitude": -80.0232
+    "Latitude": 36.2865,
+    "Longitude": -79.9709
   },
   {
     "Date": "2026-03-14",
@@ -4039,8 +4039,8 @@ const TRIALS_DATA =
     "Host": "4G & TB",
     "TrialTypes": "NW2, NW1",
     "EventCount": 2,
-    "Latitude": 41.4448,
-    "Longitude": -88.1986
+    "Latitude": 41.41,
+    "Longitude": -88.2243
   },
   {
     "Date": "2026-03-14",
@@ -4048,8 +4048,8 @@ const TRIALS_DATA =
     "Host": "Dog Gone Right",
     "TrialTypes": "SMT",
     "EventCount": 1,
-    "Latitude": 30.5475,
-    "Longitude": -90.4178
+    "Latitude": 30.5516,
+    "Longitude": -90.4681
   },
   {
     "Date": "2026-03-14",
@@ -4057,8 +4057,8 @@ const TRIALS_DATA =
     "Host": "K9 Sniffers",
     "TrialTypes": "ELT, L1V, L1E",
     "EventCount": 3,
-    "Latitude": 47.3936,
-    "Longitude": -122.2087
+    "Latitude": 47.3806,
+    "Longitude": -122.2078
   },
   {
     "Date": "2026-03-14",
@@ -4066,8 +4066,8 @@ const TRIALS_DATA =
     "Host": "Release Canine, LLC",
     "TrialTypes": "ELT, NW1",
     "EventCount": 2,
-    "Latitude": 33.4817,
-    "Longitude": -112.0514
+    "Latitude": 33.4634,
+    "Longitude": -112.0427
   },
   {
     "Date": "2026-03-14",
@@ -4075,8 +4075,8 @@ const TRIALS_DATA =
     "Host": "Pink Biscuit K9s",
     "TrialTypes": "NW3, NW1, ELT-S",
     "EventCount": 3,
-    "Latitude": 34.3585,
-    "Longitude": -119.0114
+    "Latitude": 34.4034,
+    "Longitude": -119.0856
   },
   {
     "Date": "2026-03-16",
@@ -4084,8 +4084,8 @@ const TRIALS_DATA =
     "Host": "Central Coast Nosework Club",
     "TrialTypes": "NW3, ELT-S, L3V",
     "EventCount": 3,
-    "Latitude": 35.6672,
-    "Longitude": -120.7389
+    "Latitude": 35.5962,
+    "Longitude": -120.7304
   },
   {
     "Date": "2026-03-20",
@@ -4093,8 +4093,8 @@ const TRIALS_DATA =
     "Host": "Hoppin' in the Hills",
     "TrialTypes": "L1C, NW1, NW2",
     "EventCount": 3,
-    "Latitude": 28.3787,
-    "Longitude": -82.5575
+    "Latitude": 28.3926,
+    "Longitude": -82.5588
   },
   {
     "Date": "2026-03-20",
@@ -4102,8 +4102,8 @@ const TRIALS_DATA =
     "Host": "Firezone GS",
     "TrialTypes": "ELT-P, NW3, ELT-S, NW2",
     "EventCount": 4,
-    "Latitude": 39.6861,
-    "Longitude": -76.4045
+    "Latitude": 39.6467,
+    "Longitude": -76.3808
   },
   {
     "Date": "2026-03-21",
@@ -4111,8 +4111,8 @@ const TRIALS_DATA =
     "Host": "Shamrock Pot Of Gold K9 Scenter",
     "TrialTypes": "NW2, ELT-S, ELT",
     "EventCount": 3,
-    "Latitude": 40.6842,
-    "Longitude": -74.8572
+    "Latitude": 40.682,
+    "Longitude": -74.8211
   },
   {
     "Date": "2026-03-21",
@@ -4120,8 +4120,8 @@ const TRIALS_DATA =
     "Host": "Happy Dog Concepts LLC",
     "TrialTypes": "NW3, ELT",
     "EventCount": 2,
-    "Latitude": 38.3164,
-    "Longitude": -90.7059
+    "Latitude": 38.3255,
+    "Longitude": -90.6563
   },
   {
     "Date": "2026-03-21",
@@ -4129,8 +4129,8 @@ const TRIALS_DATA =
     "Host": "Lucky Dog Events",
     "TrialTypes": "ELT, L2C, NW2",
     "EventCount": 3,
-    "Latitude": 41.931,
-    "Longitude": -72.6198
+    "Latitude": 41.867,
+    "Longitude": -72.6586
   },
   {
     "Date": "2026-03-21",
@@ -4138,8 +4138,8 @@ const TRIALS_DATA =
     "Host": "Red Huskies",
     "TrialTypes": "ELT, NW3",
     "EventCount": 2,
-    "Latitude": 39.2181,
-    "Longitude": -76.7197
+    "Latitude": 39.2309,
+    "Longitude": -76.7384
   },
   {
     "Date": "2026-03-21",
@@ -4147,8 +4147,8 @@ const TRIALS_DATA =
     "Host": "Bay State Sniffers",
     "TrialTypes": "NW3, ELT",
     "EventCount": 2,
-    "Latitude": 42.0689,
-    "Longitude": -71.2519
+    "Latitude": 42.1226,
+    "Longitude": -71.2786
   },
   {
     "Date": "2026-03-21",
@@ -4156,8 +4156,8 @@ const TRIALS_DATA =
     "Host": "Right Choice Dog Training LLC",
     "TrialTypes": "ELT-P, ELT",
     "EventCount": 2,
-    "Latitude": 33.961,
-    "Longitude": -83.9543
+    "Latitude": 33.9757,
+    "Longitude": -83.9567
   },
   {
     "Date": "2026-03-21",
@@ -4165,8 +4165,8 @@ const TRIALS_DATA =
     "Host": "About Face K9 Academy & Let's Talk Dogs, LLC",
     "TrialTypes": "NW2, ELT",
     "EventCount": 2,
-    "Latitude": 46.8849,
-    "Longitude": -123.1865
+    "Latitude": 46.8066,
+    "Longitude": -123.2558
   },
   {
     "Date": "2026-03-21",
@@ -4174,8 +4174,8 @@ const TRIALS_DATA =
     "Host": "B.L. McMutts LLC",
     "TrialTypes": "ELT-S, L1I, L3C",
     "EventCount": 3,
-    "Latitude": 37.5054,
-    "Longitude": -122.2683
+    "Latitude": 37.4463,
+    "Longitude": -122.2232
   },
   {
     "Date": "2026-03-21",
@@ -4183,8 +4183,8 @@ const TRIALS_DATA =
     "Host": "Loving Paws Dog Training LLC",
     "TrialTypes": "NW2, L2I, ELT-S",
     "EventCount": 3,
-    "Latitude": 42.4974,
-    "Longitude": -88.0869
+    "Latitude": 42.548,
+    "Longitude": -88.081
   },
   {
     "Date": "2026-03-21",
@@ -4192,8 +4192,8 @@ const TRIALS_DATA =
     "Host": "KBP Dog Training",
     "TrialTypes": "ELT",
     "EventCount": 1,
-    "Latitude": 41.3156,
-    "Longitude": -94.0074
+    "Latitude": 41.344,
+    "Longitude": -94.038
   },
   {
     "Date": "2026-03-23",
@@ -4201,8 +4201,8 @@ const TRIALS_DATA =
     "Host": "Linda Buchanan",
     "TrialTypes": "NW2, NW3",
     "EventCount": 2,
-    "Latitude": 33.9463,
-    "Longitude": -117.4209
+    "Latitude": 34.0081,
+    "Longitude": -117.3843
   },
   {
     "Date": "2026-03-27",
@@ -4210,8 +4210,8 @@ const TRIALS_DATA =
     "Host": "Mountain Dogs, LLC",
     "TrialTypes": "ELT-P, ELT-S, NW1, NW2",
     "EventCount": 4,
-    "Latitude": 39.0635,
-    "Longitude": -108.5747
+    "Latitude": 39.0552,
+    "Longitude": -108.5191
   },
   {
     "Date": "2026-03-27",
@@ -4219,8 +4219,8 @@ const TRIALS_DATA =
     "Host": "The Sniffing Hound",
     "TrialTypes": "NW3, ELT, ELT-S, L3I",
     "EventCount": 4,
-    "Latitude": 39.8554,
-    "Longitude": -75.6641
+    "Latitude": 39.8022,
+    "Longitude": -75.7347
   },
   {
     "Date": "2026-03-27",
@@ -4228,8 +4228,8 @@ const TRIALS_DATA =
     "Host": "Just Nose Work & Doglandia LLC",
     "TrialTypes": "ELT, NW3",
     "EventCount": 2,
-    "Latitude": 44.9727,
-    "Longitude": -123.0583
+    "Latitude": 44.8967,
+    "Longitude": -123.0545
   },
   {
     "Date": "2026-03-27",
@@ -4237,8 +4237,8 @@ const TRIALS_DATA =
     "Host": "Dogs Have Amazing Noses, LLC",
     "TrialTypes": "ELT, NW2",
     "EventCount": 2,
-    "Latitude": 36.0535,
-    "Longitude": -86.1216
+    "Latitude": 36.1095,
+    "Longitude": -86.1172
   },
   {
     "Date": "2026-03-28",
@@ -4246,8 +4246,8 @@ const TRIALS_DATA =
     "Host": "Clermont County Dog Training Club",
     "TrialTypes": "NW3, NW1, NW2",
     "EventCount": 3,
-    "Latitude": 39.1111,
-    "Longitude": -84.1327
+    "Latitude": 39.0325,
+    "Longitude": -84.2133
   },
   {
     "Date": "2026-03-28",
@@ -4255,8 +4255,8 @@ const TRIALS_DATA =
     "Host": "Beyond Elevation K9",
     "TrialTypes": "NW2, NW3",
     "EventCount": 2,
-    "Latitude": 38.8273,
-    "Longitude": -104.8269
+    "Latitude": 38.8012,
+    "Longitude": -104.8143
   },
   {
     "Date": "2026-03-28",
@@ -4264,8 +4264,8 @@ const TRIALS_DATA =
     "Host": "Sea Change Canine LLC",
     "TrialTypes": "NW2, NW3",
     "EventCount": 2,
-    "Latitude": 47.9871,
-    "Longitude": -124.3432
+    "Latitude": 47.9768,
+    "Longitude": -124.3893
   },
   {
     "Date": "2026-03-29",
@@ -4273,8 +4273,8 @@ const TRIALS_DATA =
     "Host": "Run Spot Jump Dog Training",
     "TrialTypes": "NW3",
     "EventCount": 1,
-    "Latitude": 34.2152,
-    "Longitude": -84.5215
+    "Latitude": 34.2427,
+    "Longitude": -84.4619
   },
   {
     "Date": "2026-03-30",
@@ -4282,8 +4282,8 @@ const TRIALS_DATA =
     "Host": "CalCoastal Dog Owners Group",
     "TrialTypes": "NW2, NW1",
     "EventCount": 2,
-    "Latitude": 36.9005,
-    "Longitude": -121.8036
+    "Latitude": 36.9236,
+    "Longitude": -121.7981
   },
   {
     "Date": "2026-04-03",
@@ -4291,8 +4291,8 @@ const TRIALS_DATA =
     "Host": "St. Paul Dog Training Center",
     "TrialTypes": "NW3, NW1, NW2",
     "EventCount": 3,
-    "Latitude": 44.8138,
-    "Longitude": -93.1795
+    "Latitude": 44.8092,
+    "Longitude": -93.138
   },
   {
     "Date": "2026-04-03",
@@ -4300,8 +4300,8 @@ const TRIALS_DATA =
     "Host": "2 Psyched 4 dogs",
     "TrialTypes": "NW3, L1I, L1C",
     "EventCount": 3,
-    "Latitude": 43.1404,
-    "Longitude": -77.6387
+    "Latitude": 43.1195,
+    "Longitude": -77.6191
   },
   {
     "Date": "2026-04-03",
@@ -4309,8 +4309,8 @@ const TRIALS_DATA =
     "Host": "For the Love of Dogs NY LLC",
     "TrialTypes": "ELT, NW3, NW1",
     "EventCount": 3,
-    "Latitude": 41.2944,
-    "Longitude": -74.3303
+    "Latitude": 41.2238,
+    "Longitude": -74.3399
   },
   {
     "Date": "2026-04-04",
@@ -4318,8 +4318,8 @@ const TRIALS_DATA =
     "Host": "The Nosework Magic",
     "TrialTypes": "NW3, ELT",
     "EventCount": 2,
-    "Latitude": 49.0237,
-    "Longitude": -122.7438
+    "Latitude": 48.9968,
+    "Longitude": -122.7391
   },
   {
     "Date": "2026-04-04",
@@ -4327,8 +4327,8 @@ const TRIALS_DATA =
     "Host": "Scent Work Across Texas",
     "TrialTypes": "L1C, NW2, ELT",
     "EventCount": 3,
-    "Latitude": 30.7521,
-    "Longitude": -98.1459
+    "Latitude": 30.7643,
+    "Longitude": -98.131
   },
   {
     "Date": "2026-04-04",
@@ -4336,8 +4336,8 @@ const TRIALS_DATA =
     "Host": "Canine Discovery Corps",
     "TrialTypes": "L2E, L1V, L1E, L2C",
     "EventCount": 4,
-    "Latitude": 44.846,
-    "Longitude": -122.8422
+    "Latitude": 44.8483,
+    "Longitude": -122.8443
   },
   {
     "Date": "2026-04-06",
@@ -4345,8 +4345,8 @@ const TRIALS_DATA =
     "Host": "Two Nosey Girls",
     "TrialTypes": "SMT",
     "EventCount": 1,
-    "Latitude": 38.571,
-    "Longitude": -121.4889
+    "Latitude": 38.559,
+    "Longitude": -121.5045
   },
   {
     "Date": "2026-04-08",
@@ -4354,8 +4354,8 @@ const TRIALS_DATA =
     "Host": "Rachelle Bailey-Austin & Dorothy Turley",
     "TrialTypes": "NW3, ELT",
     "EventCount": 2,
-    "Latitude": 47.0411,
-    "Longitude": -122.9122
+    "Latitude": 47.0116,
+    "Longitude": -122.8643
   },
   {
     "Date": "2026-04-10",
@@ -4363,8 +4363,8 @@ const TRIALS_DATA =
     "Host": "Two Paws Up Dog Training, LLC",
     "TrialTypes": "ELT, NW3, NW1, NW2",
     "EventCount": 4,
-    "Latitude": 44.0681,
-    "Longitude": -103.2082
+    "Latitude": 44.0398,
+    "Longitude": -103.1878
   },
   {
     "Date": "2026-04-10",
@@ -4372,8 +4372,8 @@ const TRIALS_DATA =
     "Host": "Pink Biscuit K9s",
     "TrialTypes": "NW3, ELT-P, L2C, L2I",
     "EventCount": 4,
-    "Latitude": 34.248,
-    "Longitude": -119.0378
+    "Latitude": 34.2597,
+    "Longitude": -118.9756
   },
   {
     "Date": "2026-04-11",
@@ -4381,8 +4381,8 @@ const TRIALS_DATA =
     "Host": "Firezone GS",
     "TrialTypes": "ELT-P, ELT-S, NW2",
     "EventCount": 3,
-    "Latitude": 39.5204,
-    "Longitude": -76.3488
+    "Latitude": 39.5577,
+    "Longitude": -76.3295
   },
   {
     "Date": "2026-04-11",
@@ -4390,8 +4390,8 @@ const TRIALS_DATA =
     "Host": "Canny K9 Companions, LLC",
     "TrialTypes": "NW3, NW1, NW2",
     "EventCount": 3,
-    "Latitude": 37.3337,
-    "Longitude": -79.8535
+    "Latitude": 37.4039,
+    "Longitude": -79.8589
   },
   {
     "Date": "2026-04-11",
@@ -4399,8 +4399,8 @@ const TRIALS_DATA =
     "Host": "George Carpenter",
     "TrialTypes": "NW3, ELT",
     "EventCount": 2,
-    "Latitude": 42.5296,
-    "Longitude": -88.8494
+    "Latitude": 42.5151,
+    "Longitude": -88.8238
   },
   {
     "Date": "2026-04-11",
@@ -4408,8 +4408,8 @@ const TRIALS_DATA =
     "Host": "Dog Fun Forever, LLC",
     "TrialTypes": "NW3, ELT",
     "EventCount": 2,
-    "Latitude": 36.0069,
-    "Longitude": -78.8971
+    "Latitude": 35.9548,
+    "Longitude": -78.9307
   },
   {
     "Date": "2026-04-11",
@@ -4417,8 +4417,8 @@ const TRIALS_DATA =
     "Host": "Common Scents K9",
     "TrialTypes": "NW3, NW2",
     "EventCount": 2,
-    "Latitude": 42.0704,
-    "Longitude": -88.6838
+    "Latitude": 42.053,
+    "Longitude": -88.6524
   },
   {
     "Date": "2026-04-11",
@@ -4426,8 +4426,8 @@ const TRIALS_DATA =
     "Host": "Sniff Sniff Hooray",
     "TrialTypes": "ELT",
     "EventCount": 1,
-    "Latitude": 40.2024,
-    "Longitude": -75.5208
+    "Latitude": 40.2613,
+    "Longitude": -75.4925
   },
   {
     "Date": "2026-04-11",
@@ -4435,8 +4435,8 @@ const TRIALS_DATA =
     "Host": "Sierra Sniffing Canines",
     "TrialTypes": "NW2, L1E, L2E",
     "EventCount": 3,
-    "Latitude": 38.7562,
-    "Longitude": -121.198
+    "Latitude": 38.8264,
+    "Longitude": -121.2092
   },
   {
     "Date": "2026-04-13",
@@ -4444,8 +4444,8 @@ const TRIALS_DATA =
     "Host": "Red Huskies",
     "TrialTypes": "NW3, ELT",
     "EventCount": 2,
-    "Latitude": 39.2388,
-    "Longitude": -76.8193
+    "Latitude": 39.3221,
+    "Longitude": -76.7933
   },
   {
     "Date": "2026-04-17",
@@ -4453,8 +4453,8 @@ const TRIALS_DATA =
     "Host": "Doglandia, LLC",
     "TrialTypes": "NW1, NW2, NW3",
     "EventCount": 3,
-    "Latitude": 45.0876,
-    "Longitude": -123.187
+    "Latitude": 45.131,
+    "Longitude": -123.2396
   },
   {
     "Date": "2026-04-17",
@@ -4462,8 +4462,8 @@ const TRIALS_DATA =
     "Host": "Top Notch Dogs, LLC",
     "TrialTypes": "NW3, ELT",
     "EventCount": 2,
-    "Latitude": 41.3531,
-    "Longitude": -73.9297
+    "Latitude": 41.3722,
+    "Longitude": -73.9631
   },
   {
     "Date": "2026-04-17",
@@ -4471,8 +4471,8 @@ const TRIALS_DATA =
     "Host": "Agile Paws Dog Sports",
     "TrialTypes": "NW3, NW2",
     "EventCount": 2,
-    "Latitude": 34.1373,
-    "Longitude": -117.6219
+    "Latitude": 34.1124,
+    "Longitude": -117.6112
   },
   {
     "Date": "2026-04-18",
@@ -4480,8 +4480,8 @@ const TRIALS_DATA =
     "Host": "Northwest K9 Sniffers",
     "TrialTypes": "L1V, NW1, L1I, NW2",
     "EventCount": 4,
-    "Latitude": 47.3118,
-    "Longitude": -122.2769
+    "Latitude": 47.3269,
+    "Longitude": -122.2588
   },
   {
     "Date": "2026-04-18",
@@ -4489,8 +4489,8 @@ const TRIALS_DATA =
     "Host": "River Poodles Training, LLC",
     "TrialTypes": "NW3, ELT",
     "EventCount": 2,
-    "Latitude": 29.8167,
-    "Longitude": -81.9871
+    "Latitude": 29.7657,
+    "Longitude": -82.0493
   },
   {
     "Date": "2026-04-18",
@@ -4498,8 +4498,8 @@ const TRIALS_DATA =
     "Host": "Mountain Dogs LLC",
     "TrialTypes": "SMT, ELT",
     "EventCount": 2,
-    "Latitude": 41.3564,
-    "Longitude": -105.5671
+    "Latitude": 41.2619,
+    "Longitude": -105.57
   },
   {
     "Date": "2026-04-18",
@@ -4507,8 +4507,8 @@ const TRIALS_DATA =
     "Host": "Nose-It-All, LLC",
     "TrialTypes": "SMT",
     "EventCount": 1,
-    "Latitude": 38.5237,
-    "Longitude": -77.0454
+    "Latitude": 38.5578,
+    "Longitude": -77.0502
   },
   {
     "Date": "2026-04-18",
@@ -4516,8 +4516,8 @@ const TRIALS_DATA =
     "Host": "Robin Ford Dog Training LLC",
     "TrialTypes": "NW1, NW2",
     "EventCount": 2,
-    "Latitude": 41.6622,
-    "Longitude": -83.5411
+    "Latitude": 41.6895,
+    "Longitude": -83.5797
   },
   {
     "Date": "2026-04-18",
@@ -4525,8 +4525,8 @@ const TRIALS_DATA =
     "Host": "KBP Dog Training",
     "TrialTypes": "NW2, NW1",
     "EventCount": 2,
-    "Latitude": 41.3197,
-    "Longitude": -93.987
+    "Latitude": 41.3326,
+    "Longitude": -94.0584
   },
   {
     "Date": "2026-04-18",
@@ -4534,8 +4534,8 @@ const TRIALS_DATA =
     "Host": "Northwest Obedience Club Inc",
     "TrialTypes": "ELT",
     "EventCount": 1,
-    "Latitude": 42.3154,
-    "Longitude": -88.4342
+    "Latitude": 42.2698,
+    "Longitude": -88.4801
   },
   {
     "Date": "2026-04-19",
@@ -4543,8 +4543,8 @@ const TRIALS_DATA =
     "Host": "Do Over Dog Training",
     "TrialTypes": "L2I, L1E, L2C, ELT-S",
     "EventCount": 4,
-    "Latitude": 42.6507,
-    "Longitude": -78.6878
+    "Latitude": 42.6595,
+    "Longitude": -78.6134
   },
   {
     "Date": "2026-04-20",
@@ -4552,8 +4552,8 @@ const TRIALS_DATA =
     "Host": "Lucky Dog Events",
     "TrialTypes": "NW3, ELT",
     "EventCount": 2,
-    "Latitude": 42.8832,
-    "Longitude": -71.6068
+    "Latitude": 42.8683,
+    "Longitude": -71.6719
   },
   {
     "Date": "2026-04-21",
@@ -4561,8 +4561,8 @@ const TRIALS_DATA =
     "Host": "Saints2Source, LLC",
     "TrialTypes": "NW3, ELT, ELT-S, NW2",
     "EventCount": 4,
-    "Latitude": 41.2526,
-    "Longitude": -74.0262
+    "Latitude": 41.2124,
+    "Longitude": -73.9672
   },
   {
     "Date": "2026-04-24",
@@ -4570,8 +4570,8 @@ const TRIALS_DATA =
     "Host": "K9 Nose Adventures, LLC",
     "TrialTypes": "ELT, NW3, ELT-S, NW2",
     "EventCount": 4,
-    "Latitude": 35.7429,
-    "Longitude": -79.8407
+    "Latitude": 35.6864,
+    "Longitude": -79.8594
   },
   {
     "Date": "2026-04-24",
@@ -4579,8 +4579,8 @@ const TRIALS_DATA =
     "Host": "Red Huskies",
     "TrialTypes": "L3C, NW2, L3V, NW1",
     "EventCount": 4,
-    "Latitude": 38.7778,
-    "Longitude": -76.0828
+    "Latitude": 38.7782,
+    "Longitude": -76.0288
   },
   {
     "Date": "2026-04-25",
@@ -4588,8 +4588,8 @@ const TRIALS_DATA =
     "Host": "Nosework Addicts, LLC",
     "TrialTypes": "NW3, ELT",
     "EventCount": 2,
-    "Latitude": 41.0329,
-    "Longitude": -80.7242
+    "Latitude": 41.0383,
+    "Longitude": -80.7421
   },
   {
     "Date": "2026-04-25",
@@ -4597,8 +4597,8 @@ const TRIALS_DATA =
     "Host": "Canine Connection",
     "TrialTypes": "SMT",
     "EventCount": 1,
-    "Latitude": 45.5993,
-    "Longitude": -109.2091
+    "Latitude": 45.6559,
+    "Longitude": -109.2274
   },
   {
     "Date": "2026-04-25",
@@ -4606,8 +4606,8 @@ const TRIALS_DATA =
     "Host": "Do Over Dog Training",
     "TrialTypes": "ELT, ELT-S, NW1",
     "EventCount": 3,
-    "Latitude": 42.2603,
-    "Longitude": -78.695
+    "Latitude": 42.309,
+    "Longitude": -78.719
   },
   {
     "Date": "2026-04-25",
@@ -4615,8 +4615,8 @@ const TRIALS_DATA =
     "Host": "Chesapeake Search Dogs",
     "TrialTypes": "ELT, NW3",
     "EventCount": 2,
-    "Latitude": 39.5346,
-    "Longitude": -76.0712
+    "Latitude": 39.583,
+    "Longitude": -76.1067
   },
   {
     "Date": "2026-04-25",
@@ -4624,8 +4624,8 @@ const TRIALS_DATA =
     "Host": "Trust Your Dog K9 Events",
     "TrialTypes": "ELT",
     "EventCount": 1,
-    "Latitude": 45.5235,
-    "Longitude": -122.6314
+    "Latitude": 45.532,
+    "Longitude": -122.6971
   },
   {
     "Date": "2026-04-25",
@@ -4633,8 +4633,8 @@ const TRIALS_DATA =
     "Host": "Bay State Sniffers",
     "TrialTypes": "NW3, ELT-P",
     "EventCount": 2,
-    "Latitude": 42.1432,
-    "Longitude": -71.2191
+    "Latitude": 42.0941,
+    "Longitude": -71.1881
   },
   {
     "Date": "2026-04-25",
@@ -4642,8 +4642,8 @@ const TRIALS_DATA =
     "Host": "Clever Sniffers, LLC",
     "TrialTypes": "NW3, ELT",
     "EventCount": 2,
-    "Latitude": 44.957,
-    "Longitude": -88.3495
+    "Latitude": 45.032,
+    "Longitude": -88.3415
   },
   {
     "Date": "2026-04-25",
@@ -4651,8 +4651,8 @@ const TRIALS_DATA =
     "Host": "Every Dog Nosework",
     "TrialTypes": "NW3, ELT",
     "EventCount": 2,
-    "Latitude": 44.7913,
-    "Longitude": -85.6294
+    "Latitude": 44.7902,
+    "Longitude": -85.5692
   },
   {
     "Date": "2026-05-01",
@@ -4660,8 +4660,8 @@ const TRIALS_DATA =
     "Host": "St. Paul Dog Training Club",
     "TrialTypes": "NW3, NW1, L2E, L3C",
     "EventCount": 4,
-    "Latitude": 43.7096,
-    "Longitude": -93.9077
+    "Latitude": 43.647,
+    "Longitude": -93.962
   },
   {
     "Date": "2026-05-01",
@@ -4669,8 +4669,8 @@ const TRIALS_DATA =
     "Host": "Waggin' Work",
     "TrialTypes": "NW2, NW1, ELT-P, ELT-S",
     "EventCount": 4,
-    "Latitude": 41.0779,
-    "Longitude": -73.8824
+    "Latitude": 41.0998,
+    "Longitude": -73.965
   },
   {
     "Date": "2026-05-01",
@@ -4678,8 +4678,8 @@ const TRIALS_DATA =
     "Host": "Two Nosey Girls",
     "TrialTypes": "L1I, L2I, ELT-S, L3I",
     "EventCount": 4,
-    "Latitude": 37.5095,
-    "Longitude": -120.8922
+    "Latitude": 37.4916,
+    "Longitude": -120.8236
   },
   {
     "Date": "2026-05-02",
@@ -4687,8 +4687,8 @@ const TRIALS_DATA =
     "Host": "Kudos for Canines, LLC",
     "TrialTypes": "SMT",
     "EventCount": 1,
-    "Latitude": 41.0973,
-    "Longitude": -90.5264
+    "Latitude": 41.0188,
+    "Longitude": -90.5747
   },
   {
     "Date": "2026-05-02",
@@ -4696,8 +4696,8 @@ const TRIALS_DATA =
     "Host": "Dogs! Carolyn Barney",
     "TrialTypes": "NW1, NW2",
     "EventCount": 2,
-    "Latitude": 42.7252,
-    "Longitude": -71.7812
+    "Latitude": 42.7263,
+    "Longitude": -71.8234
   },
   {
     "Date": "2026-05-02",
@@ -4705,8 +4705,8 @@ const TRIALS_DATA =
     "Host": "For the Love of Dogs NY LLC",
     "TrialTypes": "ELT-P, ELT",
     "EventCount": 2,
-    "Latitude": 42.1476,
-    "Longitude": -73.4938
+    "Latitude": 42.229,
+    "Longitude": -73.5137
   },
   {
     "Date": "2026-05-02",
@@ -4714,8 +4714,8 @@ const TRIALS_DATA =
     "Host": "Pink Biscuit K9s",
     "TrialTypes": "NW3, ELT-S, NW2",
     "EventCount": 3,
-    "Latitude": 34.3586,
-    "Longitude": -119.0552
+    "Latitude": 34.3868,
+    "Longitude": -119.1058
   },
   {
     "Date": "2026-05-02",
@@ -4723,8 +4723,8 @@ const TRIALS_DATA =
     "Host": "Successful Sniffer",
     "TrialTypes": "L1I, NW2, NW3",
     "EventCount": 3,
-    "Latitude": 34.8949,
-    "Longitude": -111.748
+    "Latitude": 34.8611,
+    "Longitude": -111.7816
   },
   {
     "Date": "2026-05-02",
@@ -4732,8 +4732,8 @@ const TRIALS_DATA =
     "Host": "Sniffketeers",
     "TrialTypes": "ELT-S",
     "EventCount": 1,
-    "Latitude": 45.624,
-    "Longitude": -122.6993
+    "Latitude": 45.6184,
+    "Longitude": -122.6502
   },
   {
     "Date": "2026-05-07",
@@ -4741,8 +4741,8 @@ const TRIALS_DATA =
     "Host": "Red Huskies Nose Work, LLC",
     "TrialTypes": "ELT, ELT-P",
     "EventCount": 2,
-    "Latitude": 40.0024,
-    "Longitude": -76.2947
+    "Latitude": 40.0149,
+    "Longitude": -76.2976
   },
   {
     "Date": "2026-05-08",
@@ -4750,8 +4750,8 @@ const TRIALS_DATA =
     "Host": "Do Over Dog Training",
     "TrialTypes": "SMT, ELT",
     "EventCount": 2,
-    "Latitude": 42.9703,
-    "Longitude": -78.9861
+    "Latitude": 42.9987,
+    "Longitude": -78.944
   },
   {
     "Date": "2026-05-08",
@@ -4759,8 +4759,8 @@ const TRIALS_DATA =
     "Host": "Firezone GS",
     "TrialTypes": "ELT, NW3, ELT-S, L2I",
     "EventCount": 4,
-    "Latitude": 39.644,
-    "Longitude": -76.4896
+    "Latitude": 39.5659,
+    "Longitude": -76.4862
   },
   {
     "Date": "2026-05-08",
@@ -4768,8 +4768,8 @@ const TRIALS_DATA =
     "Host": "Top Notch Dogs, LLC",
     "TrialTypes": "NW3, ELT",
     "EventCount": 2,
-    "Latitude": 41.2079,
-    "Longitude": -74.3879
+    "Latitude": 41.299,
+    "Longitude": -74.3138
   },
   {
     "Date": "2026-05-08",
@@ -4777,8 +4777,8 @@ const TRIALS_DATA =
     "Host": "JavaK9s, LLC",
     "TrialTypes": "NW3, L1C, L1I",
     "EventCount": 3,
-    "Latitude": 34.3739,
-    "Longitude": -117.6049
+    "Latitude": 34.3847,
+    "Longitude": -117.6778
   },
   {
     "Date": "2026-05-09",
@@ -4786,8 +4786,8 @@ const TRIALS_DATA =
     "Host": "Every Dog Nosework",
     "TrialTypes": "NW3, ELT",
     "EventCount": 2,
-    "Latitude": 42.5576,
-    "Longitude": -83.7633
+    "Latitude": 42.5187,
+    "Longitude": -83.7763
   },
   {
     "Date": "2026-05-09",
@@ -4795,8 +4795,8 @@ const TRIALS_DATA =
     "Host": "HeavenScent Sniffers",
     "TrialTypes": "ELT-P, L2C, NW1",
     "EventCount": 3,
-    "Latitude": 42.1687,
-    "Longitude": -72.0171
+    "Latitude": 42.0845,
+    "Longitude": -71.99
   },
   {
     "Date": "2026-05-09",
@@ -4804,8 +4804,8 @@ const TRIALS_DATA =
     "Host": "Rotts-n-Notts Nosework LLC",
     "TrialTypes": "L3I, NW1, NW3",
     "EventCount": 3,
-    "Latitude": 39.5172,
-    "Longitude": -74.674
+    "Latitude": 39.5317,
+    "Longitude": -74.6646
   },
   {
     "Date": "2026-05-09",
@@ -4813,8 +4813,8 @@ const TRIALS_DATA =
     "Host": "Trails and Tails Dog School",
     "TrialTypes": "NW3, ELT",
     "EventCount": 2,
-    "Latitude": 45.6695,
-    "Longitude": -110.6039
+    "Latitude": 45.686,
+    "Longitude": -110.5237
   },
   {
     "Date": "2026-05-09",
@@ -4822,8 +4822,8 @@ const TRIALS_DATA =
     "Host": "Two Tails Unlimited",
     "TrialTypes": "NW3, NW2",
     "EventCount": 2,
-    "Latitude": 40.9956,
-    "Longitude": -95.5602
+    "Latitude": 41.0485,
+    "Longitude": -95.6027
   },
   {
     "Date": "2026-05-09",
@@ -4831,8 +4831,8 @@ const TRIALS_DATA =
     "Host": "Bare Bones Nosework, LLC",
     "TrialTypes": "L1I, L2I",
     "EventCount": 2,
-    "Latitude": 44.0763,
-    "Longitude": -70.3683
+    "Latitude": 44.0072,
+    "Longitude": -70.381
   },
   {
     "Date": "2026-05-09",
@@ -4840,8 +4840,8 @@ const TRIALS_DATA =
     "Host": "Loving Paws, LLC",
     "TrialTypes": "NW3",
     "EventCount": 1,
-    "Latitude": 42.654,
-    "Longitude": -88.0275
+    "Latitude": 42.6643,
+    "Longitude": -88.003
   },
   {
     "Date": "2026-05-14",
@@ -4849,8 +4849,8 @@ const TRIALS_DATA =
     "Host": "Red Huskies",
     "TrialTypes": "ELT-P, ELT-S, L2I, L2E, L1E",
     "EventCount": 5,
-    "Latitude": 39.4156,
-    "Longitude": -77.4404
+    "Latitude": 39.4487,
+    "Longitude": -77.4576
   },
   {
     "Date": "2026-05-15",
@@ -4858,8 +4858,8 @@ const TRIALS_DATA =
     "Host": "Saint Paul Dog Training Club",
     "TrialTypes": "ELT, ELT-S, L3E, L1I, L1E",
     "EventCount": 5,
-    "Latitude": 44.4701,
-    "Longitude": -92.8895
+    "Latitude": 44.4904,
+    "Longitude": -92.9158
   },
   {
     "Date": "2026-05-15",
@@ -4867,8 +4867,8 @@ const TRIALS_DATA =
     "Host": "Oriole Dog Training Club",
     "TrialTypes": "NW3, L1I, NW1",
     "EventCount": 3,
-    "Latitude": 39.5457,
-    "Longitude": -76.6494
+    "Latitude": 39.5,
+    "Longitude": -76.6333
   },
   {
     "Date": "2026-05-15",
@@ -4876,8 +4876,8 @@ const TRIALS_DATA =
     "Host": "CalCoastal Dog Owners Group",
     "TrialTypes": "ELT-S, L3C, L1C",
     "EventCount": 3,
-    "Latitude": 36.9521,
-    "Longitude": -121.7755
+    "Latitude": 36.8984,
+    "Longitude": -121.7359
   },
   {
     "Date": "2026-05-16",
@@ -4885,8 +4885,8 @@ const TRIALS_DATA =
     "Host": "Do Over Dog Training",
     "TrialTypes": "L1V, L2V, L3C, L3I",
     "EventCount": 4,
-    "Latitude": 42.8745,
-    "Longitude": -78.294
+    "Latitude": 42.8913,
+    "Longitude": -78.2473
   },
   {
     "Date": "2026-05-16",
@@ -4894,8 +4894,8 @@ const TRIALS_DATA =
     "Host": "The Nosework Magic",
     "TrialTypes": "NW2, NW1",
     "EventCount": 2,
-    "Latitude": 48.7464,
-    "Longitude": -122.4354
+    "Latitude": 48.765,
+    "Longitude": -122.4506
   },
   {
     "Date": "2026-05-16",
@@ -4903,8 +4903,8 @@ const TRIALS_DATA =
     "Host": "Northwest K9 Sniffers",
     "TrialTypes": "NW3, L2V, L2I",
     "EventCount": 3,
-    "Latitude": 47.4791,
-    "Longitude": -122.3664
+    "Latitude": 47.4815,
+    "Longitude": -122.3279
   },
   {
     "Date": "2026-05-16",
@@ -4912,8 +4912,8 @@ const TRIALS_DATA =
     "Host": "Whole Dog Institute, LLC",
     "TrialTypes": "NW3, ELT",
     "EventCount": 2,
-    "Latitude": 36.0134,
-    "Longitude": -78.8668
+    "Latitude": 36.0115,
+    "Longitude": -78.9033
   },
   {
     "Date": "2026-05-16",
@@ -4921,8 +4921,8 @@ const TRIALS_DATA =
     "Host": "Steel City Nosework, LLC",
     "TrialTypes": "NW3, ELT",
     "EventCount": 2,
-    "Latitude": 40.8471,
-    "Longitude": -79.5653
+    "Latitude": 40.793,
+    "Longitude": -79.531
   },
   {
     "Date": "2026-05-16",
@@ -4930,8 +4930,8 @@ const TRIALS_DATA =
     "Host": "Saints2Source, LLC",
     "TrialTypes": "NW3, ELT, ELT-S",
     "EventCount": 3,
-    "Latitude": 41.6554,
-    "Longitude": -74.6962
+    "Latitude": 41.6226,
+    "Longitude": -74.6658
   },
   {
     "Date": "2026-05-16",
@@ -4939,8 +4939,8 @@ const TRIALS_DATA =
     "Host": "Lucky Dog Events",
     "TrialTypes": "SMT",
     "EventCount": 1,
-    "Latitude": 42.402,
-    "Longitude": -73.0466
+    "Latitude": 42.4815,
+    "Longitude": -73.0788
   },
   {
     "Date": "2026-05-16",
@@ -4948,8 +4948,8 @@ const TRIALS_DATA =
     "Host": "For Your K9, Inc.",
     "TrialTypes": "ELT, ELT-P",
     "EventCount": 2,
-    "Latitude": 41.6843,
-    "Longitude": -88.5849
+    "Latitude": 41.6422,
+    "Longitude": -88.5813
   },
   {
     "Date": "2026-05-22",
@@ -4957,8 +4957,8 @@ const TRIALS_DATA =
     "Host": "Alaska Dog Sports",
     "TrialTypes": "NW1, NW2, NW3",
     "EventCount": 3,
-    "Latitude": 61.2425,
-    "Longitude": -149.8965
+    "Latitude": 61.2422,
+    "Longitude": -149.9333
   },
   {
     "Date": "2026-05-22",
@@ -4966,8 +4966,8 @@ const TRIALS_DATA =
     "Host": "Mountain Dogs LLC",
     "TrialTypes": "ELT, NW3, NW2, NW1",
     "EventCount": 4,
-    "Latitude": 38.521,
-    "Longitude": -107.8717
+    "Latitude": 38.4815,
+    "Longitude": -107.8982
   },
   {
     "Date": "2026-05-22",
@@ -4975,8 +4975,8 @@ const TRIALS_DATA =
     "Host": "Gentle Touch Pet Training",
     "TrialTypes": "NW1, L1I, NW2",
     "EventCount": 3,
-    "Latitude": 35.3357,
-    "Longitude": -120.3872
+    "Latitude": 35.3883,
+    "Longitude": -120.3409
   },
   {
     "Date": "2026-05-23",
@@ -4984,8 +4984,8 @@ const TRIALS_DATA =
     "Host": "Georgia Nosework, LLC",
     "TrialTypes": "NW3, ELT-S, NW2, ELT",
     "EventCount": 4,
-    "Latitude": 34.0465,
-    "Longitude": -84.3307
+    "Latitude": 34.0926,
+    "Longitude": -84.2692
   },
   {
     "Date": "2026-05-23",
@@ -4993,8 +4993,8 @@ const TRIALS_DATA =
     "Host": "Canine Connection",
     "TrialTypes": "L1I, L2I, ELT-S, NW2",
     "EventCount": 4,
-    "Latitude": 45.6266,
-    "Longitude": -109.2468
+    "Latitude": 45.6776,
+    "Longitude": -109.2891
   },
   {
     "Date": "2026-05-23",
@@ -5002,8 +5002,8 @@ const TRIALS_DATA =
     "Host": "Red Huskies",
     "TrialTypes": "SMT",
     "EventCount": 1,
-    "Latitude": 39.7295,
-    "Longitude": -77.2789
+    "Latitude": 39.6755,
+    "Longitude": -77.3573
   },
   {
     "Date": "2026-05-23",
@@ -5011,8 +5011,8 @@ const TRIALS_DATA =
     "Host": "Nose-It-All, LLC",
     "TrialTypes": "ELT, ELT-P, NW3",
     "EventCount": 3,
-    "Latitude": 40.0235,
-    "Longitude": -76.3479
+    "Latitude": 40.0008,
+    "Longitude": -76.3401
   },
   {
     "Date": "2026-05-23",
@@ -5020,8 +5020,8 @@ const TRIALS_DATA =
     "Host": "Dogs Have Amazing Noses, LLC",
     "TrialTypes": "ELT, NW1",
     "EventCount": 2,
-    "Latitude": 35.8817,
-    "Longitude": -86.3723
+    "Latitude": 35.8931,
+    "Longitude": -86.3505
   },
   {
     "Date": "2026-05-23",
@@ -5029,8 +5029,8 @@ const TRIALS_DATA =
     "Host": "2 Nose You Is 2 Loves You",
     "TrialTypes": "NW3, ELT",
     "EventCount": 2,
-    "Latitude": 41.0439,
-    "Longitude": -85.7757
+    "Latitude": 41.0293,
+    "Longitude": -85.8056
   },
   {
     "Date": "2026-05-23",
@@ -5038,8 +5038,8 @@ const TRIALS_DATA =
     "Host": "Let's Talk Dogs, LLC & About Face K9 Academy",
     "TrialTypes": "ELT-S, L1C, NW2",
     "EventCount": 3,
-    "Latitude": 46.9147,
-    "Longitude": -122.6742
+    "Latitude": 46.912,
+    "Longitude": -122.6562
   },
   {
     "Date": "2026-05-23",
@@ -5047,8 +5047,8 @@ const TRIALS_DATA =
     "Host": "Beyond Elevation K9 Training LLC",
     "TrialTypes": "NW1, NW2, NW3",
     "EventCount": 3,
-    "Latitude": 40.7656,
-    "Longitude": -105.5711
+    "Latitude": 40.7932,
+    "Longitude": -105.5951
   },
   {
     "Date": "2026-05-23",
@@ -5056,8 +5056,8 @@ const TRIALS_DATA =
     "Host": "Shamrock Pot Of Gold K9 Scenter",
     "TrialTypes": "NW3, L3E, NW2, ELT-S",
     "EventCount": 4,
-    "Latitude": 40.8611,
-    "Longitude": -74.518
+    "Latitude": 40.857,
+    "Longitude": -74.5165
   },
   {
     "Date": "2026-05-23",
@@ -5065,8 +5065,8 @@ const TRIALS_DATA =
     "Host": "Trust Your Dog K9 Events",
     "TrialTypes": "NW1, NW2",
     "EventCount": 2,
-    "Latitude": 45.4212,
-    "Longitude": -122.2231
+    "Latitude": 45.4004,
+    "Longitude": -122.3105
   },
   {
     "Date": "2026-05-25",
@@ -5074,8 +5074,8 @@ const TRIALS_DATA =
     "Host": "For the Love of Dogs NY, LLC",
     "TrialTypes": "NW2, ELT-P, ELT",
     "EventCount": 3,
-    "Latitude": 42.9989,
-    "Longitude": -71.4482
+    "Latitude": 43.0424,
+    "Longitude": -71.4441
   },
   {
     "Date": "2026-05-28",
@@ -5083,8 +5083,8 @@ const TRIALS_DATA =
     "Host": "The Bay Team",
     "TrialTypes": "NW3",
     "EventCount": 1,
-    "Latitude": 37.9456,
-    "Longitude": -122.0524
+    "Latitude": 37.9988,
+    "Longitude": -122.0698
   },
   {
     "Date": "2026-05-29",
@@ -5092,8 +5092,8 @@ const TRIALS_DATA =
     "Host": "Mountain Dogs LLC",
     "TrialTypes": "NW3, L1V, L1E",
     "EventCount": 3,
-    "Latitude": 39.0239,
-    "Longitude": -108.531
+    "Latitude": 39.0477,
+    "Longitude": -108.569
   },
   {
     "Date": "2026-05-30",
@@ -5101,8 +5101,8 @@ const TRIALS_DATA =
     "Host": "Do Over Dog Training",
     "TrialTypes": "NW3, ELT",
     "EventCount": 2,
-    "Latitude": 42.9357,
-    "Longitude": -78.8397
+    "Latitude": 43.0099,
+    "Longitude": -78.847
   },
   {
     "Date": "2026-05-30",
@@ -5110,8 +5110,8 @@ const TRIALS_DATA =
     "Host": "The K9 Nose",
     "TrialTypes": "NW2",
     "EventCount": 1,
-    "Latitude": 44.8723,
-    "Longitude": -93.4491
+    "Latitude": 44.8098,
+    "Longitude": -93.4232
   },
   {
     "Date": "2026-05-30",
@@ -5119,8 +5119,8 @@ const TRIALS_DATA =
     "Host": "Lucky Dog Events",
     "TrialTypes": "ELT, L1E, L2C",
     "EventCount": 3,
-    "Latitude": 42.2268,
-    "Longitude": -71.9437
+    "Latitude": 42.2258,
+    "Longitude": -71.9584
   },
   {
     "Date": "2026-06-06",
@@ -5128,8 +5128,8 @@ const TRIALS_DATA =
     "Host": "Your Dog's Place, LLC",
     "TrialTypes": "ELT, ELT-S, L1C",
     "EventCount": 3,
-    "Latitude": 41.4378,
-    "Longitude": -75.6294
+    "Latitude": 41.376,
+    "Longitude": -75.6409
   },
   {
     "Date": "2026-06-06",
@@ -5137,8 +5137,8 @@ const TRIALS_DATA =
     "Host": "Country K9 Nosework, LLC",
     "TrialTypes": "NW3, ELT",
     "EventCount": 2,
-    "Latitude": 45.4717,
-    "Longitude": -117.2541
+    "Latitude": 45.4143,
+    "Longitude": -117.3136
   },
   {
     "Date": "2026-06-06",
@@ -5146,8 +5146,8 @@ const TRIALS_DATA =
     "Host": "Nose-It-All, LLC",
     "TrialTypes": "SMT",
     "EventCount": 1,
-    "Latitude": 40.1947,
-    "Longitude": -76.3687
+    "Latitude": 40.1712,
+    "Longitude": -76.4122
   },
   {
     "Date": "2026-06-06",
@@ -5155,8 +5155,8 @@ const TRIALS_DATA =
     "Host": "Patricia Grassey",
     "TrialTypes": "NW3, NW1, NW2, ELT",
     "EventCount": 4,
-    "Latitude": 40.1384,
-    "Longitude": -75.0854
+    "Latitude": 40.141,
+    "Longitude": -75.086
   },
   {
     "Date": "2026-06-06",
@@ -5164,8 +5164,8 @@ const TRIALS_DATA =
     "Host": "Pawsitive Image",
     "TrialTypes": "SMT",
     "EventCount": 1,
-    "Latitude": 43.273,
-    "Longitude": -70.975
+    "Latitude": 43.3489,
+    "Longitude": -70.9795
   },
   {
     "Date": "2026-06-06",
@@ -5173,8 +5173,8 @@ const TRIALS_DATA =
     "Host": "The Doggie Spot, LLC",
     "TrialTypes": "NW3, NW2, NW1",
     "EventCount": 3,
-    "Latitude": 35.2851,
-    "Longitude": -96.9386
+    "Latitude": 35.3442,
+    "Longitude": -96.9693
   },
   {
     "Date": "2026-06-06",
@@ -5182,8 +5182,8 @@ const TRIALS_DATA =
     "Host": "Nosework Addicts, LLC",
     "TrialTypes": "NW3, ELT",
     "EventCount": 2,
-    "Latitude": 41.0276,
-    "Longitude": -80.0209
+    "Latitude": 41.0956,
+    "Longitude": -80.0648
   },
   {
     "Date": "2026-06-06",
@@ -5191,8 +5191,8 @@ const TRIALS_DATA =
     "Host": "Chesapeake Search Dogs",
     "TrialTypes": "ELT, NW3",
     "EventCount": 2,
-    "Latitude": 39.5108,
-    "Longitude": -76.6204
+    "Latitude": 39.5441,
+    "Longitude": -76.6084
   },
   {
     "Date": "2026-06-06",
@@ -5200,8 +5200,8 @@ const TRIALS_DATA =
     "Host": "NEWk9Scent Work LLC",
     "TrialTypes": "NW3, NW1, L1I",
     "EventCount": 3,
-    "Latitude": 44.3213,
-    "Longitude": -88.1326
+    "Latitude": 44.3734,
+    "Longitude": -88.1908
   },
   {
     "Date": "2026-06-12",
@@ -5209,8 +5209,8 @@ const TRIALS_DATA =
     "Host": "Mountain Dogs LLC",
     "TrialTypes": "ELT, ELT-S, ELT-P",
     "EventCount": 3,
-    "Latitude": 38.661,
-    "Longitude": -107.1027
+    "Latitude": 38.6253,
+    "Longitude": -107.0817
   },
   {
     "Date": "2026-06-12",
@@ -5218,8 +5218,8 @@ const TRIALS_DATA =
     "Host": "Patricia Grassey",
     "TrialTypes": "ELT, ELT-P, ELT-S, L3E",
     "EventCount": 4,
-    "Latitude": 40.3298,
-    "Longitude": -74.9326
+    "Latitude": 40.3288,
+    "Longitude": -74.9679
   },
   {
     "Date": "2026-06-13",
@@ -5227,8 +5227,8 @@ const TRIALS_DATA =
     "Host": "Nose Work Breakfast Club",
     "TrialTypes": "NW1, NW2, NW3",
     "EventCount": 3,
-    "Latitude": 46.5989,
-    "Longitude": -111.9533
+    "Latitude": 46.5647,
+    "Longitude": -111.8937
   },
   {
     "Date": "2026-06-13",
@@ -5236,8 +5236,8 @@ const TRIALS_DATA =
     "Host": "The Brainy Canine",
     "TrialTypes": "SMT",
     "EventCount": 1,
-    "Latitude": 42.4654,
-    "Longitude": -76.5548
+    "Latitude": 42.4446,
+    "Longitude": -76.5728
   },
   {
     "Date": "2026-06-13",
@@ -5245,8 +5245,8 @@ const TRIALS_DATA =
     "Host": "Loving Paws Dog Training LLC",
     "TrialTypes": "ELT-S, L1I, NW1",
     "EventCount": 3,
-    "Latitude": 42.5966,
-    "Longitude": -87.8562
+    "Latitude": 42.5574,
+    "Longitude": -87.8372
   },
   {
     "Date": "2026-06-13",
@@ -5254,8 +5254,8 @@ const TRIALS_DATA =
     "Host": "Every Dog Nosework",
     "TrialTypes": "SMT",
     "EventCount": 1,
-    "Latitude": 42.8359,
-    "Longitude": -83.8285
+    "Latitude": 42.8256,
+    "Longitude": -83.8287
   },
   {
     "Date": "2026-06-13",
@@ -5263,8 +5263,8 @@ const TRIALS_DATA =
     "Host": "Paws n' Sniff",
     "TrialTypes": "NW2, ELT, NW1, ELT-S, NW3",
     "EventCount": 5,
-    "Latitude": 40.7629,
-    "Longitude": -75.3293
+    "Latitude": 40.7776,
+    "Longitude": -75.3073
   },
   {
     "Date": "2026-06-13",
@@ -5272,8 +5272,8 @@ const TRIALS_DATA =
     "Host": "Your Dog Knows LLC",
     "TrialTypes": "L1I, L2I, L1C, L2C",
     "EventCount": 4,
-    "Latitude": 37.844,
-    "Longitude": -78.2137
+    "Latitude": 37.906,
+    "Longitude": -78.2964
   },
   {
     "Date": "2026-06-18",
@@ -5281,8 +5281,8 @@ const TRIALS_DATA =
     "Host": "Firezone GS",
     "TrialTypes": "ELT, NW3, ELT-S, NW2",
     "EventCount": 4,
-    "Latitude": 39.5871,
-    "Longitude": -77.0343
+    "Latitude": 39.5811,
+    "Longitude": -77.0388
   },
   {
     "Date": "2026-06-19",
@@ -5290,8 +5290,8 @@ const TRIALS_DATA =
     "Host": "Mountain Dogs, LLC",
     "TrialTypes": "ELT, NW3",
     "EventCount": 2,
-    "Latitude": 37.1976,
-    "Longitude": -107.615
+    "Latitude": 37.1783,
+    "Longitude": -107.581
   },
   {
     "Date": "2026-06-19",
@@ -5299,8 +5299,8 @@ const TRIALS_DATA =
     "Host": "St. Paul Dog Training Club",
     "TrialTypes": "ELT, ELT-P, L1V, L2V",
     "EventCount": 4,
-    "Latitude": 44.6565,
-    "Longitude": -93.6702
+    "Latitude": 44.6818,
+    "Longitude": -93.5852
   },
   {
     "Date": "2026-06-19",
@@ -5308,8 +5308,8 @@ const TRIALS_DATA =
     "Host": "For the Love of Dogs NY, LLC",
     "TrialTypes": "ELT, NW3, ELT-P",
     "EventCount": 3,
-    "Latitude": 40.8843,
-    "Longitude": -73.7355
+    "Latitude": 40.9188,
+    "Longitude": -73.8165
   },
   {
     "Date": "2026-06-20",
@@ -5317,8 +5317,8 @@ const TRIALS_DATA =
     "Host": "Georgia Nosework, LLC",
     "TrialTypes": "L2I, L2C, L3C, L1I",
     "EventCount": 4,
-    "Latitude": 34.2497,
-    "Longitude": -84.14
+    "Latitude": 34.1893,
+    "Longitude": -84.1234
   },
   {
     "Date": "2026-06-20",
@@ -5326,8 +5326,8 @@ const TRIALS_DATA =
     "Host": "Everydog, LLC",
     "TrialTypes": "NW1, NW2, NW3",
     "EventCount": 3,
-    "Latitude": 42.5553,
-    "Longitude": -70.9023
+    "Latitude": 42.6149,
+    "Longitude": -70.8987
   },
   {
     "Date": "2026-06-20",
@@ -5335,8 +5335,8 @@ const TRIALS_DATA =
     "Host": "Happy Dog Concepts",
     "TrialTypes": "NW1, NW2, NW3",
     "EventCount": 3,
-    "Latitude": 38.7746,
-    "Longitude": -90.3541
+    "Latitude": 38.7554,
+    "Longitude": -90.3266
   },
   {
     "Date": "2026-06-20",
@@ -5344,8 +5344,8 @@ const TRIALS_DATA =
     "Host": "Nosework Addicts, LLC",
     "TrialTypes": "SMT",
     "EventCount": 1,
-    "Latitude": 40.4273,
-    "Longitude": -80.0153
+    "Latitude": 40.462,
+    "Longitude": -79.9561
   },
   {
     "Date": "2026-06-20",
@@ -5353,8 +5353,8 @@ const TRIALS_DATA =
     "Host": "Willoughby Training",
     "TrialTypes": "NW3, NW1",
     "EventCount": 2,
-    "Latitude": 41.7172,
-    "Longitude": -72.991
+    "Latitude": 41.6308,
+    "Longitude": -73.04
   },
   {
     "Date": "2026-06-20",
@@ -5362,8 +5362,8 @@ const TRIALS_DATA =
     "Host": "Sharon Smith",
     "TrialTypes": "ELT, ELT-P",
     "EventCount": 2,
-    "Latitude": 45.7696,
-    "Longitude": -121.4701
+    "Latitude": 45.7745,
+    "Longitude": -121.4603
   },
   {
     "Date": "2026-06-26",
@@ -5371,8 +5371,8 @@ const TRIALS_DATA =
     "Host": "K9 InScentives",
     "TrialTypes": "NW1, ELT",
     "EventCount": 2,
-    "Latitude": 39.9844,
-    "Longitude": -74.9725
+    "Latitude": 39.9786,
+    "Longitude": -74.9978
   },
   {
     "Date": "2026-06-26",
@@ -5380,8 +5380,8 @@ const TRIALS_DATA =
     "Host": "NoCo Unleashed LLC",
     "TrialTypes": "ELT-S, L2C, L2I, L1C",
     "EventCount": 4,
-    "Latitude": 40.3798,
-    "Longitude": -105.1023
+    "Latitude": 40.3544,
+    "Longitude": -105.0943
   },
   {
     "Date": "2026-06-26",
@@ -5389,8 +5389,8 @@ const TRIALS_DATA =
     "Host": "Canine Connection",
     "TrialTypes": "ELT, NW3, NW1, NW2",
     "EventCount": 4,
-    "Latitude": 45.2183,
-    "Longitude": -109.2956
+    "Latitude": 45.2285,
+    "Longitude": -109.2548
   },
   {
     "Date": "2026-06-27",
@@ -5398,8 +5398,8 @@ const TRIALS_DATA =
     "Host": "Loving Paws Dog Training LLC",
     "TrialTypes": "NW2, ELT",
     "EventCount": 2,
-    "Latitude": 42.7087,
-    "Longitude": -88.2361
+    "Latitude": 42.645,
+    "Longitude": -88.256
   },
   {
     "Date": "2026-06-27",
@@ -5407,8 +5407,8 @@ const TRIALS_DATA =
     "Host": "NEWk9Scent Work LLC",
     "TrialTypes": "ELT, ELT-P",
     "EventCount": 2,
-    "Latitude": 44.4181,
-    "Longitude": -88.0258
+    "Latitude": 44.4277,
+    "Longitude": -88.0479
   },
   {
     "Date": "2026-06-27",
@@ -5416,8 +5416,8 @@ const TRIALS_DATA =
     "Host": "The Nosework Magic",
     "TrialTypes": "SMT",
     "EventCount": 1,
-    "Latitude": 48.8676,
-    "Longitude": -122.2166
+    "Latitude": 48.8486,
+    "Longitude": -122.2755
   },
   {
     "Date": "2026-06-27",
@@ -5425,8 +5425,8 @@ const TRIALS_DATA =
     "Host": "Outside the Box Dog Training, LLC",
     "TrialTypes": "NW3, L2C, L2I",
     "EventCount": 3,
-    "Latitude": 44.8006,
-    "Longitude": -93.054
+    "Latitude": 44.879,
+    "Longitude": -92.9969
   },
   {
     "Date": "2026-06-27",
@@ -5434,8 +5434,8 @@ const TRIALS_DATA =
     "Host": "4G & TB",
     "TrialTypes": "NW3",
     "EventCount": 1,
-    "Latitude": 41.5618,
-    "Longitude": -88.095
+    "Latitude": 41.6184,
+    "Longitude": -88.0285
   },
   {
     "Date": "2026-06-27",
@@ -5443,8 +5443,8 @@ const TRIALS_DATA =
     "Host": "Steel City Nosework, LLC",
     "TrialTypes": "ELT, ELT-P",
     "EventCount": 2,
-    "Latitude": 41.1235,
-    "Longitude": -80.2885
+    "Latitude": 41.1,
+    "Longitude": -80.2939
   },
   {
     "Date": "2026-06-27",
@@ -5452,8 +5452,8 @@ const TRIALS_DATA =
     "Host": "Doglandia, LLC",
     "TrialTypes": "ELT",
     "EventCount": 1,
-    "Latitude": 44.9372,
-    "Longitude": -123.0814
+    "Latitude": 44.8939,
+    "Longitude": -123.0109
   },
   {
     "Date": "2026-06-27",
@@ -5461,8 +5461,8 @@ const TRIALS_DATA =
     "Host": "HeavenScent Sniffers",
     "TrialTypes": "NW2, L3C, ELT-S",
     "EventCount": 3,
-    "Latitude": 42.0023,
-    "Longitude": -72.4528
+    "Latitude": 41.9492,
+    "Longitude": -72.461
   },
   {
     "Date": "2026-06-30",
@@ -5470,8 +5470,8 @@ const TRIALS_DATA =
     "Host": "Ev-ry Earthdog, LLC",
     "TrialTypes": "NW3, NW1, NW2, ELT-P",
     "EventCount": 4,
-    "Latitude": 39.9967,
-    "Longitude": -75.0024
+    "Latitude": 40.0233,
+    "Longitude": -74.9138
   },
   {
     "Date": "2026-07-03",
@@ -5479,8 +5479,8 @@ const TRIALS_DATA =
     "Host": "Shamrock Pot Of Gold K9 Scenter",
     "TrialTypes": "NW3, ELT, ELT-S, L2I",
     "EventCount": 4,
-    "Latitude": 42.2078,
-    "Longitude": -72.9012
+    "Latitude": 42.2465,
+    "Longitude": -72.9122
   },
   {
     "Date": "2026-07-06",
@@ -5488,8 +5488,8 @@ const TRIALS_DATA =
     "Host": "For the Love of Dogs NY LLC",
     "TrialTypes": "NW2, ELT",
     "EventCount": 2,
-    "Latitude": 42.8681,
-    "Longitude": -74.3794
+    "Latitude": 42.9254,
+    "Longitude": -74.4574
   },
   {
     "Date": "2026-07-10",
@@ -5497,8 +5497,8 @@ const TRIALS_DATA =
     "Host": "Mountain Dogs LLC",
     "TrialTypes": "NW3, NW2, NW1, L2I, L2C",
     "EventCount": 5,
-    "Latitude": 39.2422,
-    "Longitude": -106.3089
+    "Latitude": 39.2568,
+    "Longitude": -106.3361
   },
   {
     "Date": "2026-07-10",
@@ -5506,8 +5506,8 @@ const TRIALS_DATA =
     "Host": "Firezone GS",
     "TrialTypes": "ELT-P, ELT-S, L3I, ELT",
     "EventCount": 4,
-    "Latitude": 39.4985,
-    "Longitude": -76.6859
+    "Latitude": 39.568,
+    "Longitude": -76.6835
   },
   {
     "Date": "2026-07-11",
@@ -5515,8 +5515,8 @@ const TRIALS_DATA =
     "Host": "Every Dog Nosework",
     "TrialTypes": "ELT-P, NW1",
     "EventCount": 2,
-    "Latitude": 42.3189,
-    "Longitude": -83.3485
+    "Latitude": 42.3597,
+    "Longitude": -83.3396
   },
   {
     "Date": "2026-07-13",
@@ -5524,8 +5524,8 @@ const TRIALS_DATA =
     "Host": "Lucky Dog Events",
     "TrialTypes": "ELT, NW3",
     "EventCount": 2,
-    "Latitude": 42.8657,
-    "Longitude": -71.3444
+    "Latitude": 42.8381,
+    "Longitude": -71.2877
   },
   {
     "Date": "2026-07-13",
@@ -5533,8 +5533,8 @@ const TRIALS_DATA =
     "Host": "For the Love of Dogs NY LLC",
     "TrialTypes": "L1C, L1I, ELT",
     "EventCount": 3,
-    "Latitude": 40.8362,
-    "Longitude": -74.4054
+    "Latitude": 40.7928,
+    "Longitude": -74.4183
   },
   {
     "Date": "2026-07-17",
@@ -5542,8 +5542,8 @@ const TRIALS_DATA =
     "Host": "Rewarding Rover LLC & UberDog/Jessica Koester",
     "TrialTypes": "NW2, NW1, ELT-S",
     "EventCount": 3,
-    "Latitude": 33.0783,
-    "Longitude": -117.2594
+    "Latitude": 33.0233,
+    "Longitude": -117.2478
   },
   {
     "Date": "2026-07-17",
@@ -5551,8 +5551,8 @@ const TRIALS_DATA =
     "Host": "Mountain Dogs LLC",
     "TrialTypes": "ELT, NW3, ELT-S, NW2",
     "EventCount": 4,
-    "Latitude": 39.2562,
-    "Longitude": -106.2819
+    "Latitude": 39.2145,
+    "Longitude": -106.2682
   },
   {
     "Date": "2026-07-18",
@@ -5560,8 +5560,8 @@ const TRIALS_DATA =
     "Host": "Central Coast Nosework Club",
     "TrialTypes": "NW3",
     "EventCount": 1,
-    "Latitude": 35.3479,
-    "Longitude": -120.8681
+    "Latitude": 35.2968,
+    "Longitude": -120.8307
   },
   {
     "Date": "2026-07-18",
@@ -5569,8 +5569,8 @@ const TRIALS_DATA =
     "Host": "Gretchen Hofheins-Wackerfuss",
     "TrialTypes": "NW3, ELT",
     "EventCount": 2,
-    "Latitude": 44.9186,
-    "Longitude": -92.9638
+    "Latitude": 44.9009,
+    "Longitude": -92.9351
   },
   {
     "Date": "2026-07-25",
@@ -5578,8 +5578,8 @@ const TRIALS_DATA =
     "Host": "Kiddy Christie",
     "TrialTypes": "NW3, ELT",
     "EventCount": 2,
-    "Latitude": 44.116,
-    "Longitude": -123.3122
+    "Latitude": 44.0707,
+    "Longitude": -123.3483
   },
   {
     "Date": "2026-07-29",
@@ -5587,8 +5587,8 @@ const TRIALS_DATA =
     "Host": "Peninsula Dog Obedience Group LLC",
     "TrialTypes": "NW1, NW2, NW3, ELT",
     "EventCount": 4,
-    "Latitude": 60.4848,
-    "Longitude": -151.0765
+    "Latitude": 60.496,
+    "Longitude": -151.0522
   },
   {
     "Date": "2026-08-01",
@@ -5596,8 +5596,8 @@ const TRIALS_DATA =
     "Host": "Fur Better Fur Worse Dog Training",
     "TrialTypes": "ELT",
     "EventCount": 1,
-    "Latitude": 41.561,
-    "Longitude": -90.5583
+    "Latitude": 41.5143,
+    "Longitude": -90.4786
   },
   {
     "Date": "2026-08-01",
@@ -5605,8 +5605,8 @@ const TRIALS_DATA =
     "Host": "Columbia Canine Sports Center, LLC",
     "TrialTypes": "L1V, L1I, L1C, L2C",
     "EventCount": 4,
-    "Latitude": 38.9705,
-    "Longitude": -92.3586
+    "Latitude": 38.9332,
+    "Longitude": -92.3752
   },
   {
     "Date": "2026-08-01",
@@ -5614,8 +5614,8 @@ const TRIALS_DATA =
     "Host": "The Nosework Magic",
     "TrialTypes": "ELT, NW2",
     "EventCount": 2,
-    "Latitude": 48.8576,
-    "Longitude": -122.2251
+    "Latitude": 48.7965,
+    "Longitude": -122.2055
   },
   {
     "Date": "2026-08-01",
@@ -5623,8 +5623,8 @@ const TRIALS_DATA =
     "Host": "K9 Ventures",
     "TrialTypes": "NW3",
     "EventCount": 1,
-    "Latitude": 43.0439,
-    "Longitude": -88.7242
+    "Latitude": 42.979,
+    "Longitude": -88.7808
   },
   {
     "Date": "2026-08-01",
@@ -5632,8 +5632,8 @@ const TRIALS_DATA =
     "Host": "Nose 2 Tail Dog Training LLC",
     "TrialTypes": "NW1, NW2, ELT-P",
     "EventCount": 3,
-    "Latitude": 46.2958,
-    "Longitude": -94.4305
+    "Latitude": 46.3356,
+    "Longitude": -94.5171
   },
   {
     "Date": "2026-08-07",
@@ -5641,8 +5641,8 @@ const TRIALS_DATA =
     "Host": "JavaK9s, LLC",
     "TrialTypes": "ELT, L2C, L2I",
     "EventCount": 3,
-    "Latitude": 33.7115,
-    "Longitude": -118.0093
+    "Latitude": 33.6591,
+    "Longitude": -118.0267
   },
   {
     "Date": "2026-08-08",
@@ -5650,8 +5650,8 @@ const TRIALS_DATA =
     "Host": "Kudos for Canines, LLC",
     "TrialTypes": "NW3, NW1, NW2",
     "EventCount": 3,
-    "Latitude": 39.0589,
-    "Longitude": -88.7348
+    "Latitude": 39.0613,
+    "Longitude": -88.7812
   },
   {
     "Date": "2026-08-14",
@@ -5659,8 +5659,8 @@ const TRIALS_DATA =
     "Host": "Rewarding Rover LLC & UberDog/Jessica Koester",
     "TrialTypes": "ELT, ELT-P",
     "EventCount": 2,
-    "Latitude": 32.8258,
-    "Longitude": -117.2452
+    "Latitude": 32.8524,
+    "Longitude": -117.2621
   },
   {
     "Date": "2026-08-15",
@@ -5668,8 +5668,8 @@ const TRIALS_DATA =
     "Host": "For the Love of Dogs NY LLC",
     "TrialTypes": "ELT, ELT-P",
     "EventCount": 2,
-    "Latitude": 41.0168,
-    "Longitude": -73.6322
+    "Latitude": 41.0369,
+    "Longitude": -73.6235
   },
   {
     "Date": "2026-08-15",
@@ -5677,8 +5677,8 @@ const TRIALS_DATA =
     "Host": "Doglandia, LLC",
     "TrialTypes": "NW3, NW2",
     "EventCount": 2,
-    "Latitude": 44.8001,
-    "Longitude": -123.2115
+    "Latitude": 44.8742,
+    "Longitude": -123.1953
   },
   {
     "Date": "2026-08-21",
@@ -5686,8 +5686,8 @@ const TRIALS_DATA =
     "Host": "Force Free Dale, LLC",
     "TrialTypes": "NW3, L1V, L1C, NW2",
     "EventCount": 4,
-    "Latitude": 42.3494,
-    "Longitude": -83.9773
+    "Latitude": 42.2964,
+    "Longitude": -84.0019
   },
   {
     "Date": "2026-08-22",
@@ -5695,8 +5695,8 @@ const TRIALS_DATA =
     "Host": "Lucky Dog Events",
     "TrialTypes": "NW3, NW2, NW1",
     "EventCount": 3,
-    "Latitude": 42.5731,
-    "Longitude": -72.6446
+    "Latitude": 42.6313,
+    "Longitude": -72.5639
   },
   {
     "Date": "2026-08-22",
@@ -5704,8 +5704,8 @@ const TRIALS_DATA =
     "Host": "My Dog Smells LLC",
     "TrialTypes": "ELT, ELT-P",
     "EventCount": 2,
-    "Latitude": 42.9807,
-    "Longitude": -74.3773
+    "Latitude": 42.9618,
+    "Longitude": -74.3412
   },
   {
     "Date": "2026-08-22",
@@ -5713,8 +5713,8 @@ const TRIALS_DATA =
     "Host": "Northwest K9 Sniffers",
     "TrialTypes": "ELT, L1C, L2I",
     "EventCount": 3,
-    "Latitude": 47.5041,
-    "Longitude": -121.7536
+    "Latitude": 47.5094,
+    "Longitude": -121.8261
   },
   {
     "Date": "2026-08-28",
@@ -5722,8 +5722,8 @@ const TRIALS_DATA =
     "Host": "Fair Play Labradors",
     "TrialTypes": "ELT-S, L2E, L2C, NW1, L1I",
     "EventCount": 5,
-    "Latitude": 39.4647,
-    "Longitude": -76.5709
+    "Latitude": 39.3873,
+    "Longitude": -76.6253
   },
   {
     "Date": "2026-08-28",
@@ -5731,8 +5731,8 @@ const TRIALS_DATA =
     "Host": "Mountain Dogs LLC",
     "TrialTypes": "NW3, NW1, L2C, NW2",
     "EventCount": 4,
-    "Latitude": 40.0238,
-    "Longitude": -107.8917
+    "Latitude": 39.9896,
+    "Longitude": -107.9016
   },
   {
     "Date": "2026-08-29",
@@ -5740,8 +5740,8 @@ const TRIALS_DATA =
     "Host": "Do Over Dog Training",
     "TrialTypes": "NW1, NW2, ELT-S, L3E",
     "EventCount": 4,
-    "Latitude": 42.4746,
-    "Longitude": -79.365
+    "Latitude": 42.4834,
+    "Longitude": -79.3064
   },
   {
     "Date": "2026-08-31",
@@ -5749,8 +5749,8 @@ const TRIALS_DATA =
     "Host": "Gentle Touch Pet Training",
     "TrialTypes": "ELT, L1E, L2E",
     "EventCount": 3,
-    "Latitude": 35.5393,
-    "Longitude": -121.0741
+    "Latitude": 35.563,
+    "Longitude": -121.0528
   },
   {
     "Date": "2026-09-05",
@@ -5758,8 +5758,8 @@ const TRIALS_DATA =
     "Host": "Hold The Line K9 LLC",
     "TrialTypes": "L1I, L2I, NW3",
     "EventCount": 3,
-    "Latitude": 33.2052,
-    "Longitude": -84.7279
+    "Latitude": 33.1621,
+    "Longitude": -84.7096
   },
   {
     "Date": "2026-09-11",
@@ -5767,8 +5767,8 @@ const TRIALS_DATA =
     "Host": "Paws Plus Training, LLC",
     "TrialTypes": "NW3, NW2",
     "EventCount": 2,
-    "Latitude": 37.5691,
-    "Longitude": -77.3906
+    "Latitude": 37.5093,
+    "Longitude": -77.4261
   },
   {
     "Date": "2026-09-12",
@@ -5776,8 +5776,8 @@ const TRIALS_DATA =
     "Host": "Nosework Addicts, LLC",
     "TrialTypes": "NW1, ELT",
     "EventCount": 2,
-    "Latitude": 40.5134,
-    "Longitude": -80.359
+    "Latitude": 40.5543,
+    "Longitude": -80.3397
   },
   {
     "Date": "2026-09-12",
@@ -5785,8 +5785,8 @@ const TRIALS_DATA =
     "Host": "Sniff Sniff Hooray",
     "TrialTypes": "NW3, NW1, NW2",
     "EventCount": 3,
-    "Latitude": 40.0774,
-    "Longitude": -75.2909
+    "Latitude": 40.1352,
+    "Longitude": -75.258
   },
   {
     "Date": "2026-09-12",
@@ -5794,8 +5794,8 @@ const TRIALS_DATA =
     "Host": "The Bay Team",
     "TrialTypes": "NW2, ELT",
     "EventCount": 2,
-    "Latitude": 37.2947,
-    "Longitude": -122.3042
+    "Latitude": 37.2388,
+    "Longitude": -122.2799
   },
   {
     "Date": "2026-09-12",
@@ -5803,8 +5803,8 @@ const TRIALS_DATA =
     "Host": "Bay State Sniffers",
     "TrialTypes": "ELT, ELT-S, NW2",
     "EventCount": 3,
-    "Latitude": 42.0953,
-    "Longitude": -71.1742
+    "Latitude": 42.1475,
+    "Longitude": -71.2285
   },
   {
     "Date": "2026-09-13",
@@ -5812,8 +5812,8 @@ const TRIALS_DATA =
     "Host": "Red Huskies",
     "TrialTypes": "ELT-S, L3C, NW3",
     "EventCount": 3,
-    "Latitude": 39.0939,
-    "Longitude": -77.0145
+    "Latitude": 39.044,
+    "Longitude": -76.9996
   },
   {
     "Date": "2026-09-18",
@@ -5821,8 +5821,8 @@ const TRIALS_DATA =
     "Host": "Every Dog Nosework",
     "TrialTypes": "NW3, NW1, NW2, ELT-P",
     "EventCount": 4,
-    "Latitude": 42.9947,
-    "Longitude": -83.6408
+    "Latitude": 43.0482,
+    "Longitude": -83.7363
   },
   {
     "Date": "2026-09-18",
@@ -5830,8 +5830,8 @@ const TRIALS_DATA =
     "Host": "Your Dog's Place, LLC",
     "TrialTypes": "ELT, ELT-S, L1V",
     "EventCount": 3,
-    "Latitude": 41.8421,
-    "Longitude": -75.7339
+    "Latitude": 41.832,
+    "Longitude": -75.7017
   },
   {
     "Date": "2026-09-19",
@@ -5839,8 +5839,8 @@ const TRIALS_DATA =
     "Host": "Steel City Nosework, LLC",
     "TrialTypes": "ELT, ELT-S, NW2",
     "EventCount": 3,
-    "Latitude": 40.732,
-    "Longitude": -79.4986
+    "Latitude": 40.7314,
+    "Longitude": -79.5078
   },
   {
     "Date": "2026-09-19",
@@ -5848,8 +5848,8 @@ const TRIALS_DATA =
     "Host": "Firezone GS",
     "TrialTypes": "NW3, ELT-P",
     "EventCount": 2,
-    "Latitude": 39.8708,
-    "Longitude": -75.4861
+    "Latitude": 39.9068,
+    "Longitude": -75.4438
   },
   {
     "Date": "2026-09-19",
@@ -5857,8 +5857,8 @@ const TRIALS_DATA =
     "Host": "HeavenScent Sniffers",
     "TrialTypes": "NW3, L2V, L1E",
     "EventCount": 3,
-    "Latitude": 42.2065,
-    "Longitude": -72.3149
+    "Latitude": 42.1616,
+    "Longitude": -72.313
   },
   {
     "Date": "2026-09-19",
@@ -5866,8 +5866,8 @@ const TRIALS_DATA =
     "Host": "Sharon Smith",
     "TrialTypes": "NW1, NW2, L1V, L1C",
     "EventCount": 4,
-    "Latitude": 45.6848,
-    "Longitude": -121.8383
+    "Latitude": 45.6749,
+    "Longitude": -121.8564
   },
   {
     "Date": "2026-09-25",
@@ -5875,8 +5875,8 @@ const TRIALS_DATA =
     "Host": "Red Huskies",
     "TrialTypes": "L3E, ELT-S, ELT-P, ELT",
     "EventCount": 4,
-    "Latitude": 39.419,
-    "Longitude": -77.3905
+    "Latitude": 39.3893,
+    "Longitude": -77.4225
   },
   {
     "Date": "2026-09-26",
@@ -5884,8 +5884,8 @@ const TRIALS_DATA =
     "Host": "Canine Connection",
     "TrialTypes": "NW3, NW1, NW2",
     "EventCount": 3,
-    "Latitude": 45.6434,
-    "Longitude": -109.2127
+    "Latitude": 45.5923,
+    "Longitude": -109.2474
   },
   {
     "Date": "2026-09-26",
@@ -5893,8 +5893,8 @@ const TRIALS_DATA =
     "Host": "Northwest Obedience Club Inc",
     "TrialTypes": "ELT",
     "EventCount": 1,
-    "Latitude": 42.1124,
-    "Longitude": -87.8235
+    "Latitude": 42.0608,
+    "Longitude": -87.7889
   },
   {
     "Date": "2026-09-26",
@@ -5902,8 +5902,8 @@ const TRIALS_DATA =
     "Host": "Paws n’ Sniff",
     "TrialTypes": "SMT",
     "EventCount": 1,
-    "Latitude": 40.575,
-    "Longitude": -75.1298
+    "Latitude": 40.5591,
+    "Longitude": -75.1878
   },
   {
     "Date": "2026-09-26",
@@ -5911,8 +5911,8 @@ const TRIALS_DATA =
     "Host": "Right Choice Dog Training, LLC",
     "TrialTypes": "L1E, NW2, ELT-S, L3I",
     "EventCount": 4,
-    "Latitude": 33.949,
-    "Longitude": -83.9471
+    "Latitude": 33.9285,
+    "Longitude": -84.0204
   },
   {
     "Date": "2026-09-26",
@@ -5920,8 +5920,8 @@ const TRIALS_DATA =
     "Host": "Saints2Source, LLC",
     "TrialTypes": "ELT, ELT-P",
     "EventCount": 2,
-    "Latitude": 41.1199,
-    "Longitude": -74.019
+    "Latitude": 41.1208,
+    "Longitude": -74.0364
   },
   {
     "Date": "2026-09-26",
@@ -5929,8 +5929,8 @@ const TRIALS_DATA =
     "Host": "Dogs Make Scents",
     "TrialTypes": "NW3, NW1",
     "EventCount": 2,
-    "Latitude": 41.8303,
-    "Longitude": -71.2138
+    "Latitude": 41.8892,
+    "Longitude": -71.2266
   },
   {
     "Date": "2026-09-27",
@@ -5938,8 +5938,8 @@ const TRIALS_DATA =
     "Host": "Patricia Grassey",
     "TrialTypes": "NW3, NW2, ELT",
     "EventCount": 3,
-    "Latitude": 39.1637,
-    "Longitude": -75.5249
+    "Latitude": 39.1434,
+    "Longitude": -75.544
   },
   {
     "Date": "2026-09-28",
@@ -5947,8 +5947,8 @@ const TRIALS_DATA =
     "Host": "For the Love of Dogs NY LLC",
     "TrialTypes": "NW2, NW3",
     "EventCount": 2,
-    "Latitude": 43.1757,
-    "Longitude": -71.5512
+    "Latitude": 43.2384,
+    "Longitude": -71.5043
   },
   {
     "Date": "2026-10-03",
@@ -5956,8 +5956,8 @@ const TRIALS_DATA =
     "Host": "Firezone GS",
     "TrialTypes": "ELT-S, NW3, ELT",
     "EventCount": 3,
-    "Latitude": 39.6464,
-    "Longitude": -77.7079
+    "Latitude": 39.6412,
+    "Longitude": -77.7057
   },
   {
     "Date": "2026-10-03",
@@ -5965,8 +5965,8 @@ const TRIALS_DATA =
     "Host": "Dog Gone Right, LLC",
     "TrialTypes": "NW1, NW2, L1I, ELT-S",
     "EventCount": 4,
-    "Latitude": 30.5034,
-    "Longitude": -90.4398
+    "Latitude": 30.5273,
+    "Longitude": -90.4425
   },
   {
     "Date": "2026-10-03",
@@ -5974,8 +5974,8 @@ const TRIALS_DATA =
     "Host": "Doglandia, LLC",
     "TrialTypes": "NW3, ELT",
     "EventCount": 2,
-    "Latitude": 44.6245,
-    "Longitude": -121.2224
+    "Latitude": 44.5594,
+    "Longitude": -121.2111
   },
   {
     "Date": "2026-10-03",
@@ -5983,8 +5983,8 @@ const TRIALS_DATA =
     "Host": "The Big Sniff, LLC",
     "TrialTypes": "NW3, ELT",
     "EventCount": 2,
-    "Latitude": 42.7539,
-    "Longitude": -71.5168
+    "Latitude": 42.7693,
+    "Longitude": -71.4682
   },
   {
     "Date": "2026-10-03",
@@ -5992,8 +5992,8 @@ const TRIALS_DATA =
     "Host": "Top Notch Dogs, LLC",
     "TrialTypes": "NW1, L2C, ELT",
     "EventCount": 3,
-    "Latitude": 41.7247,
-    "Longitude": -74.1171
+    "Latitude": 41.7559,
+    "Longitude": -74.0681
   },
   {
     "Date": "2026-10-03",
@@ -6001,8 +6001,8 @@ const TRIALS_DATA =
     "Host": "Lucky Dog Events",
     "TrialTypes": "NW3, NW1, NW2",
     "EventCount": 3,
-    "Latitude": 42.3015,
-    "Longitude": -72.5813
+    "Latitude": 42.3369,
+    "Longitude": -72.584
   },
   {
     "Date": "2026-10-03",
@@ -6010,8 +6010,8 @@ const TRIALS_DATA =
     "Host": "Scent Work Across Texas",
     "TrialTypes": "NW1, NW2, NW3",
     "EventCount": 3,
-    "Latitude": 29.5774,
-    "Longitude": -97.9508
+    "Latitude": 29.5711,
+    "Longitude": -97.9224
   },
   {
     "Date": "2026-10-03",
@@ -6019,8 +6019,8 @@ const TRIALS_DATA =
     "Host": "Sunriver K9 Genie, LLC",
     "TrialTypes": "NW2, ELT",
     "EventCount": 2,
-    "Latitude": 44.241,
-    "Longitude": -121.5036
+    "Latitude": 44.2556,
+    "Longitude": -121.5796
   },
   {
     "Date": "2026-10-03",
@@ -6028,8 +6028,8 @@ const TRIALS_DATA =
     "Host": "Nose-It-All, LLC",
     "TrialTypes": "NW1, NW2, NW3",
     "EventCount": 3,
-    "Latitude": 39.7478,
-    "Longitude": -77.5874
+    "Latitude": 39.7116,
+    "Longitude": -77.5529
   },
   {
     "Date": "2026-10-09",
@@ -6037,8 +6037,8 @@ const TRIALS_DATA =
     "Host": "For the Love of Dogs NY LLC",
     "TrialTypes": "ELT, ELT-P, NW1",
     "EventCount": 3,
-    "Latitude": 41.5448,
-    "Longitude": -73.0944
+    "Latitude": 41.4903,
+    "Longitude": -73.1377
   },
   {
     "Date": "2026-10-09",
@@ -6046,8 +6046,8 @@ const TRIALS_DATA =
     "Host": "Mountain Dogs, LLC",
     "TrialTypes": "SMT, ELT",
     "EventCount": 2,
-    "Latitude": 38.247,
-    "Longitude": -104.5864
+    "Latitude": 38.2879,
+    "Longitude": -104.5746
   },
   {
     "Date": "2026-10-09",
@@ -6055,8 +6055,8 @@ const TRIALS_DATA =
     "Host": "Fur Better Fur Worse Dog Training",
     "TrialTypes": "NW3, NW2",
     "EventCount": 2,
-    "Latitude": 41.442,
-    "Longitude": -90.5978
+    "Latitude": 41.4032,
+    "Longitude": -90.5965
   },
   {
     "Date": "2026-10-10",
@@ -6064,8 +6064,8 @@ const TRIALS_DATA =
     "Host": "Northwest K9 Sniffers",
     "TrialTypes": "ELT-S, L2E, L3I",
     "EventCount": 3,
-    "Latitude": 47.2692,
-    "Longitude": -122.2484
+    "Latitude": 47.2898,
+    "Longitude": -122.2407
   },
   {
     "Date": "2026-10-10",
@@ -6073,8 +6073,8 @@ const TRIALS_DATA =
     "Host": "KBP Dog Training",
     "TrialTypes": "NW1, NW2, NW3",
     "EventCount": 3,
-    "Latitude": 41.771,
-    "Longitude": -93.8361
+    "Latitude": 41.7223,
+    "Longitude": -93.863
   },
   {
     "Date": "2026-10-10",
@@ -6082,8 +6082,8 @@ const TRIALS_DATA =
     "Host": "St Paul Dog Training Club",
     "TrialTypes": "SMT",
     "EventCount": 1,
-    "Latitude": 44.8109,
-    "Longitude": -93.1412
+    "Latitude": 44.8515,
+    "Longitude": -93.1702
   },
   {
     "Date": "2026-10-10",
@@ -6091,8 +6091,8 @@ const TRIALS_DATA =
     "Host": "Your Dog's Place, LLC",
     "TrialTypes": "L2C, NW2, ELT-S, L1C",
     "EventCount": 4,
-    "Latitude": 41.4825,
-    "Longitude": -74.8417
+    "Latitude": 41.4968,
+    "Longitude": -74.8588
   },
   {
     "Date": "2026-10-10",
@@ -6100,8 +6100,8 @@ const TRIALS_DATA =
     "Host": "Nose Work Breakfast Club",
     "TrialTypes": "NW3, NW2",
     "EventCount": 2,
-    "Latitude": 46.5427,
-    "Longitude": -112.0299
+    "Latitude": 46.5782,
+    "Longitude": -112.0032
   },
   {
     "Date": "2026-10-10",
@@ -6109,8 +6109,8 @@ const TRIALS_DATA =
     "Host": "Paws 4 Thought Dog Training, LLC",
     "TrialTypes": "NW2, NW1, L1E",
     "EventCount": 3,
-    "Latitude": 40.4426,
-    "Longitude": -105.0444
+    "Latitude": 40.4376,
+    "Longitude": -105.1061
   },
   {
     "Date": "2026-10-10",
@@ -6118,8 +6118,8 @@ const TRIALS_DATA =
     "Host": "Successful Sniffer",
     "TrialTypes": "ELT, NW1, NW2",
     "EventCount": 3,
-    "Latitude": 34.9016,
-    "Longitude": -111.7218
+    "Latitude": 34.8842,
+    "Longitude": -111.8043
   },
   {
     "Date": "2026-10-10",
@@ -6127,8 +6127,8 @@ const TRIALS_DATA =
     "Host": "Your Dogs Knows LLC",
     "TrialTypes": "NW1, ELT-S, L1V, L2V",
     "EventCount": 4,
-    "Latitude": 37.9896,
-    "Longitude": -78.291
+    "Latitude": 37.9867,
+    "Longitude": -78.2732
   },
   {
     "Date": "2026-10-10",
@@ -6136,8 +6136,8 @@ const TRIALS_DATA =
     "Host": "Steel City Nosework, LLC",
     "TrialTypes": "NW3, ELT",
     "EventCount": 2,
-    "Latitude": 40.2682,
-    "Longitude": -79.5399
+    "Latitude": 40.2487,
+    "Longitude": -79.5987
   },
   {
     "Date": "2026-10-12",
@@ -6145,8 +6145,8 @@ const TRIALS_DATA =
     "Host": "Amy Conrad & Heaven Scent Sniffers",
     "TrialTypes": "NW3, ELT",
     "EventCount": 2,
-    "Latitude": 41.7289,
-    "Longitude": -71.1687
+    "Latitude": 41.7834,
+    "Longitude": -71.2219
   },
   {
     "Date": "2026-10-16",
@@ -6154,8 +6154,8 @@ const TRIALS_DATA =
     "Host": "Mountain Dogs LLC",
     "TrialTypes": "ELT, NW3, ELT-P",
     "EventCount": 3,
-    "Latitude": 39.0186,
-    "Longitude": -104.3024
+    "Latitude": 39.0735,
+    "Longitude": -104.2715
   },
   {
     "Date": "2026-10-16",
@@ -6163,8 +6163,8 @@ const TRIALS_DATA =
     "Host": "Camelot Shepherds, Inc.",
     "TrialTypes": "NW3, ELT",
     "EventCount": 2,
-    "Latitude": 34.9437,
-    "Longitude": -85.2846
+    "Latitude": 34.9547,
+    "Longitude": -85.2727
   },
   {
     "Date": "2026-10-16",
@@ -6172,8 +6172,8 @@ const TRIALS_DATA =
     "Host": "Patricia Grassey",
     "TrialTypes": "NW3, ELT, ELT-P",
     "EventCount": 3,
-    "Latitude": 39.7377,
-    "Longitude": -75.5374
+    "Latitude": 39.7122,
+    "Longitude": -75.5871
   },
   {
     "Date": "2026-10-17",
@@ -6181,8 +6181,8 @@ const TRIALS_DATA =
     "Host": "New Mexico Canine Scent Work, LLC",
     "TrialTypes": "NW3, NW2",
     "EventCount": 2,
-    "Latitude": 35.0782,
-    "Longitude": -106.6161
+    "Latitude": 35.0919,
+    "Longitude": -106.6044
   },
   {
     "Date": "2026-10-17",
@@ -6190,8 +6190,8 @@ const TRIALS_DATA =
     "Host": "Let's Talk Dogs, LLC and About Face K9",
     "TrialTypes": "ELT-S, NW2, L3C",
     "EventCount": 3,
-    "Latitude": 46.7122,
-    "Longitude": -122.9764
+    "Latitude": 46.7636,
+    "Longitude": -122.973
   },
   {
     "Date": "2026-10-17",
@@ -6199,8 +6199,8 @@ const TRIALS_DATA =
     "Host": "For the Love of Dogs NY LLC",
     "TrialTypes": "L1E, ELT-S, NW2, ELT",
     "EventCount": 4,
-    "Latitude": 41.9904,
-    "Longitude": -73.1383
+    "Latitude": 41.9442,
+    "Longitude": -73.0805
   },
   {
     "Date": "2026-10-17",
@@ -6208,8 +6208,8 @@ const TRIALS_DATA =
     "Host": "Scent Work Across Texas",
     "TrialTypes": "ELT, NW3",
     "EventCount": 2,
-    "Latitude": 30.3103,
-    "Longitude": -95.4411
+    "Latitude": 30.3029,
+    "Longitude": -95.4381
   },
   {
     "Date": "2026-10-17",
@@ -6217,8 +6217,8 @@ const TRIALS_DATA =
     "Host": "Do Over Dog Training",
     "TrialTypes": "NW3, L1C, L3V",
     "EventCount": 3,
-    "Latitude": 42.5209,
-    "Longitude": -78.5192
+    "Latitude": 42.4836,
+    "Longitude": -78.4462
   },
   {
     "Date": "2026-10-17",
@@ -6226,8 +6226,8 @@ const TRIALS_DATA =
     "Host": "Kudos for Canines, LLC",
     "TrialTypes": "L2C, ELT-S, NW3",
     "EventCount": 3,
-    "Latitude": 39.899,
-    "Longitude": -89.132
+    "Latitude": 39.8231,
+    "Longitude": -89.1708
   },
   {
     "Date": "2026-10-17",
@@ -6235,8 +6235,8 @@ const TRIALS_DATA =
     "Host": "Nose 2 Tail Dog Training LLC",
     "TrialTypes": "NW3, ELT",
     "EventCount": 2,
-    "Latitude": 46.3064,
-    "Longitude": -94.7877
+    "Latitude": 46.3689,
+    "Longitude": -94.8406
   },
   {
     "Date": "2026-10-17",
@@ -6244,8 +6244,8 @@ const TRIALS_DATA =
     "Host": "CalCoastal Dog Owners Group",
     "TrialTypes": "L3V, L2V, L1V",
     "EventCount": 3,
-    "Latitude": 36.9293,
-    "Longitude": -121.7698
+    "Latitude": 36.9396,
+    "Longitude": -121.7978
   },
   {
     "Date": "2026-10-24",
@@ -6253,8 +6253,8 @@ const TRIALS_DATA =
     "Host": "Georgia Nosework",
     "TrialTypes": "NW3, L1C, NW2",
     "EventCount": 3,
-    "Latitude": 34.2471,
-    "Longitude": -84.1412
+    "Latitude": 34.2091,
+    "Longitude": -84.1443
   },
   {
     "Date": "2026-10-24",
@@ -6262,8 +6262,8 @@ const TRIALS_DATA =
     "Host": "Top Notch Dogs, LLC",
     "TrialTypes": "ELT-P, ELT",
     "EventCount": 2,
-    "Latitude": 41.5624,
-    "Longitude": -73.8666
+    "Latitude": 41.5575,
+    "Longitude": -73.9397
   },
   {
     "Date": "2026-10-24",
@@ -6271,8 +6271,8 @@ const TRIALS_DATA =
     "Host": "NEWk9Scent Work LLC",
     "TrialTypes": "NW2, ELT",
     "EventCount": 2,
-    "Latitude": 44.4705,
-    "Longitude": -88.0045
+    "Latitude": 44.5491,
+    "Longitude": -87.9792
   },
   {
     "Date": "2026-10-24",
@@ -6280,8 +6280,8 @@ const TRIALS_DATA =
     "Host": "Red Huskies",
     "TrialTypes": "NW1, ELT-S, ELT",
     "EventCount": 3,
-    "Latitude": 37.6913,
-    "Longitude": -76.3442
+    "Latitude": 37.7236,
+    "Longitude": -76.4211
   },
   {
     "Date": "2026-10-24",
@@ -6289,8 +6289,8 @@ const TRIALS_DATA =
     "Host": "Dogs Make Scents",
     "TrialTypes": "NW3, NW2",
     "EventCount": 2,
-    "Latitude": 41.9698,
-    "Longitude": -71.2054
+    "Latitude": 41.9885,
+    "Longitude": -71.1931
   },
   {
     "Date": "2026-10-24",
@@ -6298,8 +6298,8 @@ const TRIALS_DATA =
     "Host": "2 Psyched 4 Dogs",
     "TrialTypes": "ELT, ELT-S, NW2",
     "EventCount": 3,
-    "Latitude": 42.6154,
-    "Longitude": -77.0866
+    "Latitude": 42.6943,
+    "Longitude": -77.0846
   },
   {
     "Date": "2026-10-24",
@@ -6307,8 +6307,8 @@ const TRIALS_DATA =
     "Host": "Wells Creek Dog Training",
     "TrialTypes": "ELT, NW3",
     "EventCount": 2,
-    "Latitude": 43.73,
-    "Longitude": -124.0723
+    "Latitude": 43.6759,
+    "Longitude": -124.0541
   },
   {
     "Date": "2026-10-26",
@@ -6316,8 +6316,8 @@ const TRIALS_DATA =
     "Host": "Two Nosey Girls",
     "TrialTypes": "L3E, L2E",
     "EventCount": 2,
-    "Latitude": 37.9092,
-    "Longitude": -121.2873
+    "Latitude": 37.9859,
+    "Longitude": -121.3159
   },
   {
     "Date": "2026-10-28",
@@ -6325,8 +6325,8 @@ const TRIALS_DATA =
     "Host": "Red Huskies",
     "TrialTypes": "ELT, ELT-P, ELT-S, L2I",
     "EventCount": 4,
-    "Latitude": 39.549,
-    "Longitude": -76.1397
+    "Latitude": 39.534,
+    "Longitude": -76.1863
   },
   {
     "Date": "2026-10-30",
@@ -6334,8 +6334,8 @@ const TRIALS_DATA =
     "Host": "Sierra Sniffing Canines, Inc",
     "TrialTypes": "NW3, NW1",
     "EventCount": 2,
-    "Latitude": 38.676,
-    "Longitude": -121.0267
+    "Latitude": 38.6519,
+    "Longitude": -120.9629
   },
   {
     "Date": "2026-10-30",
@@ -6343,8 +6343,8 @@ const TRIALS_DATA =
     "Host": "Shamrock Pot Of Gold K9 Scenter",
     "TrialTypes": "NW3, ELT, NW1, ELT-S, L2E",
     "EventCount": 5,
-    "Latitude": 38.9646,
-    "Longitude": -75.5747
+    "Latitude": 38.8785,
+    "Longitude": -75.5642
   },
   {
     "Date": "2026-10-30",
@@ -6352,8 +6352,8 @@ const TRIALS_DATA =
     "Host": "Patricia Grassey",
     "TrialTypes": "NW1, L1C, L2C, NW2, L3I, L3C",
     "EventCount": 6,
-    "Latitude": 40.1383,
-    "Longitude": -75.8663
+    "Latitude": 40.1034,
+    "Longitude": -75.8952
   },
   {
     "Date": "2026-10-30",
@@ -6361,8 +6361,8 @@ const TRIALS_DATA =
     "Host": "St Paul Dog Training Club",
     "TrialTypes": "ELT-P, NW2, ELT-S, L1C",
     "EventCount": 4,
-    "Latitude": 44.6858,
-    "Longitude": -93.2286
+    "Latitude": 44.6642,
+    "Longitude": -93.2427
   },
   {
     "Date": "2026-10-30",
@@ -6370,8 +6370,8 @@ const TRIALS_DATA =
     "Host": "Chestnut Hill Canine Sports",
     "TrialTypes": "NW3, NW1, L2I",
     "EventCount": 3,
-    "Latitude": 33.9141,
-    "Longitude": -84.0332
+    "Latitude": 33.9349,
+    "Longitude": -84.0085
   },
   {
     "Date": "2026-10-30",
@@ -6379,8 +6379,8 @@ const TRIALS_DATA =
     "Host": "Mountain Dogs LLC",
     "TrialTypes": "ELT, NW3",
     "EventCount": 2,
-    "Latitude": 38.5135,
-    "Longitude": -107.8355
+    "Latitude": 38.4844,
+    "Longitude": -107.8634
   },
   {
     "Date": "2026-10-30",
@@ -6388,8 +6388,8 @@ const TRIALS_DATA =
     "Host": "Firezone GS",
     "TrialTypes": "ELT, NW3, ELT-P",
     "EventCount": 3,
-    "Latitude": 40.0102,
-    "Longitude": -76.7458
+    "Latitude": 39.979,
+    "Longitude": -76.7256
   },
   {
     "Date": "2026-10-31",
@@ -6397,8 +6397,8 @@ const TRIALS_DATA =
     "Host": "George Carpenter",
     "TrialTypes": "NW3, ELT",
     "EventCount": 2,
-    "Latitude": 42.5121,
-    "Longitude": -89.0038
+    "Latitude": 42.5294,
+    "Longitude": -88.9819
   },
   {
     "Date": "2026-10-31",
@@ -6406,8 +6406,8 @@ const TRIALS_DATA =
     "Host": "All About The Nose",
     "TrialTypes": "NW2, NW1",
     "EventCount": 2,
-    "Latitude": 33.5802,
-    "Longitude": -96.1746
+    "Latitude": 33.6114,
+    "Longitude": -96.1898
   },
   {
     "Date": "2026-10-31",
@@ -6415,8 +6415,8 @@ const TRIALS_DATA =
     "Host": "Hold The Line K9 LLC",
     "TrialTypes": "NW3, NW2",
     "EventCount": 2,
-    "Latitude": 34.4151,
-    "Longitude": -83.2522
+    "Latitude": 34.3211,
+    "Longitude": -83.2126
   },
   {
     "Date": "2026-10-31",
@@ -6424,8 +6424,8 @@ const TRIALS_DATA =
     "Host": "Elizabeth Dutton",
     "TrialTypes": "NW3, ELT-P",
     "EventCount": 2,
-    "Latitude": 43.3599,
-    "Longitude": -70.4457
+    "Latitude": 43.4038,
+    "Longitude": -70.5124
   },
   {
     "Date": "2026-10-31",
@@ -6433,8 +6433,8 @@ const TRIALS_DATA =
     "Host": "Two Paws Up Dog Training, LLC",
     "TrialTypes": "L2V, L2E, L1V, L1E",
     "EventCount": 4,
-    "Latitude": 44.386,
-    "Longitude": -103.5208
+    "Latitude": 44.4504,
+    "Longitude": -103.4906
   },
   {
     "Date": "2026-10-31",
@@ -6442,8 +6442,8 @@ const TRIALS_DATA =
     "Host": "Saints2Source, LLC",
     "TrialTypes": "NW3, NW2",
     "EventCount": 2,
-    "Latitude": 41.0383,
-    "Longitude": -73.7143
+    "Latitude": 41.0827,
+    "Longitude": -73.7131
   },
   {
     "Date": "2026-10-31",
@@ -6451,8 +6451,8 @@ const TRIALS_DATA =
     "Host": "Nose Work Detectives, LLC",
     "TrialTypes": "ELT-P",
     "EventCount": 1,
-    "Latitude": 45.2118,
-    "Longitude": -123.2371
+    "Latitude": 45.2358,
+    "Longitude": -123.2151
   },
   {
     "Date": "2026-11-01",
@@ -6460,8 +6460,8 @@ const TRIALS_DATA =
     "Host": "B.L. McMutts LLC",
     "TrialTypes": "L1V, L2V",
     "EventCount": 2,
-    "Latitude": 37.0516,
-    "Longitude": -121.6404
+    "Latitude": 37.1062,
+    "Longitude": -121.6372
   },
   {
     "Date": "2026-11-03",
@@ -6469,8 +6469,8 @@ const TRIALS_DATA =
     "Host": "Pink Biscuit K9s",
     "TrialTypes": "NW1, NW2, ELT-P",
     "EventCount": 3,
-    "Latitude": 34.4279,
-    "Longitude": -119.0754
+    "Latitude": 34.3987,
+    "Longitude": -119.0493
   },
   {
     "Date": "2026-11-06",
@@ -6478,8 +6478,8 @@ const TRIALS_DATA =
     "Host": "Georgia Nosework, LLC",
     "TrialTypes": "NW3, NW1, NW2, ELT",
     "EventCount": 4,
-    "Latitude": 34.3022,
-    "Longitude": -85.1609
+    "Latitude": 34.2282,
+    "Longitude": -85.2014
   },
   {
     "Date": "2026-11-07",
@@ -6487,8 +6487,8 @@ const TRIALS_DATA =
     "Host": "Brookside Pet Concierge",
     "TrialTypes": "NW1, NW2, NW3",
     "EventCount": 3,
-    "Latitude": 39.107,
-    "Longitude": -94.8654
+    "Latitude": 39.046,
+    "Longitude": -94.8383
   },
   {
     "Date": "2026-11-07",
@@ -6496,8 +6496,8 @@ const TRIALS_DATA =
     "Host": "Beyond Elevation K9",
     "TrialTypes": "NW3, NW1, NW2",
     "EventCount": 3,
-    "Latitude": 38.8096,
-    "Longitude": -104.8409
+    "Latitude": 38.801,
+    "Longitude": -104.858
   },
   {
     "Date": "2026-11-07",
@@ -6505,8 +6505,8 @@ const TRIALS_DATA =
     "Host": "Top Notch Dogs, LLC",
     "TrialTypes": "L3C, NW2, ELT",
     "EventCount": 3,
-    "Latitude": 41.4985,
-    "Longitude": -73.8891
+    "Latitude": 41.5457,
+    "Longitude": -73.9248
   },
   {
     "Date": "2026-11-07",
@@ -6514,8 +6514,8 @@ const TRIALS_DATA =
     "Host": "For Your K9, Inc",
     "TrialTypes": "ELT, NW1, NW2",
     "EventCount": 3,
-    "Latitude": 41.9126,
-    "Longitude": -88.3436
+    "Latitude": 41.9303,
+    "Longitude": -88.2573
   },
   {
     "Date": "2026-11-07",
@@ -6523,8 +6523,8 @@ const TRIALS_DATA =
     "Host": "Jen Huot",
     "TrialTypes": "NW3, NW1, NW2",
     "EventCount": 3,
-    "Latitude": 38.5008,
-    "Longitude": -122.9284
+    "Latitude": 38.515,
+    "Longitude": -123.0122
   },
   {
     "Date": "2026-11-07",
@@ -6532,8 +6532,8 @@ const TRIALS_DATA =
     "Host": "Red Huskies Nose Work, LLC",
     "TrialTypes": "SMT",
     "EventCount": 1,
-    "Latitude": 40.0602,
-    "Longitude": -76.306
+    "Latitude": 40.0856,
+    "Longitude": -76.3017
   },
   {
     "Date": "2026-11-07",
@@ -6541,8 +6541,8 @@ const TRIALS_DATA =
     "Host": "imPETus Animal Training",
     "TrialTypes": "NW3, NW1, L1C",
     "EventCount": 3,
-    "Latitude": 36.1529,
-    "Longitude": -115.1634
+    "Latitude": 36.1764,
+    "Longitude": -115.1617
   },
   {
     "Date": "2026-11-07",
@@ -6550,8 +6550,8 @@ const TRIALS_DATA =
     "Host": "Rotts-n-Notts Nosework LLC",
     "TrialTypes": "L1C, NW2, L1E, NW1",
     "EventCount": 4,
-    "Latitude": 39.4922,
-    "Longitude": -74.6964
+    "Latitude": 39.4549,
+    "Longitude": -74.7656
   },
   {
     "Date": "2026-11-07",
@@ -6559,8 +6559,8 @@ const TRIALS_DATA =
     "Host": "KBP Dog Training",
     "TrialTypes": "NW3, ELT",
     "EventCount": 2,
-    "Latitude": 41.8577,
-    "Longitude": -93.9332
+    "Latitude": 41.8582,
+    "Longitude": -93.9158
   },
   {
     "Date": "2026-11-09",
@@ -6568,8 +6568,8 @@ const TRIALS_DATA =
     "Host": "For the Love of Dogs NY LLC",
     "TrialTypes": "L2E, L1V, NW3, ELT-P",
     "EventCount": 4,
-    "Latitude": 39.8244,
-    "Longitude": -74.9118
+    "Latitude": 39.7934,
+    "Longitude": -74.9109
   },
   {
     "Date": "2026-11-11",
@@ -6577,8 +6577,8 @@ const TRIALS_DATA =
     "Host": "Marin Humane",
     "TrialTypes": "ELT-P, ELT",
     "EventCount": 2,
-    "Latitude": 38.2097,
-    "Longitude": -122.6129
+    "Latitude": 38.2498,
+    "Longitude": -122.6787
   },
   {
     "Date": "2026-11-13",
@@ -6586,8 +6586,8 @@ const TRIALS_DATA =
     "Host": "Rewarding Rover LLC, Uberdog, & Claire Brocato",
     "TrialTypes": "ELT, NW3",
     "EventCount": 2,
-    "Latitude": 32.6497,
-    "Longitude": -117.1199
+    "Latitude": 32.6505,
+    "Longitude": -117.0921
   },
   {
     "Date": "2026-11-13",
@@ -6595,8 +6595,8 @@ const TRIALS_DATA =
     "Host": "Sniff Sniff Hooray",
     "TrialTypes": "SMT",
     "EventCount": 1,
-    "Latitude": 40.3426,
-    "Longitude": -75.6218
+    "Latitude": 40.3265,
+    "Longitude": -75.6318
   },
   {
     "Date": "2026-11-13",
@@ -6604,8 +6604,8 @@ const TRIALS_DATA =
     "Host": "Every Dog Nosework",
     "TrialTypes": "ELT, ELT-S, L2C",
     "EventCount": 3,
-    "Latitude": 42.2132,
-    "Longitude": -83.6232
+    "Latitude": 42.2881,
+    "Longitude": -83.5644
   },
   {
     "Date": "2026-11-14",
@@ -6613,8 +6613,8 @@ const TRIALS_DATA =
     "Host": "Kiddy Christie",
     "TrialTypes": "NW1, NW2, L2I, L3C",
     "EventCount": 4,
-    "Latitude": 44.0962,
-    "Longitude": -123.0592
+    "Latitude": 44.1722,
+    "Longitude": -123.0208
   },
   {
     "Date": "2026-11-14",
@@ -6622,8 +6622,8 @@ const TRIALS_DATA =
     "Host": "Trained to Trust, LLC",
     "TrialTypes": "NW3, L2V, NW1",
     "EventCount": 3,
-    "Latitude": 34.951,
-    "Longitude": -82.1873
+    "Latitude": 34.9355,
+    "Longitude": -82.2235
   },
   {
     "Date": "2026-11-14",
@@ -6631,8 +6631,8 @@ const TRIALS_DATA =
     "Host": "By A Nose Nosework",
     "TrialTypes": "ELT, NW3",
     "EventCount": 2,
-    "Latitude": 32.3361,
-    "Longitude": -86.3156
+    "Latitude": 32.3425,
+    "Longitude": -86.326
   },
   {
     "Date": "2026-11-14",
@@ -6640,8 +6640,8 @@ const TRIALS_DATA =
     "Host": "Your Dog's Place, LLC",
     "TrialTypes": "NW3, ELT",
     "EventCount": 2,
-    "Latitude": 41.597,
-    "Longitude": -75.4563
+    "Latitude": 41.5412,
+    "Longitude": -75.4296
   },
   {
     "Date": "2026-11-16",
@@ -6649,8 +6649,8 @@ const TRIALS_DATA =
     "Host": "Red Huskies",
     "TrialTypes": "NW3, ELT",
     "EventCount": 2,
-    "Latitude": 39.2979,
-    "Longitude": -76.8757
+    "Latitude": 39.3229,
+    "Longitude": -76.7925
   },
   {
     "Date": "2026-11-16",
@@ -6658,8 +6658,8 @@ const TRIALS_DATA =
     "Host": "For the Love of Dogs NY LLC",
     "TrialTypes": "L1I, ELT-S, ELT",
     "EventCount": 3,
-    "Latitude": 41.7597,
-    "Longitude": -72.7027
+    "Latitude": 41.8135,
+    "Longitude": -72.658
   },
   {
     "Date": "2026-11-18",
@@ -6667,8 +6667,8 @@ const TRIALS_DATA =
     "Host": "Firezone GS",
     "TrialTypes": "NW3, NW1, NW2",
     "EventCount": 3,
-    "Latitude": 39.5655,
-    "Longitude": -76.6212
+    "Latitude": 39.62,
+    "Longitude": -76.645
   },
   {
     "Date": "2026-11-20",
@@ -6676,8 +6676,8 @@ const TRIALS_DATA =
     "Host": "Trust Your Dog K9 Events",
     "TrialTypes": "NW2, NW3, ELT",
     "EventCount": 3,
-    "Latitude": 45.4325,
-    "Longitude": -122.3949
+    "Latitude": 45.4484,
+    "Longitude": -122.3391
   },
   {
     "Date": "2026-11-20",
@@ -6685,8 +6685,8 @@ const TRIALS_DATA =
     "Host": "Fair Play Point Labradors",
     "TrialTypes": "SMT, ELT-S, L1I",
     "EventCount": 3,
-    "Latitude": 39.0449,
-    "Longitude": -76.1009
+    "Latitude": 39.0183,
+    "Longitude": -76.0397
   },
   {
     "Date": "2026-11-20",
@@ -6694,8 +6694,8 @@ const TRIALS_DATA =
     "Host": "Patricia Grassey",
     "TrialTypes": "ELT, ELT-P, ELT-S, L3V",
     "EventCount": 4,
-    "Latitude": 40.2312,
-    "Longitude": -76.1392
+    "Latitude": 40.2677,
+    "Longitude": -76.1304
   },
   {
     "Date": "2026-11-20",
@@ -6703,8 +6703,8 @@ const TRIALS_DATA =
     "Host": "Paws n' Sniff",
     "TrialTypes": "NW1, L1C, L1E, L1I",
     "EventCount": 4,
-    "Latitude": 40.5686,
-    "Longitude": -75.2057
+    "Latitude": 40.5378,
+    "Longitude": -75.188
   },
   {
     "Date": "2026-11-20",
@@ -6712,8 +6712,8 @@ const TRIALS_DATA =
     "Host": "Gentle Touch Pet Training",
     "TrialTypes": "NW3, NW2, NW1",
     "EventCount": 3,
-    "Latitude": 34.6779,
-    "Longitude": -120.4277
+    "Latitude": 34.6472,
+    "Longitude": -120.4386
   },
   {
     "Date": "2026-11-20",
@@ -6721,8 +6721,8 @@ const TRIALS_DATA =
     "Host": "Dog Gone Right",
     "TrialTypes": "ELT, NW3",
     "EventCount": 2,
-    "Latitude": 30.5945,
-    "Longitude": -90.4107
+    "Latitude": 30.6,
+    "Longitude": -90.4378
   },
   {
     "Date": "2026-11-21",
@@ -6730,8 +6730,8 @@ const TRIALS_DATA =
     "Host": "Let's Talk Dogs, LLC & About Face K9 Academy",
     "TrialTypes": "NW3, ELT",
     "EventCount": 2,
-    "Latitude": 46.7285,
-    "Longitude": -122.9249
+    "Latitude": 46.682,
+    "Longitude": -122.933
   },
   {
     "Date": "2026-11-21",
@@ -6739,8 +6739,8 @@ const TRIALS_DATA =
     "Host": "River Poodles Training, LLC",
     "TrialTypes": "NW3, ELT",
     "EventCount": 2,
-    "Latitude": 29.1198,
-    "Longitude": -81.3825
+    "Latitude": 29.1499,
+    "Longitude": -81.3033
   },
   {
     "Date": "2026-11-21",
@@ -6748,8 +6748,8 @@ const TRIALS_DATA =
     "Host": "Mountain Dogs LLC",
     "TrialTypes": "ELT, NW3, NW1, NW2",
     "EventCount": 4,
-    "Latitude": 38.8688,
-    "Longitude": -107.8857
+    "Latitude": 38.8428,
+    "Longitude": -107.8265
   },
   {
     "Date": "2026-11-21",
@@ -6757,8 +6757,8 @@ const TRIALS_DATA =
     "Host": "Your Dog Knows, LLC",
     "TrialTypes": "ELT, L2I, NW2",
     "EventCount": 3,
-    "Latitude": 37.7301,
-    "Longitude": -78.2876
+    "Latitude": 37.7795,
+    "Longitude": -78.3003
   },
   {
     "Date": "2026-11-21",
@@ -6766,8 +6766,8 @@ const TRIALS_DATA =
     "Host": "Scent Work Across Texas",
     "TrialTypes": "ELT-S, L2I, NW3",
     "EventCount": 3,
-    "Latitude": 30.5931,
-    "Longitude": -98.3213
+    "Latitude": 30.599,
+    "Longitude": -98.2356
   },
   {
     "Date": "2026-11-21",
@@ -6775,8 +6775,8 @@ const TRIALS_DATA =
     "Host": "Agile Paws Dog Sports",
     "TrialTypes": "NW1, L3I, L3C",
     "EventCount": 3,
-    "Latitude": 34.047,
-    "Longitude": -117.6877
+    "Latitude": 34.0577,
+    "Longitude": -117.6016
   },
   {
     "Date": "2026-11-21",
@@ -6784,8 +6784,8 @@ const TRIALS_DATA =
     "Host": "Dogs Have Amazing Noses, LLC",
     "TrialTypes": "NW3, ELT",
     "EventCount": 2,
-    "Latitude": 35.9333,
-    "Longitude": -86.5338
+    "Latitude": 35.951,
+    "Longitude": -86.5606
   },
   {
     "Date": "2026-11-22",
@@ -6793,8 +6793,8 @@ const TRIALS_DATA =
     "Host": "Heaven Scent Sniffers",
     "TrialTypes": "SMT",
     "EventCount": 1,
-    "Latitude": 42.1266,
-    "Longitude": -72.4566
+    "Latitude": 42.0891,
+    "Longitude": -72.3891
   },
   {
     "Date": "2026-11-27",
@@ -6802,8 +6802,8 @@ const TRIALS_DATA =
     "Host": "Beyond Elevation K9",
     "TrialTypes": "NW2, NW3",
     "EventCount": 2,
-    "Latitude": 39.3143,
-    "Longitude": -104.6364
+    "Latitude": 39.3277,
+    "Longitude": -104.5614
   },
   {
     "Date": "2026-11-27",
@@ -6811,8 +6811,8 @@ const TRIALS_DATA =
     "Host": "JavaK9s, LLC",
     "TrialTypes": "NW3, ELT",
     "EventCount": 2,
-    "Latitude": 33.7497,
-    "Longitude": -118.1478
+    "Latitude": 33.7884,
+    "Longitude": -118.1502
   },
   {
     "Date": "2026-11-27",
@@ -6820,8 +6820,8 @@ const TRIALS_DATA =
     "Host": "The Bay Team",
     "TrialTypes": "NW2, NW1",
     "EventCount": 2,
-    "Latitude": 37.3374,
-    "Longitude": -121.9386
+    "Latitude": 37.3781,
+    "Longitude": -121.8982
   },
   {
     "Date": "2026-11-28",
@@ -6829,8 +6829,8 @@ const TRIALS_DATA =
     "Host": "Red Huskies Nose Work, LLC",
     "TrialTypes": "ELT-P, L3I, ELT-S, ELT",
     "EventCount": 4,
-    "Latitude": 38.9583,
-    "Longitude": -76.7302
+    "Latitude": 38.9541,
+    "Longitude": -76.7553
   },
   {
     "Date": "2026-11-28",
@@ -6838,8 +6838,8 @@ const TRIALS_DATA =
     "Host": "Gretchen Hofheins-Wackerfuss",
     "TrialTypes": "NW3, ELT",
     "EventCount": 2,
-    "Latitude": 44.8391,
-    "Longitude": -92.9771
+    "Latitude": 44.8708,
+    "Longitude": -92.9368
   },
   {
     "Date": "2026-11-28",
@@ -6847,8 +6847,8 @@ const TRIALS_DATA =
     "Host": "Georgia Nosework",
     "TrialTypes": "NW3, ELT",
     "EventCount": 2,
-    "Latitude": 34.1685,
-    "Longitude": -84.1658
+    "Latitude": 34.2347,
+    "Longitude": -84.1626
   },
   {
     "Date": "2026-11-28",
@@ -6856,8 +6856,8 @@ const TRIALS_DATA =
     "Host": "Sirius K9 Solutions",
     "TrialTypes": "L2I, NW2, ELT-P",
     "EventCount": 3,
-    "Latitude": 40.6692,
-    "Longitude": -74.8723
+    "Latitude": 40.6758,
+    "Longitude": -74.8597
   },
   {
     "Date": "2026-11-28",
@@ -6865,8 +6865,8 @@ const TRIALS_DATA =
     "Host": "Paws-itively Obedient Dog Training School",
     "TrialTypes": "NW3, NW1",
     "EventCount": 2,
-    "Latitude": 40.8828,
-    "Longitude": -77.0214
+    "Latitude": 40.9197,
+    "Longitude": -77.0915
   },
   {
     "Date": "2026-11-28",
@@ -6874,8 +6874,8 @@ const TRIALS_DATA =
     "Host": "WestInn Kennels",
     "TrialTypes": "NW1, NW2, NW3",
     "EventCount": 3,
-    "Latitude": 39.1723,
-    "Longitude": -91.0645
+    "Latitude": 39.1317,
+    "Longitude": -91.0621
   },
   {
     "Date": "2026-11-28",
@@ -6883,8 +6883,8 @@ const TRIALS_DATA =
     "Host": "Sniffketeers",
     "TrialTypes": "NW1, L1E, L1I, L3V",
     "EventCount": 4,
-    "Latitude": 45.5883,
-    "Longitude": -122.6504
+    "Latitude": 45.6255,
+    "Longitude": -122.6771
   },
   {
     "Date": "2026-11-29",
@@ -6892,8 +6892,8 @@ const TRIALS_DATA =
     "Host": "Firezone GS",
     "TrialTypes": "NW3, ELT",
     "EventCount": 2,
-    "Latitude": 39.7818,
-    "Longitude": -77.1939
+    "Latitude": 39.833,
+    "Longitude": -77.2587
   },
   {
     "Date": "2026-12-05",
@@ -6901,8 +6901,8 @@ const TRIALS_DATA =
     "Host": "Let's Talk Dogs, LLC and About Face K9",
     "TrialTypes": "ELT, NW1, L2I",
     "EventCount": 3,
-    "Latitude": 46.7581,
-    "Longitude": -122.9782
+    "Latitude": 46.7066,
+    "Longitude": -122.9531
   },
   {
     "Date": "2026-12-05",
@@ -6910,8 +6910,8 @@ const TRIALS_DATA =
     "Host": "HeavenScent Sniffers",
     "TrialTypes": "NW2, NW1",
     "EventCount": 2,
-    "Latitude": 42.1041,
-    "Longitude": -71.9649
+    "Latitude": 42.1765,
+    "Longitude": -72.0063
   },
   {
     "Date": "2026-12-05",
@@ -6919,8 +6919,8 @@ const TRIALS_DATA =
     "Host": "Pink Biscuit K9s",
     "TrialTypes": "NW3, ELT-S, L2C",
     "EventCount": 3,
-    "Latitude": 34.4452,
-    "Longitude": -118.9369
+    "Latitude": 34.4373,
+    "Longitude": -118.9305
   },
   {
     "Date": "2026-12-05",
@@ -6928,8 +6928,8 @@ const TRIALS_DATA =
     "Host": "On Point Elite Dog Sports, LLC",
     "TrialTypes": "NW1, NW2, NW3",
     "EventCount": 3,
-    "Latitude": 43.4895,
-    "Longitude": -87.9761
+    "Latitude": 43.5073,
+    "Longitude": -87.9635
   },
   {
     "Date": "2026-12-05",
@@ -6937,8 +6937,8 @@ const TRIALS_DATA =
     "Host": "Southeast Scent Work Alliance, LLC (SSWA)",
     "TrialTypes": "NW3, ELT",
     "EventCount": 2,
-    "Latitude": 33.3801,
-    "Longitude": -86.8241
+    "Latitude": 33.3022,
+    "Longitude": -86.8168
   },
   {
     "Date": "2026-12-05",
@@ -6946,8 +6946,8 @@ const TRIALS_DATA =
     "Host": "Your Dog's Place, LLC",
     "TrialTypes": "L2V, ELT-S, NW3",
     "EventCount": 3,
-    "Latitude": 41.3075,
-    "Longitude": -75.3272
+    "Latitude": 41.2865,
+    "Longitude": -75.2915
   },
   {
     "Date": "2026-12-05",
@@ -6955,8 +6955,8 @@ const TRIALS_DATA =
     "Host": "Patience Unlimited Dog Training",
     "TrialTypes": "NW3, NW1, NW2",
     "EventCount": 3,
-    "Latitude": 32.2097,
-    "Longitude": -110.9703
+    "Latitude": 32.2,
+    "Longitude": -111.0215
   },
   {
     "Date": "2026-12-05",
@@ -6964,8 +6964,8 @@ const TRIALS_DATA =
     "Host": "Chesapeake Search Dogs",
     "TrialTypes": "ELT-S, L3E, NW1, NW2",
     "EventCount": 4,
-    "Latitude": 38.8908,
-    "Longitude": -76.6131
+    "Latitude": 38.8838,
+    "Longitude": -76.6396
   },
   {
     "Date": "2026-12-06",
@@ -6973,8 +6973,8 @@ const TRIALS_DATA =
     "Host": "Loving Paws Dog Training, LLC",
     "TrialTypes": "ELT",
     "EventCount": 1,
-    "Latitude": 43.2266,
-    "Longitude": -88.1868
+    "Latitude": 43.1881,
+    "Longitude": -88.1933
   },
   {
     "Date": "2026-12-07",
@@ -6982,8 +6982,8 @@ const TRIALS_DATA =
     "Host": "Two Nosey Girls",
     "TrialTypes": "ELT, ELT-S, L3I",
     "EventCount": 3,
-    "Latitude": 37.9199,
-    "Longitude": -121.312
+    "Latitude": 37.9361,
+    "Longitude": -121.3199
   },
   {
     "Date": "2026-12-11",
@@ -6991,8 +6991,8 @@ const TRIALS_DATA =
     "Host": "Patricia Grassey",
     "TrialTypes": "NW3, NW2, ELT",
     "EventCount": 3,
-    "Latitude": 40.2188,
-    "Longitude": -75.7156
+    "Latitude": 40.2822,
+    "Longitude": -75.6883
   },
   {
     "Date": "2026-12-12",
@@ -7000,8 +7000,8 @@ const TRIALS_DATA =
     "Host": "Whole Dog Institute, LLC",
     "TrialTypes": "NW3, ELT",
     "EventCount": 2,
-    "Latitude": 36.0322,
-    "Longitude": -78.8975
+    "Latitude": 35.9713,
+    "Longitude": -78.8756
   },
   {
     "Date": "2026-12-12",
@@ -7009,8 +7009,8 @@ const TRIALS_DATA =
     "Host": "CleverDogs",
     "TrialTypes": "NW1, NW2, ELT",
     "EventCount": 3,
-    "Latitude": 39.9078,
-    "Longitude": -82.9186
+    "Latitude": 39.9014,
+    "Longitude": -82.9191
   },
   {
     "Date": "2026-12-12",
@@ -7018,8 +7018,8 @@ const TRIALS_DATA =
     "Host": "Happy Dog Concepts, LLC",
     "TrialTypes": "ELT, ELT-P",
     "EventCount": 2,
-    "Latitude": 38.5615,
-    "Longitude": -90.1267
+    "Latitude": 38.5508,
+    "Longitude": -90.1755
   },
   {
     "Date": "2026-12-12",
@@ -7027,18 +7027,17 @@ const TRIALS_DATA =
     "Host": "Red Huskies Nose Work, LLC",
     "TrialTypes": "SMT",
     "EventCount": 1,
-    "Latitude": 39.5658,
-    "Longitude": -77.0349
+    "Latitude": 39.5707,
+    "Longitude": -77.0424
   },
   {
     "Date": "2026-12-18",
     "Location": "Pittstown, NJ",
     "Host": "Shamrock Pot Of Gold K9 Scenter",
-    "EventLink": "https://shamrockpotofgoldk9scenter.com/trials/pittstown-trial-info-12-18-2026-12-20-2026/",
     "TrialTypes": "ELT-S, L1C, NW3, ELT",
     "EventCount": 4,
-    "Latitude": 40.5497,
-    "Longitude": -75.0001
+    "Latitude": 40.6071,
+    "Longitude": -74.9391
   },
   {
     "Date": "2026-12-19",
@@ -7047,8 +7046,8 @@ const TRIALS_DATA =
     "EventLink": "https://georgianosework.com/",
     "TrialTypes": "SMT, ELT-P",
     "EventCount": 2,
-    "Latitude": 34.0886,
-    "Longitude": -84.2515
+    "Latitude": 34.0369,
+    "Longitude": -84.2902
   },
   {
     "Date": "2026-12-19",
@@ -7057,28 +7056,26 @@ const TRIALS_DATA =
     "EventLink": "https://nosework.redhuskies.com/index.php/events/crownsville_dec2026/",
     "TrialTypes": "NW3, ELT-S, ELT",
     "EventCount": 3,
-    "Latitude": 38.9978,
-    "Longitude": -76.5494
+    "Latitude": 39.0075,
+    "Longitude": -76.5809
   },
   {
     "Date": "2026-12-19",
     "Location": "Imperial Beach, CA",
     "Host": "Rewarding Rover LLC/Uber dog/Claire Brocato",
-    "EventLink": "https://www.rewardingrover.com/",
     "TrialTypes": "ELT, L1E, NW1",
     "EventCount": 3,
-    "Latitude": 32.5988,
-    "Longitude": -117.123
+    "Latitude": 32.5834,
+    "Longitude": -117.1304
   },
   {
     "Date": "2026-12-19",
     "Location": "Salem, OR",
     "Host": "Doglandia, LLC",
-    "EventLink": "https://cyberdogonline.net/?page_id=235",
     "TrialTypes": "NW3, ELT-P",
     "EventCount": 2,
-    "Latitude": 44.9021,
-    "Longitude": -123.0644
+    "Latitude": 44.896,
+    "Longitude": -123.0535
   },
   {
     "Date": "2026-12-27",
@@ -7087,8 +7084,8 @@ const TRIALS_DATA =
     "EventLink": "https://www.thesniffinghound.com/",
     "TrialTypes": "NW3, ELT-P, ELT-S",
     "EventCount": 3,
-    "Latitude": 40.0309,
-    "Longitude": -75.6222
+    "Latitude": 40.0793,
+    "Longitude": -75.6103
   },
   {
     "Date": "2026-12-27",
@@ -7097,8 +7094,8 @@ const TRIALS_DATA =
     "EventLink": "https://www.fortheloveofdogsny.com/trials-events",
     "TrialTypes": "L2I, L3I, NW3, ELT",
     "EventCount": 4,
-    "Latitude": 41.0441,
-    "Longitude": -73.7642
+    "Latitude": 41.0545,
+    "Longitude": -73.8444
   },
   {
     "Date": "2026-12-27",
@@ -7107,8 +7104,8 @@ const TRIALS_DATA =
     "EventLink": "https://www.k9ventureswi.net/",
     "TrialTypes": "NW1, NW2",
     "EventCount": 2,
-    "Latitude": 43.0766,
-    "Longitude": -88.3219
+    "Latitude": 43.0399,
+    "Longitude": -88.3386
   },
   {
     "Date": "2026-12-28",
@@ -7117,8 +7114,8 @@ const TRIALS_DATA =
     "EventLink": "https://www.sniffalertfinish.com/",
     "TrialTypes": "ELT",
     "EventCount": 1,
-    "Latitude": 42.6493,
-    "Longitude": -71.4527
+    "Latitude": 42.7059,
+    "Longitude": -71.3794
   },
   {
     "Date": "2026-12-29",
@@ -7127,8 +7124,8 @@ const TRIALS_DATA =
     "EventLink": "https://www.rightchoicedogtraining.net/eventandvolunteer",
     "TrialTypes": "ELT, NW3",
     "EventCount": 2,
-    "Latitude": 34.0305,
-    "Longitude": -84.1332
+    "Latitude": 34.0459,
+    "Longitude": -84.1808
   },
   {
     "Date": "2026-12-31",
@@ -7137,8 +7134,8 @@ const TRIALS_DATA =
     "EventLink": "https://pnwsniffers.com/nye-trial",
     "TrialTypes": "NW3, NW2",
     "EventCount": 2,
-    "Latitude": 44.5651,
-    "Longitude": -123.2135
+    "Latitude": 44.5626,
+    "Longitude": -123.2941
   },
   {
     "Date": "2027-01-01",
@@ -7147,8 +7144,8 @@ const TRIALS_DATA =
     "EventLink": "https://nosework.redhuskies.com/",
     "TrialTypes": "ELT-P, ELT-S, ELT",
     "EventCount": 3,
-    "Latitude": 39.7351,
-    "Longitude": -77.2993
+    "Latitude": 39.7522,
+    "Longitude": -77.3108
   },
   {
     "Date": "2027-01-01",
@@ -7157,8 +7154,8 @@ const TRIALS_DATA =
     "EventLink": "https://www.thesniffinghound.com/",
     "TrialTypes": "NW2, ELT-P, NW1, ELT-S",
     "EventCount": 4,
-    "Latitude": 40.0327,
-    "Longitude": -75.5969
+    "Latitude": 40.036,
+    "Longitude": -75.6485
   },
   {
     "Date": "2027-01-01",
@@ -7167,8 +7164,8 @@ const TRIALS_DATA =
     "EventLink": "https://marinhumane.org/oh-behave/nose-work-events/",
     "TrialTypes": "NW3, SMT",
     "EventCount": 2,
-    "Latitude": 38.4197,
-    "Longitude": -122.7556
+    "Latitude": 38.4773,
+    "Longitude": -122.6863
   },
   {
     "Date": "2027-01-02",
@@ -7177,8 +7174,8 @@ const TRIALS_DATA =
     "EventLink": "https://www.k9slovetosearch.com/",
     "TrialTypes": "NW2, ELT",
     "EventCount": 2,
-    "Latitude": 33.2905,
-    "Longitude": -117.2482
+    "Latitude": 33.2847,
+    "Longitude": -117.2438
   },
   {
     "Date": "2027-01-03",
@@ -7187,8 +7184,8 @@ const TRIALS_DATA =
     "EventLink": "https://scentworkacrosstexas.com/nacsw-jan-3-4%2C-2027",
     "TrialTypes": "ELT-S, NW1, NW3",
     "EventCount": 3,
-    "Latitude": 30.3127,
-    "Longitude": -97.9298
+    "Latitude": 30.2625,
+    "Longitude": -97.9268
   },
   {
     "Date": "2027-01-08",
@@ -7197,8 +7194,8 @@ const TRIALS_DATA =
     "EventLink": "https://pawsplustraining.com/",
     "TrialTypes": "ELT, NW1, NW2",
     "EventCount": 3,
-    "Latitude": 37.589,
-    "Longitude": -76.4881
+    "Latitude": 37.5734,
+    "Longitude": -76.4785
   },
   {
     "Date": "2027-01-09",
@@ -7207,8 +7204,8 @@ const TRIALS_DATA =
     "EventLink": "https://www.noseworkmagic.com/orts-trials-other-events/nw2nw1-trials",
     "TrialTypes": "NW1, NW2",
     "EventCount": 2,
-    "Latitude": 48.7879,
-    "Longitude": -122.5193
+    "Latitude": 48.7968,
+    "Longitude": -122.4411
   },
   {
     "Date": "2027-01-09",
@@ -7217,8 +7214,8 @@ const TRIALS_DATA =
     "EventLink": "https://yourdogknows.net/upcoming-events",
     "TrialTypes": "NW1, NW2, L1I, L1C",
     "EventCount": 4,
-    "Latitude": 26.5446,
-    "Longitude": -81.9435
+    "Latitude": 26.5383,
+    "Longitude": -81.9847
   },
   {
     "Date": "2027-01-09",
@@ -7227,8 +7224,8 @@ const TRIALS_DATA =
     "EventLink": "https://twonoseygirls.com/",
     "TrialTypes": "ELT-P, ELT",
     "EventCount": 2,
-    "Latitude": 37.1232,
-    "Longitude": -120.8043
+    "Latitude": 37.1967,
+    "Longitude": -120.7734
   },
   {
     "Date": "2027-01-09",
@@ -7237,8 +7234,8 @@ const TRIALS_DATA =
     "EventLink": "https://marinhumane.org/oh-behave/nose-work-events/",
     "TrialTypes": "NW3, NW2",
     "EventCount": 2,
-    "Latitude": 38.1561,
-    "Longitude": -122.5474
+    "Latitude": 38.0951,
+    "Longitude": -122.5807
   },
   {
     "Date": "2027-01-15",
@@ -7247,8 +7244,8 @@ const TRIALS_DATA =
     "EventLink": "https://www.beyondelevationk9.com/jan-2027-greeley-premium",
     "TrialTypes": "NW1, NW2, L1I, L1C",
     "EventCount": 4,
-    "Latitude": 40.4302,
-    "Longitude": -104.7234
+    "Latitude": 40.3842,
+    "Longitude": -104.7358
   },
   {
     "Date": "2027-01-15",
@@ -7257,8 +7254,8 @@ const TRIALS_DATA =
     "EventLink": "https://agilepawsdogsports.com/trials/january-2027-trial",
     "TrialTypes": "NW3",
     "EventCount": 1,
-    "Latitude": 34.1464,
-    "Longitude": -117.6117
+    "Latitude": 34.0606,
+    "Longitude": -117.6839
   },
   {
     "Date": "2027-01-16",
@@ -7267,8 +7264,8 @@ const TRIALS_DATA =
     "EventLink": "https://thesniffinghound.com/about",
     "TrialTypes": "ELT-S, NW2, ELT, ELT-P",
     "EventCount": 4,
-    "Latitude": 40.1482,
-    "Longitude": -74.8715
+    "Latitude": 40.1215,
+    "Longitude": -74.8172
   },
   {
     "Date": "2027-01-16",
@@ -7277,8 +7274,8 @@ const TRIALS_DATA =
     "EventLink": "https://www.byanosenosework.com/event-details/clanton-al-nw2-elt",
     "TrialTypes": "NW2, ELT",
     "EventCount": 2,
-    "Latitude": 32.8839,
-    "Longitude": -86.5954
+    "Latitude": 32.8612,
+    "Longitude": -86.6169
   },
   {
     "Date": "2027-01-16",
@@ -7287,8 +7284,8 @@ const TRIALS_DATA =
     "EventLink": "https://www.firezonegiantschnauzers.com/adas-shalom",
     "TrialTypes": "NW3, L2C, NW2, ELT",
     "EventCount": 4,
-    "Latitude": 39.5838,
-    "Longitude": -76.116
+    "Latitude": 39.5769,
+    "Longitude": -76.0531
   },
   {
     "Date": "2027-01-16",
@@ -7297,8 +7294,8 @@ const TRIALS_DATA =
     "EventLink": "https://riverpoodlestraining.com/",
     "TrialTypes": "NW3, ELT",
     "EventCount": 2,
-    "Latitude": 29.7579,
-    "Longitude": -82.0652
+    "Latitude": 29.7062,
+    "Longitude": -82.0041
   },
   {
     "Date": "2027-01-16",
@@ -7307,8 +7304,8 @@ const TRIALS_DATA =
     "EventLink": "https://www.fortheloveofdogsny.com/",
     "TrialTypes": "SMT, NW3",
     "EventCount": 2,
-    "Latitude": 41.0073,
-    "Longitude": -73.7252
+    "Latitude": 41.0633,
+    "Longitude": -73.732
   },
   {
     "Date": "2027-01-16",
@@ -7317,8 +7314,8 @@ const TRIALS_DATA =
     "EventLink": "https://thedoggiespot.com/trials-and-orts/",
     "TrialTypes": "NW1, NW2, ELT",
     "EventCount": 3,
-    "Latitude": 35.2857,
-    "Longitude": -96.9757
+    "Latitude": 35.2479,
+    "Longitude": -96.9067
   },
   {
     "Date": "2027-01-19",
@@ -7327,8 +7324,8 @@ const TRIALS_DATA =
     "EventLink": "https://dogshaveamazingnoses.com/events/",
     "TrialTypes": "ELT, ELT-S",
     "EventCount": 2,
-    "Latitude": 35.8233,
-    "Longitude": -86.4107
+    "Latitude": 35.8167,
+    "Longitude": -86.3441
   },
   {
     "Date": "2027-01-23",
@@ -7337,8 +7334,8 @@ const TRIALS_DATA =
     "EventLink": "https://www.rightchoicedogtraining.net/eventandvolunteer",
     "TrialTypes": "NW3, NW1, L2I",
     "EventCount": 3,
-    "Latitude": 34.1096,
-    "Longitude": -83.2316
+    "Latitude": 34.145,
+    "Longitude": -83.2118
   },
   {
     "Date": "2027-01-23",
@@ -7347,8 +7344,8 @@ const TRIALS_DATA =
     "EventLink": "http://www.nosydogshouston.com/",
     "TrialTypes": "NW1, L1C, L1V, NW2",
     "EventCount": 4,
-    "Latitude": 30.3364,
-    "Longitude": -95.4615
+    "Latitude": 30.3426,
+    "Longitude": -95.516
   },
   {
     "Date": "2027-01-23",
@@ -7357,8 +7354,8 @@ const TRIALS_DATA =
     "EventLink": "https://www.pinkbiscuitk9s.com/",
     "TrialTypes": "ELT-P, L2I, L3C",
     "EventCount": 3,
-    "Latitude": 34.4022,
-    "Longitude": -118.6091
+    "Latitude": 34.4559,
+    "Longitude": -118.537
   },
   {
     "Date": "2027-01-30",
@@ -7367,8 +7364,8 @@ const TRIALS_DATA =
     "EventLink": "https://georgianosework.com/",
     "TrialTypes": "NW3, ELT",
     "EventCount": 2,
-    "Latitude": 34.2266,
-    "Longitude": -84.1666
+    "Latitude": 34.1609,
+    "Longitude": -84.1335
   },
   {
     "Date": "2027-01-30",
@@ -7377,18 +7374,18 @@ const TRIALS_DATA =
     "EventLink": "https://wholedoginstitute.com/wdi_events/old-northern-high-school-durham-nc-smt/",
     "TrialTypes": "SMT",
     "EventCount": 1,
-    "Latitude": 36.0188,
-    "Longitude": -78.9065
+    "Latitude": 36.0194,
+    "Longitude": -78.9216
   },
   {
     "Date": "2027-01-30",
     "Location": "Las Vegas, NV",
     "Host": "imPETus Animal Training",
-    "EventLink": "http://impetusanimaltraining.com/",
-    "TrialTypes": "NW3, L1I, NW2",
+    "EventLink": "https://www.impetusanimaltraining.com/pages/events/nacsw-january",
+    "TrialTypes": "L1I, NW2, NW3",
     "EventCount": 3,
-    "Latitude": 36.1984,
-    "Longitude": -115.1714
+    "Latitude": 36.2161,
+    "Longitude": -115.1463
   },
   {
     "Date": "2027-01-30",
@@ -7397,8 +7394,8 @@ const TRIALS_DATA =
     "EventLink": "https://www.seasidesniffers.com/",
     "TrialTypes": "NW3, ELT",
     "EventCount": 2,
-    "Latitude": 38.2667,
-    "Longitude": -122.6042
+    "Latitude": 38.21,
+    "Longitude": -122.5913
   },
   {
     "Date": "2027-01-30",
@@ -7407,8 +7404,8 @@ const TRIALS_DATA =
     "EventLink": "https://rewardingrover.blogspot.com/",
     "TrialTypes": "ELT-S, NW3",
     "EventCount": 2,
-    "Latitude": 33.1469,
-    "Longitude": -117.2077
+    "Latitude": 33.1718,
+    "Longitude": -117.2088
   },
   {
     "Date": "2027-01-30",
@@ -7417,8 +7414,8 @@ const TRIALS_DATA =
     "EventLink": "https://www.sniffhappenstx.com/Jan-NACSW-Trial",
     "TrialTypes": "L2C, ELT-S, NW3",
     "EventCount": 3,
-    "Latitude": 29.6077,
-    "Longitude": -97.9419
+    "Latitude": 29.526,
+    "Longitude": -97.9191
   },
   {
     "Date": "2027-02-06",
@@ -7427,8 +7424,8 @@ const TRIALS_DATA =
     "EventLink": "https://www.firezonegiantschnauzers.com/harford-day-school",
     "TrialTypes": "ELT, ELT-S, NW2",
     "EventCount": 3,
-    "Latitude": 39.5303,
-    "Longitude": -76.3976
+    "Latitude": 39.5292,
+    "Longitude": -76.3002
   },
   {
     "Date": "2027-02-06",
@@ -7437,8 +7434,8 @@ const TRIALS_DATA =
     "EventLink": "https://dogshaveamazingnoses.com/events/",
     "TrialTypes": "NW2",
     "EventCount": 1,
-    "Latitude": 35.8729,
-    "Longitude": -86.3694
+    "Latitude": 35.8722,
+    "Longitude": -86.3877
   },
   {
     "Date": "2027-02-12",
@@ -7447,8 +7444,8 @@ const TRIALS_DATA =
     "EventLink": "https://www.fairplaylabradors.com/easton-md-february-12-142027.html",
     "TrialTypes": "NW3, ELT-S, L3E, NW2, L1I",
     "EventCount": 5,
-    "Latitude": 39.4092,
-    "Longitude": -76.6125
+    "Latitude": 39.3967,
+    "Longitude": -76.6026
   },
   {
     "Date": "2027-02-12",
@@ -7457,8 +7454,8 @@ const TRIALS_DATA =
     "EventLink": "https://allfurfunk9.com/paso-robles",
     "TrialTypes": "NW3, ELT-S, NW1",
     "EventCount": 3,
-    "Latitude": 35.6149,
-    "Longitude": -120.6761
+    "Latitude": 35.6621,
+    "Longitude": -120.6914
   },
   {
     "Date": "2027-02-13",
@@ -7467,18 +7464,18 @@ const TRIALS_DATA =
     "EventLink": "http://byanosenosework.com",
     "TrialTypes": "NW2, NW1",
     "EventCount": 2,
-    "Latitude": 32.5966,
-    "Longitude": -85.5282
+    "Latitude": 32.5796,
+    "Longitude": -85.5036
   },
   {
     "Date": "2027-02-13",
     "Location": "Flemington, NJ",
     "Host": "Shamrock Pot of Gold K9 Scenter",
-    "EventLink": "https://shamrockpotofgoldk9scenter.com/",
-    "TrialTypes": "ELT, NW3",
+    "EventLink": "https://shamrockpotofgoldk9scenter.com/trials/flemington-trial-info-2-13-2027-2-14-2027/",
+    "TrialTypes": "NW3, ELT",
     "EventCount": 2,
-    "Latitude": 40.4862,
-    "Longitude": -74.8817
+    "Latitude": 40.5544,
+    "Longitude": -74.8468
   },
   {
     "Date": "2027-02-13",
@@ -7487,8 +7484,8 @@ const TRIALS_DATA =
     "EventLink": "https://twonoseygirls.com/",
     "TrialTypes": "NW3, ELT",
     "EventCount": 2,
-    "Latitude": 37.6576,
-    "Longitude": -120.9899
+    "Latitude": 37.5994,
+    "Longitude": -120.9896
   },
   {
     "Date": "2027-02-13",
@@ -7497,18 +7494,18 @@ const TRIALS_DATA =
     "EventLink": "https://www.fortheloveofdogsny.com/trials-events",
     "TrialTypes": "L1I, ELT-S, NW3, ELT-P",
     "EventCount": 4,
-    "Latitude": 40.914,
-    "Longitude": -73.8129
+    "Latitude": 40.9084,
+    "Longitude": -73.7513
   },
   {
     "Date": "2027-02-13",
     "Location": "Strafford, PA",
     "Host": "The Sniffing Hound",
-    "EventLink": "https://www.thesniffinghound.com/",
-    "TrialTypes": "ELT, ELT-P, NW2",
+    "EventLink": "https://thesniffinghound.com/about",
+    "TrialTypes": "NW3, ELT, ELT-P",
     "EventCount": 3,
-    "Latitude": 40.0771,
-    "Longitude": -75.4043
+    "Latitude": 40.0282,
+    "Longitude": -75.404
   },
   {
     "Date": "2027-02-19",
@@ -7517,8 +7514,8 @@ const TRIALS_DATA =
     "EventLink": "https://rewardingrover.blogspot.com/",
     "TrialTypes": "NW3, ELT-S, NW2",
     "EventCount": 3,
-    "Latitude": 33.1866,
-    "Longitude": -117.1955
+    "Latitude": 33.2515,
+    "Longitude": -117.217
   },
   {
     "Date": "2027-02-20",
@@ -7527,18 +7524,18 @@ const TRIALS_DATA =
     "EventLink": "https://www.rightchoicedogtraining.net/eventandvolunteer",
     "TrialTypes": "L3I, NW2, ELT",
     "EventCount": 3,
-    "Latitude": 34.6246,
-    "Longitude": -83.5695
+    "Latitude": 34.6513,
+    "Longitude": -83.5024
   },
   {
     "Date": "2027-02-21",
     "Location": "Benson, AZ",
     "Host": "Patience Unlimited Dog Training",
     "EventLink": "http://www.patienceunlimited.com/nacsw.html",
-    "TrialTypes": "NW3, ELT",
-    "EventCount": 2,
-    "Latitude": 31.9997,
-    "Longitude": -110.298
+    "TrialTypes": "NW3, ELT-S, NW2",
+    "EventCount": 3,
+    "Latitude": 32.0047,
+    "Longitude": -110.2646
   },
   {
     "Date": "2027-02-22",
@@ -7547,8 +7544,8 @@ const TRIALS_DATA =
     "EventLink": "https://www.gentlepets.com/gtpt-events/nacsw%E2%84%A2-elt%2Felt-trials",
     "TrialTypes": "ELT",
     "EventCount": 1,
-    "Latitude": 35.6542,
-    "Longitude": -120.6711
+    "Latitude": 35.6076,
+    "Longitude": -120.6916
   },
   {
     "Date": "2027-02-26",
@@ -7557,8 +7554,8 @@ const TRIALS_DATA =
     "EventLink": "https://www.allaboutthenose.com/trials#nacsw-l1c-l1i-nw1-nw2",
     "TrialTypes": "L1C, L1I, NW2, NW1",
     "EventCount": 4,
-    "Latitude": 33.1839,
-    "Longitude": -96.5666
+    "Latitude": 33.2303,
+    "Longitude": -96.5849
   },
   {
     "Date": "2027-02-26",
@@ -7567,8 +7564,8 @@ const TRIALS_DATA =
     "EventLink": "http://www.javak9s.com/",
     "TrialTypes": "NW3, ELT",
     "EventCount": 2,
-    "Latitude": 34.0969,
-    "Longitude": -118.8305
+    "Latitude": 34.0968,
+    "Longitude": -118.7793
   },
   {
     "Date": "2027-02-27",
@@ -7577,8 +7574,8 @@ const TRIALS_DATA =
     "EventLink": "https://hoppininthehillscom.wordpress.com/trial-february-27-28-2027-nw3-elt-brooksville/",
     "TrialTypes": "NW3, ELT",
     "EventCount": 2,
-    "Latitude": 28.5502,
-    "Longitude": -82.3785
+    "Latitude": 28.5846,
+    "Longitude": -82.3915
   },
   {
     "Date": "2027-02-27",
@@ -7587,8 +7584,8 @@ const TRIALS_DATA =
     "EventLink": "https://wholedoginstitute.com/",
     "TrialTypes": "NW3, NW2",
     "EventCount": 2,
-    "Latitude": 35.7112,
-    "Longitude": -77.9522
+    "Latitude": 35.7204,
+    "Longitude": -77.9326
   },
   {
     "Date": "2027-03-05",
@@ -7597,8 +7594,8 @@ const TRIALS_DATA =
     "EventLink": "https://www.firezonegiantschnauzers.com/nose-work-trials",
     "TrialTypes": "SMT, NW3",
     "EventCount": 2,
-    "Latitude": 39.9046,
-    "Longitude": -75.4748
+    "Latitude": 39.8783,
+    "Longitude": -75.517
   },
   {
     "Date": "2027-03-05",
@@ -7607,8 +7604,8 @@ const TRIALS_DATA =
     "EventLink": "https://www.nocounleashed.com/",
     "TrialTypes": "NW3, ELT",
     "EventCount": 2,
-    "Latitude": 40.4098,
-    "Longitude": -105.0963
+    "Latitude": 40.4203,
+    "Longitude": -105.079
   },
   {
     "Date": "2027-03-06",
@@ -7617,8 +7614,8 @@ const TRIALS_DATA =
     "EventLink": "https://www.fortheloveofdogsny.com/trials-events",
     "TrialTypes": "NW3, ELT, ELT-P",
     "EventCount": 3,
-    "Latitude": 41.6807,
-    "Longitude": -72.9572
+    "Latitude": 41.705,
+    "Longitude": -72.9521
   },
   {
     "Date": "2027-03-06",
@@ -7627,8 +7624,8 @@ const TRIALS_DATA =
     "EventLink": "https://riverpoodlestraining.com/",
     "TrialTypes": "NW3, ELT",
     "EventCount": 2,
-    "Latitude": 29.7561,
-    "Longitude": -82.0758
+    "Latitude": 29.7772,
+    "Longitude": -82.0228
   },
   {
     "Date": "2027-03-06",
@@ -7637,8 +7634,8 @@ const TRIALS_DATA =
     "EventLink": "https://www.pinkbiscuitk9s.com/",
     "TrialTypes": "NW1, NW2, ELT",
     "EventCount": 3,
-    "Latitude": 34.3538,
-    "Longitude": -119.0394
+    "Latitude": 34.3684,
+    "Longitude": -119.035
   },
   {
     "Date": "2027-03-08",
@@ -7647,8 +7644,8 @@ const TRIALS_DATA =
     "EventLink": "https://agilepawsdogsports.com/",
     "TrialTypes": "NW3",
     "EventCount": 1,
-    "Latitude": 34.1588,
-    "Longitude": -117.8442
+    "Latitude": 34.1127,
+    "Longitude": -117.8758
   },
   {
     "Date": "2027-03-11",
@@ -7657,8 +7654,8 @@ const TRIALS_DATA =
     "EventLink": "https://spdtc.com/events-at-spdtc/",
     "TrialTypes": "ELT, NW3",
     "EventCount": 2,
-    "Latitude": 44.6041,
-    "Longitude": -93.2745
+    "Latitude": 44.6585,
+    "Longitude": -93.2601
   },
   {
     "Date": "2027-03-12",
@@ -7667,8 +7664,8 @@ const TRIALS_DATA =
     "EventLink": "https://www.doggonefunnc.com/stokesdale-march-2027",
     "TrialTypes": "ELT-S, NW2, NW1",
     "EventCount": 3,
-    "Latitude": 36.2166,
-    "Longitude": -79.9535
+    "Latitude": 36.192,
+    "Longitude": -79.9698
   },
   {
     "Date": "2027-03-13",
@@ -7677,8 +7674,8 @@ const TRIALS_DATA =
     "EventLink": "https://palmbeachdogtraining.com/nacsw",
     "TrialTypes": "NW1, NW2, L1C, L1I",
     "EventCount": 4,
-    "Latitude": 26.328,
-    "Longitude": -80.1093
+    "Latitude": 26.3106,
+    "Longitude": -80.0861
   },
   {
     "Date": "2027-03-13",
@@ -7687,8 +7684,8 @@ const TRIALS_DATA =
     "EventLink": "https://kbpdogtraining.com/",
     "TrialTypes": "NW3, ELT",
     "EventCount": 2,
-    "Latitude": 42.0448,
-    "Longitude": -93.9729
+    "Latitude": 42.0548,
+    "Longitude": -93.9451
   },
   {
     "Date": "2027-03-13",
@@ -7697,8 +7694,8 @@ const TRIALS_DATA =
     "EventLink": "https://doggoneright.net/k9-nose-work-trialsorts-html/",
     "TrialTypes": "NW1, NW2, NW3",
     "EventCount": 3,
-    "Latitude": 30.4981,
-    "Longitude": -90.4284
+    "Latitude": 30.5033,
+    "Longitude": -90.438
   },
   {
     "Date": "2027-03-13",
@@ -7707,8 +7704,8 @@ const TRIALS_DATA =
     "EventLink": "https://nwk9sniffers.org/march-2027-premium/",
     "TrialTypes": "ELT-P, L1V, L1I",
     "EventCount": 3,
-    "Latitude": 47.3439,
-    "Longitude": -122.2016
+    "Latitude": 47.3485,
+    "Longitude": -122.1773
   },
   {
     "Date": "2027-03-13",
@@ -7717,8 +7714,8 @@ const TRIALS_DATA =
     "EventLink": "https://www.successfulsniffer.com/trials-and-events",
     "TrialTypes": "NW3, NW1, NW2",
     "EventCount": 3,
-    "Latitude": 33.4185,
-    "Longitude": -112.0935
+    "Latitude": 33.4906,
+    "Longitude": -112.1181
   },
   {
     "Date": "2027-03-13",
@@ -7727,18 +7724,18 @@ const TRIALS_DATA =
     "EventLink": "https://kudosforcanines.com/event/nacsw-urbana-info/",
     "TrialTypes": "NW3, NW1",
     "EventCount": 2,
-    "Latitude": 40.0703,
-    "Longitude": -88.2028
+    "Latitude": 40.0849,
+    "Longitude": -88.1755
   },
   {
     "Date": "2027-03-13",
     "Location": "Wilmington, DE",
     "Host": "The Sniffing Hound",
-    "EventLink": "https://www.thesniffinghound.com/",
+    "EventLink": "https://thesniffinghound.com/about",
     "TrialTypes": "ELT, ELT-P, NW1, ELT-S",
     "EventCount": 4,
-    "Latitude": 39.753,
-    "Longitude": -75.5538
+    "Latitude": 39.7353,
+    "Longitude": -75.5367
   },
   {
     "Date": "2027-03-15",
@@ -7747,8 +7744,8 @@ const TRIALS_DATA =
     "EventLink": "https://www.k9slovetosearch.com/",
     "TrialTypes": "ELT, ELT-P",
     "EventCount": 2,
-    "Latitude": 33.9957,
-    "Longitude": -117.3797
+    "Latitude": 33.978,
+    "Longitude": -117.3722
   },
   {
     "Date": "2027-03-19",
@@ -7757,8 +7754,8 @@ const TRIALS_DATA =
     "EventLink": "http://www.yourdogsplace.com/",
     "TrialTypes": "L2C, ELT-P, ELT-S, L1I",
     "EventCount": 4,
-    "Latitude": 41.5595,
-    "Longitude": -75.2902
+    "Latitude": 41.607,
+    "Longitude": -75.2757
   },
   {
     "Date": "2027-03-19",
@@ -7767,8 +7764,8 @@ const TRIALS_DATA =
     "EventLink": "https://www.furbetterfurworse.com/",
     "TrialTypes": "NW3",
     "EventCount": 1,
-    "Latitude": 41.4953,
-    "Longitude": -90.5581
+    "Latitude": 41.4734,
+    "Longitude": -90.4685
   },
   {
     "Date": "2027-03-19",
@@ -7777,8 +7774,8 @@ const TRIALS_DATA =
     "EventLink": "https://dogshaveamazingnoses.com/events/",
     "TrialTypes": "ELT, NW1",
     "EventCount": 2,
-    "Latitude": 36.1313,
-    "Longitude": -86.0919
+    "Latitude": 36.1124,
+    "Longitude": -86.1603
   },
   {
     "Date": "2027-03-20",
@@ -7787,8 +7784,8 @@ const TRIALS_DATA =
     "EventLink": "http://www.baystatesniffers.com/about.html",
     "TrialTypes": "NW1, L1C, L2I",
     "EventCount": 3,
-    "Latitude": 42.0815,
-    "Longitude": -71.3078
+    "Latitude": 42.0567,
+    "Longitude": -71.2453
   },
   {
     "Date": "2027-03-20",
@@ -7797,8 +7794,8 @@ const TRIALS_DATA =
     "EventLink": "https://www.luckydogevents.com/milton-mass-march-2027",
     "TrialTypes": "NW3, ELT",
     "EventCount": 2,
-    "Latitude": 42.2892,
-    "Longitude": -71.0373
+    "Latitude": 42.2064,
+    "Longitude": -71.1026
   },
   {
     "Date": "2027-03-20",
@@ -7807,8 +7804,8 @@ const TRIALS_DATA =
     "EventLink": "https://www.byanosenosework.com/",
     "TrialTypes": "ELT",
     "EventCount": 1,
-    "Latitude": 32.657,
-    "Longitude": -85.3291
+    "Latitude": 32.6669,
+    "Longitude": -85.3991
   },
   {
     "Date": "2027-03-20",
@@ -7817,8 +7814,8 @@ const TRIALS_DATA =
     "EventLink": "https://blmcmutts.com/events/nacsw-nosework-trial-march2027",
     "TrialTypes": "NW3, NW2",
     "EventCount": 2,
-    "Latitude": 37.4503,
-    "Longitude": -122.2022
+    "Latitude": 37.5067,
+    "Longitude": -122.1989
   },
   {
     "Date": "2027-03-20",
@@ -7827,8 +7824,8 @@ const TRIALS_DATA =
     "EventLink": "https://sniffsniffhooray.com/",
     "TrialTypes": "NW1, NW2, NW3",
     "EventCount": 3,
-    "Latitude": 40.1966,
-    "Longitude": -75.5517
+    "Latitude": 40.198,
+    "Longitude": -75.547
   },
   {
     "Date": "2027-03-20",
@@ -7837,8 +7834,8 @@ const TRIALS_DATA =
     "EventLink": "https://www.sniffhappenstx.com/march-2027-nacsw-trial",
     "TrialTypes": "L1E, ELT-S, ELT",
     "EventCount": 3,
-    "Latitude": 29.5614,
-    "Longitude": -98.3296
+    "Latitude": 29.623,
+    "Longitude": -98.3198
   },
   {
     "Date": "2027-03-20",
@@ -7847,18 +7844,18 @@ const TRIALS_DATA =
     "EventLink": "https://www.justnosework.com/",
     "TrialTypes": "ELT, NW2",
     "EventCount": 2,
-    "Latitude": 45.0597,
-    "Longitude": -123.3916
+    "Latitude": 45.0571,
+    "Longitude": -123.3712
   },
   {
     "Date": "2027-03-20",
     "Location": "Street, MD",
     "Host": "Firezone GS, LLC",
-    "EventLink": "https://www.firezonegiantschnauzers.com/nose-work-trials",
+    "EventLink": "https://www.firezonegiantschnauzers.com/deer-creek",
     "TrialTypes": "NW3, ELT-S, NW2",
     "EventCount": 3,
-    "Latitude": 39.6691,
-    "Longitude": -76.3599
+    "Latitude": 39.7166,
+    "Longitude": -76.4189
   },
   {
     "Date": "2027-03-20",
@@ -7867,8 +7864,8 @@ const TRIALS_DATA =
     "EventLink": "https://happydogconcepts.com/events",
     "TrialTypes": "ELT, NW3",
     "EventCount": 2,
-    "Latitude": 39.0054,
-    "Longitude": -91.0215
+    "Latitude": 39.0161,
+    "Longitude": -90.9872
   },
   {
     "Date": "2027-03-25",
@@ -7877,8 +7874,8 @@ const TRIALS_DATA =
     "EventLink": "https://www.thesniffinghound.com/",
     "TrialTypes": "NW3, ELT-S, NW2, ELT",
     "EventCount": 4,
-    "Latitude": 40.0595,
-    "Longitude": -75.6427
+    "Latitude": 40.1298,
+    "Longitude": -75.5709
   },
   {
     "Date": "2027-03-25",
@@ -7887,8 +7884,8 @@ const TRIALS_DATA =
     "EventLink": "https://2psyched4dogs.com/",
     "TrialTypes": "NW1, NW3, ELT",
     "EventCount": 3,
-    "Latitude": 43.1461,
-    "Longitude": -77.6642
+    "Latitude": 43.1778,
+    "Longitude": -77.6023
   },
   {
     "Date": "2027-03-26",
@@ -7897,8 +7894,8 @@ const TRIALS_DATA =
     "EventLink": "https://www.nmcsw.com/events/#mar27",
     "TrialTypes": "ELT, NW3, L2I, NW1",
     "EventCount": 4,
-    "Latitude": 35.1294,
-    "Longitude": -106.6809
+    "Latitude": 35.0783,
+    "Longitude": -106.6266
   },
   {
     "Date": "2027-03-26",
@@ -7907,8 +7904,8 @@ const TRIALS_DATA =
     "EventLink": "https://www.fortheloveofdogsny.com/",
     "TrialTypes": "SMT, NW2",
     "EventCount": 2,
-    "Latitude": 40.1544,
-    "Longitude": -74.9532
+    "Latitude": 40.1446,
+    "Longitude": -74.981
   },
   {
     "Date": "2027-03-26",
@@ -7917,8 +7914,8 @@ const TRIALS_DATA =
     "EventLink": "http://mountaindogs.org",
     "TrialTypes": "NW3, NW1, NW2, ELT",
     "EventCount": 4,
-    "Latitude": 39.0779,
-    "Longitude": -108.5408
+    "Latitude": 39.1129,
+    "Longitude": -108.5945
   },
   {
     "Date": "2027-03-26",
@@ -7927,8 +7924,8 @@ const TRIALS_DATA =
     "EventLink": "https://www.lovingpawsllc.com/k9nw-trials",
     "TrialTypes": "ELT, ELT-P",
     "EventCount": 2,
-    "Latitude": 42.5117,
-    "Longitude": -88.0744
+    "Latitude": 42.5358,
+    "Longitude": -88.0855
   },
   {
     "Date": "2027-03-27",
@@ -7937,8 +7934,8 @@ const TRIALS_DATA =
     "EventLink": "https://nosework.redhuskies.com/",
     "TrialTypes": "NW3, ELT",
     "EventCount": 2,
-    "Latitude": 39.1754,
-    "Longitude": -76.7537
+    "Latitude": 39.1926,
+    "Longitude": -76.7081
   },
   {
     "Date": "2027-03-27",
@@ -7947,8 +7944,8 @@ const TRIALS_DATA =
     "EventLink": "https://cleverdogsohio.com/",
     "TrialTypes": "NW1, NW2, NW3",
     "EventCount": 3,
-    "Latitude": 39.8798,
-    "Longitude": -82.9353
+    "Latitude": 39.8948,
+    "Longitude": -82.918
   },
   {
     "Date": "2027-03-27",
@@ -7957,8 +7954,8 @@ const TRIALS_DATA =
     "EventLink": "https://georgianosework.com/",
     "TrialTypes": "NW3, L1C, L1I",
     "EventCount": 3,
-    "Latitude": 34.113,
-    "Longitude": -84.5229
+    "Latitude": 34.1428,
+    "Longitude": -84.5119
   },
   {
     "Date": "2027-03-29",
@@ -7967,8 +7964,8 @@ const TRIALS_DATA =
     "EventLink": "https://cc-dog.org/",
     "TrialTypes": "NW1, L1C, NW2",
     "EventCount": 3,
-    "Latitude": 37.0141,
-    "Longitude": -121.8246
+    "Latitude": 37.013,
+    "Longitude": -121.7911
   },
   {
     "Date": "2027-04-01",
@@ -7977,8 +7974,8 @@ const TRIALS_DATA =
     "EventLink": "https://www.bayteam.org/",
     "TrialTypes": "ELT, NW2",
     "EventCount": 2,
-    "Latitude": 37.9603,
-    "Longitude": -122.066
+    "Latitude": 37.9388,
+    "Longitude": -121.9874
   },
   {
     "Date": "2027-04-02",
@@ -7987,8 +7984,8 @@ const TRIALS_DATA =
     "EventLink": "https://spdtc.com/events-at-spdtc/",
     "TrialTypes": "ELT, NW2, NW1",
     "EventCount": 3,
-    "Latitude": 45.3074,
-    "Longitude": -92.9607
+    "Latitude": 45.252,
+    "Longitude": -92.9397
   },
   {
     "Date": "2027-04-02",
@@ -7997,8 +7994,8 @@ const TRIALS_DATA =
     "EventLink": "https://www.twopawsupdogtrainingllc.com/",
     "TrialTypes": "ELT, NW3, NW2, NW1",
     "EventCount": 4,
-    "Latitude": 44.0533,
-    "Longitude": -103.1832
+    "Latitude": 44.1012,
+    "Longitude": -103.1862
   },
   {
     "Date": "2027-04-03",
@@ -8007,8 +8004,8 @@ const TRIALS_DATA =
     "EventLink": "https://www.ccdtc.org/",
     "TrialTypes": "NW1, NW2, L1C, L1I",
     "EventCount": 4,
-    "Latitude": 39.0915,
-    "Longitude": -84.1367
+    "Latitude": 39.1189,
+    "Longitude": -84.1593
   },
   {
     "Date": "2027-04-03",
@@ -8017,8 +8014,8 @@ const TRIALS_DATA =
     "EventLink": "https://riverpoodlestraining.com/n-fl-christian-apr-3-4",
     "TrialTypes": "NW3, ELT",
     "EventCount": 2,
-    "Latitude": 29.7459,
-    "Longitude": -82.0541
+    "Latitude": 29.7678,
+    "Longitude": -82.0293
   },
   {
     "Date": "2027-04-03",
@@ -8027,8 +8024,8 @@ const TRIALS_DATA =
     "EventLink": "https://www.nose-it-all.com/",
     "TrialTypes": "NW3, ELT",
     "EventCount": 2,
-    "Latitude": 40.439,
-    "Longitude": -79.9824
+    "Latitude": 40.4252,
+    "Longitude": -80.0005
   },
   {
     "Date": "2027-04-03",
@@ -8037,8 +8034,8 @@ const TRIALS_DATA =
     "EventLink": "https://southeastscent.com/events",
     "TrialTypes": "NW3, NW1, NW2",
     "EventCount": 3,
-    "Latitude": 34.2939,
-    "Longitude": -85.1181
+    "Latitude": 34.2391,
+    "Longitude": -85.1512
   },
   {
     "Date": "2027-04-03",
@@ -8047,8 +8044,8 @@ const TRIALS_DATA =
     "EventLink": "https://www.pinkbiscuitk9s.com/",
     "TrialTypes": "NW1, NW2, ELT-S, L2I",
     "EventCount": 4,
-    "Latitude": 34.2318,
-    "Longitude": -118.9978
+    "Latitude": 34.2306,
+    "Longitude": -118.9914
   },
   {
     "Date": "2027-04-03",
@@ -8057,8 +8054,8 @@ const TRIALS_DATA =
     "EventLink": "http://www.patienceunlimited.com/",
     "TrialTypes": "NW3, NW1, NW2",
     "EventCount": 3,
-    "Latitude": 32.1954,
-    "Longitude": -110.9651
+    "Latitude": 32.2076,
+    "Longitude": -110.9984
   },
   {
     "Date": "2027-04-03",
@@ -8067,8 +8064,8 @@ const TRIALS_DATA =
     "EventLink": "https://www.superdogevents.com/nacsw-scentwork-premiums",
     "TrialTypes": "NW2, ELT",
     "EventCount": 2,
-    "Latitude": 42.4704,
-    "Longitude": -88.1562
+    "Latitude": 42.4887,
+    "Longitude": -88.2005
   },
   {
     "Date": "2027-04-03",
@@ -8077,8 +8074,8 @@ const TRIALS_DATA =
     "EventLink": "https://northwestobedienceclub.org/",
     "TrialTypes": "NW3, ELT-P",
     "EventCount": 2,
-    "Latitude": 42.3068,
-    "Longitude": -88.4667
+    "Latitude": 42.3006,
+    "Longitude": -88.4626
   },
   {
     "Date": "2027-04-05",
@@ -8087,8 +8084,8 @@ const TRIALS_DATA =
     "EventLink": "https://www.fortheloveofdogsny.com/trials-events",
     "TrialTypes": "NW2, ELT",
     "EventCount": 2,
-    "Latitude": 41.3251,
-    "Longitude": -74.2416
+    "Latitude": 41.3863,
+    "Longitude": -74.319
   },
   {
     "Date": "2027-04-05",
@@ -8097,8 +8094,8 @@ const TRIALS_DATA =
     "EventLink": "https://www.firezonegiantschnauzers.com/nose-work-trials",
     "TrialTypes": "NW3, ELT",
     "EventCount": 2,
-    "Latitude": 39.7157,
-    "Longitude": -76.3334
+    "Latitude": 39.6488,
+    "Longitude": -76.4127
   },
   {
     "Date": "2027-04-07",
@@ -8107,8 +8104,8 @@ const TRIALS_DATA =
     "EventLink": "https://www.aboutfacek9academy.com",
     "TrialTypes": "NW3, ELT",
     "EventCount": 2,
-    "Latitude": 47.0766,
-    "Longitude": -122.8882
+    "Latitude": 47.0021,
+    "Longitude": -122.864
   },
   {
     "Date": "2027-04-09",
@@ -8117,8 +8114,18 @@ const TRIALS_DATA =
     "EventLink": "https://hoppininthehillscom.wordpress.com/",
     "TrialTypes": "NW1, L1C, NW2",
     "EventCount": 3,
-    "Latitude": 28.399,
-    "Longitude": -82.5276
+    "Latitude": 28.3628,
+    "Longitude": -82.5062
+  },
+  {
+    "Date": "2027-04-10",
+    "Location": "Canfield, OH",
+    "Host": "Nosework Addicts, LLC",
+    "EventLink": "https://www.noseworkaddictsllc.com/nacsw-trials",
+    "TrialTypes": "NW3, ELT",
+    "EventCount": 2,
+    "Latitude": 41.0464,
+    "Longitude": -80.7872
   },
   {
     "Date": "2027-04-10",
@@ -8127,18 +8134,8 @@ const TRIALS_DATA =
     "EventLink": "https://georgianosework.com/",
     "TrialTypes": "SMT",
     "EventCount": 1,
-    "Latitude": 34.2523,
-    "Longitude": -84.1186
-  },
-  {
-    "Date": "2027-04-10",
-    "Location": "Northfield, OH",
-    "Host": "Nosework Addicts, LLC",
-    "EventLink": "https://www.noseworkaddictsllc.com/",
-    "TrialTypes": "NW3, ELT",
-    "EventCount": 2,
-    "Latitude": 41.3793,
-    "Longitude": -81.5074
+    "Latitude": 34.1742,
+    "Longitude": -84.115
   },
   {
     "Date": "2027-04-10",
@@ -8147,8 +8144,8 @@ const TRIALS_DATA =
     "EventLink": "https://www.beyondelevationk9.com/",
     "TrialTypes": "NW3, ELT",
     "EventCount": 2,
-    "Latitude": 40.7858,
-    "Longitude": -105.5779
+    "Latitude": 40.8055,
+    "Longitude": -105.6172
   },
   {
     "Date": "2027-04-10",
@@ -8157,8 +8154,8 @@ const TRIALS_DATA =
     "EventLink": "https://kbpdogtraining.com/",
     "TrialTypes": "NW2, ELT",
     "EventCount": 2,
-    "Latitude": 41.2932,
-    "Longitude": -94.0263
+    "Latitude": 41.3726,
+    "Longitude": -94.0005
   },
   {
     "Date": "2027-04-16",
@@ -8167,8 +8164,8 @@ const TRIALS_DATA =
     "EventLink": "https://mountaindogs.org/",
     "TrialTypes": "ELT-P, ELT-S, NW3",
     "EventCount": 3,
-    "Latitude": 40.3847,
-    "Longitude": -105.4794
+    "Latitude": 40.373,
+    "Longitude": -105.5616
   },
   {
     "Date": "2027-04-16",
@@ -8177,8 +8174,8 @@ const TRIALS_DATA =
     "EventLink": "https://www.topnotchdogtraining.com/",
     "TrialTypes": "NW3, ELT",
     "EventCount": 2,
-    "Latitude": 41.3725,
-    "Longitude": -73.912
+    "Latitude": 41.3839,
+    "Longitude": -73.9489
   },
   {
     "Date": "2027-04-16",
@@ -8187,8 +8184,8 @@ const TRIALS_DATA =
     "EventLink": "https://agilepawsdogsports.com/",
     "TrialTypes": "NW1, NW2",
     "EventCount": 2,
-    "Latitude": 34.0629,
-    "Longitude": -117.6906
+    "Latitude": 34.1317,
+    "Longitude": -117.6746
   },
   {
     "Date": "2027-04-17",
@@ -8197,8 +8194,8 @@ const TRIALS_DATA =
     "EventLink": "https://nwk9sniffers.org/",
     "TrialTypes": "NW3, ELT",
     "EventCount": 2,
-    "Latitude": 47.3482,
-    "Longitude": -122.2191
+    "Latitude": 47.2712,
+    "Longitude": -122.2523
   },
   {
     "Date": "2027-04-17",
@@ -8207,8 +8204,8 @@ const TRIALS_DATA =
     "EventLink": "https://www.dooverdogtraining.com/trials",
     "TrialTypes": "ELT-S, L2E, L2C, L1I",
     "EventCount": 4,
-    "Latitude": 42.5972,
-    "Longitude": -78.6523
+    "Latitude": 42.5781,
+    "Longitude": -78.6875
   },
   {
     "Date": "2027-04-17",
@@ -8217,8 +8214,8 @@ const TRIALS_DATA =
     "EventLink": "http://www.pawsnsniff.com/",
     "TrialTypes": "ELT-S, NW2, ELT",
     "EventCount": 3,
-    "Latitude": 40.8692,
-    "Longitude": -75.4285
+    "Latitude": 40.8664,
+    "Longitude": -75.4853
   },
   {
     "Date": "2027-04-19",
@@ -8227,8 +8224,8 @@ const TRIALS_DATA =
     "EventLink": "https://www.gentlepets.com/gtpt-events/nacsw%E2%84%A2-elt-sl2c-trials",
     "TrialTypes": "ELT-S, L2C",
     "EventCount": 2,
-    "Latitude": 35.635,
-    "Longitude": -120.6916
+    "Latitude": 35.5835,
+    "Longitude": -120.6612
   },
   {
     "Date": "2027-04-24",
@@ -8237,8 +8234,8 @@ const TRIALS_DATA =
     "EventLink": "https://canineconnection23.godaddysites.com/trials",
     "TrialTypes": "NW3, ELT",
     "EventCount": 2,
-    "Latitude": 45.5894,
-    "Longitude": -109.2771
+    "Latitude": 45.6752,
+    "Longitude": -109.2298
   },
   {
     "Date": "2027-04-24",
@@ -8247,8 +8244,8 @@ const TRIALS_DATA =
     "EventLink": "https://www.lovingpawsllc.com/k9nw-trials",
     "TrialTypes": "NW1, NW2",
     "EventCount": 2,
-    "Latitude": 42.6518,
-    "Longitude": -88.5784
+    "Latitude": 42.6741,
+    "Longitude": -88.5277
   },
   {
     "Date": "2027-04-24",
@@ -8257,8 +8254,8 @@ const TRIALS_DATA =
     "EventLink": "https://www.dooverdogtraining.com/trials",
     "TrialTypes": "NW3, NW2",
     "EventCount": 2,
-    "Latitude": 42.2464,
-    "Longitude": -78.7022
+    "Latitude": 42.2732,
+    "Longitude": -78.6437
   },
   {
     "Date": "2027-04-24",
@@ -8267,8 +8264,8 @@ const TRIALS_DATA =
     "EventLink": "https://commonscentsk9club.wixsite.com/common-scents-k9",
     "TrialTypes": "NW2, L2C, L3C",
     "EventCount": 3,
-    "Latitude": 42.0899,
-    "Longitude": -88.6823
+    "Latitude": 42.1245,
+    "Longitude": -88.7069
   },
   {
     "Date": "2027-04-30",
@@ -8277,8 +8274,8 @@ const TRIALS_DATA =
     "EventLink": "https://www.fortheloveofdogsny.com/nacsw-trials",
     "TrialTypes": "ELT-P, NW3, L2V, L3V",
     "EventCount": 4,
-    "Latitude": 40.684,
-    "Longitude": -74.5632
+    "Latitude": 40.6755,
+    "Longitude": -74.5413
   },
   {
     "Date": "2027-04-30",
@@ -8287,8 +8284,8 @@ const TRIALS_DATA =
     "EventLink": "https://www.wagginwork.com/",
     "TrialTypes": "NW3, NW2, L2I, NW1, L2C",
     "EventCount": 5,
-    "Latitude": 41.0673,
-    "Longitude": -73.8946
+    "Latitude": 41.0485,
+    "Longitude": -73.9323
   },
   {
     "Date": "2027-05-01",
@@ -8297,8 +8294,8 @@ const TRIALS_DATA =
     "EventLink": "https://kudosforcanines.com/",
     "TrialTypes": "NW3, ELT",
     "EventCount": 2,
-    "Latitude": 41.039,
-    "Longitude": -90.5369
+    "Latitude": 41.1053,
+    "Longitude": -90.5218
   },
   {
     "Date": "2027-05-01",
@@ -8307,8 +8304,8 @@ const TRIALS_DATA =
     "EventLink": "https://www.cannyk9companions.com/",
     "TrialTypes": "NW3, NW1, NW2",
     "EventCount": 3,
-    "Latitude": 37.3754,
-    "Longitude": -79.8004
+    "Latitude": 37.4032,
+    "Longitude": -79.8124
   },
   {
     "Date": "2027-05-01",
@@ -8317,8 +8314,8 @@ const TRIALS_DATA =
     "EventLink": "https://www.p4tnosework.com/",
     "TrialTypes": "NW3, ELT",
     "EventCount": 2,
-    "Latitude": 40.2327,
-    "Longitude": -103.7697
+    "Latitude": 40.2468,
+    "Longitude": -103.8376
   },
   {
     "Date": "2027-05-01",
@@ -8327,8 +8324,8 @@ const TRIALS_DATA =
     "EventLink": "https://www.trailsandtailsdogschool.com/events",
     "TrialTypes": "NW1, NW2, NW3",
     "EventCount": 3,
-    "Latitude": 45.8767,
-    "Longitude": -111.3273
+    "Latitude": 45.8563,
+    "Longitude": -111.3002
   },
   {
     "Date": "2027-05-01",
@@ -8337,8 +8334,8 @@ const TRIALS_DATA =
     "EventLink": "https://virginiahowe.com/",
     "TrialTypes": "L2I, L3I",
     "EventCount": 2,
-    "Latitude": 43.987,
-    "Longitude": -70.3299
+    "Latitude": 44.0715,
+    "Longitude": -70.3679
   },
   {
     "Date": "2027-05-01",
@@ -8347,8 +8344,8 @@ const TRIALS_DATA =
     "EventLink": "https://www.pinkbiscuitk9s.com/",
     "TrialTypes": "NW1, NW2, ELT",
     "EventCount": 3,
-    "Latitude": 34.3884,
-    "Longitude": -119.1053
+    "Latitude": 34.3075,
+    "Longitude": -119.0781
   },
   {
     "Date": "2027-05-01",
@@ -8357,18 +8354,18 @@ const TRIALS_DATA =
     "EventLink": "http://www.baystatesniffers.com/",
     "TrialTypes": "SMT",
     "EventCount": 1,
-    "Latitude": 42.1701,
-    "Longitude": -71.1438
+    "Latitude": 42.1298,
+    "Longitude": -71.2253
   },
   {
     "Date": "2027-05-07",
     "Location": "Beaver Dam, WI",
     "Host": "On Point Elite Dog Sports, LLC",
-    "EventLink": "https://www.opedogsports.com/nacsw-trials",
+    "EventLink": "https://www.opedogsports.com/may-2027",
     "TrialTypes": "NW3",
     "EventCount": 1,
-    "Latitude": 43.5067,
-    "Longitude": -88.8175
+    "Latitude": 43.4217,
+    "Longitude": -88.8523
   },
   {
     "Date": "2027-05-07",
@@ -8377,8 +8374,8 @@ const TRIALS_DATA =
     "EventLink": "http://www.pawsnsniff.com/",
     "TrialTypes": "ELT-S, NW1, NW3",
     "EventCount": 3,
-    "Latitude": 41.3013,
-    "Longitude": -75.3656
+    "Latitude": 41.2972,
+    "Longitude": -75.3288
   },
   {
     "Date": "2027-05-07",
@@ -8387,8 +8384,8 @@ const TRIALS_DATA =
     "EventLink": "https://www.topnotchdogtraining.com/",
     "TrialTypes": "NW2, L2V, ELT-P",
     "EventCount": 3,
-    "Latitude": 41.2612,
-    "Longitude": -74.3909
+    "Latitude": 41.2185,
+    "Longitude": -74.3832
   },
   {
     "Date": "2027-05-07",
@@ -8397,8 +8394,8 @@ const TRIALS_DATA =
     "EventLink": "https://www.javak9s.com/",
     "TrialTypes": "ELT, L1C, L1I",
     "EventCount": 3,
-    "Latitude": 34.3874,
-    "Longitude": -117.6546
+    "Latitude": 34.3479,
+    "Longitude": -117.6436
   },
   {
     "Date": "2027-05-08",
@@ -8407,8 +8404,8 @@ const TRIALS_DATA =
     "EventLink": "https://carolynbarney.com/schedule-and-events/",
     "TrialTypes": "NW1, NW2",
     "EventCount": 2,
-    "Latitude": 42.6922,
-    "Longitude": -71.8617
+    "Latitude": 42.6291,
+    "Longitude": -71.8373
   },
   {
     "Date": "2027-05-08",
@@ -8417,8 +8414,8 @@ const TRIALS_DATA =
     "EventLink": "https://thedoggiespot.com/",
     "TrialTypes": "NW3, NW1",
     "EventCount": 2,
-    "Latitude": 35.2855,
-    "Longitude": -96.9321
+    "Latitude": 35.2697,
+    "Longitude": -96.894
   },
   {
     "Date": "2027-05-15",
@@ -8427,8 +8424,8 @@ const TRIALS_DATA =
     "EventLink": "https://nwk9sniffers.org/",
     "TrialTypes": "NW3, L2V, L2I",
     "EventCount": 3,
-    "Latitude": 47.4853,
-    "Longitude": -122.3244
+    "Latitude": 47.4413,
+    "Longitude": -122.3428
   },
   {
     "Date": "2027-05-15",
@@ -8437,8 +8434,8 @@ const TRIALS_DATA =
     "EventLink": "https://gscarpenter.wixsite.com/scwnw",
     "TrialTypes": "ELT-P, NW1, ELT-S",
     "EventCount": 3,
-    "Latitude": 42.575,
-    "Longitude": -88.8974
+    "Latitude": 42.589,
+    "Longitude": -88.8868
   },
   {
     "Date": "2027-05-15",
@@ -8447,8 +8444,18 @@ const TRIALS_DATA =
     "EventLink": "https://newk9scentwork.com/",
     "TrialTypes": "NW3, NW1, L2C",
     "EventCount": 3,
-    "Latitude": 44.259,
-    "Longitude": -88.1885
+    "Latitude": 44.1751,
+    "Longitude": -88.1255
+  },
+  {
+    "Date": "2027-05-15",
+    "Location": "Hillsdale, NY",
+    "Host": "For the Love of Dogs NY LLC",
+    "EventLink": "https://www.fortheloveofdogsny.com/trials-events",
+    "TrialTypes": "NW3, NW1, NW2",
+    "EventCount": 3,
+    "Latitude": 42.176,
+    "Longitude": -73.5397
   },
   {
     "Date": "2027-05-15",
@@ -8457,8 +8464,8 @@ const TRIALS_DATA =
     "EventLink": "https://thedoggiespot.com/",
     "TrialTypes": "NW3, NW1",
     "EventCount": 2,
-    "Latitude": 35.2954,
-    "Longitude": -96.9131
+    "Latitude": 35.3037,
+    "Longitude": -96.8858
   },
   {
     "Date": "2027-05-15",
@@ -8467,8 +8474,8 @@ const TRIALS_DATA =
     "EventLink": "https://www.sundanceshepherds.com/",
     "TrialTypes": "ELT, NW1, L1I",
     "EventCount": 3,
-    "Latitude": 45.6939,
-    "Longitude": -121.4997
+    "Latitude": 45.7672,
+    "Longitude": -121.5336
   },
   {
     "Date": "2027-05-22",
@@ -8477,8 +8484,8 @@ const TRIALS_DATA =
     "EventLink": "https://canineconnection23.godaddysites.com/",
     "TrialTypes": "L1I, NW2, ELT-S, NW1",
     "EventCount": 4,
-    "Latitude": 45.6473,
-    "Longitude": -109.2235
+    "Latitude": 45.6507,
+    "Longitude": -109.2182
   },
   {
     "Date": "2027-05-22",
@@ -8487,8 +8494,8 @@ const TRIALS_DATA =
     "EventLink": "https://sites.google.com/view/two-tails-unlimited",
     "TrialTypes": "NW3, NW1, L1C",
     "EventCount": 3,
-    "Latitude": 41.0494,
-    "Longitude": -95.5921
+    "Latitude": 40.9982,
+    "Longitude": -95.5419
   },
   {
     "Date": "2027-05-23",
@@ -8497,18 +8504,18 @@ const TRIALS_DATA =
     "EventLink": "https://agilepawsdogsports.com/",
     "TrialTypes": "L2I, L2C",
     "EventCount": 2,
-    "Latitude": 34.1349,
-    "Longitude": -117.6859
+    "Latitude": 34.0708,
+    "Longitude": -117.6868
   },
   {
     "Date": "2027-05-29",
     "Location": "Atherton, CA",
     "Host": "B.L. McMutts LLC",
-    "EventLink": "https://blmcmutts.com/events",
+    "EventLink": "http://blmcmutts.com/events/nacsw-nosework-trial-may2027",
     "TrialTypes": "NW3",
     "EventCount": 1,
-    "Latitude": 37.4684,
-    "Longitude": -122.2539
+    "Latitude": 37.4504,
+    "Longitude": -122.164
   },
   {
     "Date": "2027-05-29",
@@ -8517,8 +8524,8 @@ const TRIALS_DATA =
     "EventLink": "https://savvydogsports.com/trials/",
     "TrialTypes": "NW3, L2I, NW1",
     "EventCount": 3,
-    "Latitude": 42.8647,
-    "Longitude": -77.3145
+    "Latitude": 42.8023,
+    "Longitude": -77.322
   },
   {
     "Date": "2027-06-05",
@@ -8527,8 +8534,8 @@ const TRIALS_DATA =
     "EventLink": "https://www.dooverdogtraining.com/trials",
     "TrialTypes": "ELT-S, L3I, ELT",
     "EventCount": 3,
-    "Latitude": 42.9364,
-    "Longitude": -78.8218
+    "Latitude": 42.9953,
+    "Longitude": -78.8331
   },
   {
     "Date": "2027-06-05",
@@ -8537,8 +8544,8 @@ const TRIALS_DATA =
     "EventLink": "http://www.yourdogsplace.com/",
     "TrialTypes": "ELT-P, ELT-S, L3C",
     "EventCount": 3,
-    "Latitude": 41.4149,
-    "Longitude": -75.6049
+    "Latitude": 41.4348,
+    "Longitude": -75.6519
   },
   {
     "Date": "2027-06-05",
@@ -8547,8 +8554,8 @@ const TRIALS_DATA =
     "EventLink": "https://www.countryk9nosework.com/",
     "TrialTypes": "NW2, ELT-P",
     "EventCount": 2,
-    "Latitude": 45.4728,
-    "Longitude": -117.3126
+    "Latitude": 45.3863,
+    "Longitude": -117.2845
   },
   {
     "Date": "2027-06-05",
@@ -8557,8 +8564,8 @@ const TRIALS_DATA =
     "EventLink": "https://www.noseworkaddictsllc.com/nacsw-trials",
     "TrialTypes": "SMT",
     "EventCount": 1,
-    "Latitude": 41.443,
-    "Longitude": -80.4208
+    "Latitude": 41.3952,
+    "Longitude": -80.4305
   },
   {
     "Date": "2027-06-10",
@@ -8567,8 +8574,18 @@ const TRIALS_DATA =
     "EventLink": "http://www.baystatesniffers.com/",
     "TrialTypes": "SMT",
     "EventCount": 1,
-    "Latitude": 41.7825,
-    "Longitude": -71.3001
+    "Latitude": 41.733,
+    "Longitude": -71.3425
+  },
+  {
+    "Date": "2027-06-12",
+    "Location": "Linden, MI",
+    "Host": "Every Dog Nosework",
+    "EventLink": "https://everydognosework.com/trials",
+    "TrialTypes": "NW3, ELT",
+    "EventCount": 2,
+    "Latitude": 42.8493,
+    "Longitude": -83.7605
   },
   {
     "Date": "2027-06-12",
@@ -8577,8 +8594,18 @@ const TRIALS_DATA =
     "EventLink": "https://trustyourdogk9events.com/",
     "TrialTypes": "NW3, ELT",
     "EventCount": 2,
-    "Latitude": 45.5426,
-    "Longitude": -122.7111
+    "Latitude": 45.5341,
+    "Longitude": -122.6707
+  },
+  {
+    "Date": "2027-06-18",
+    "Location": "Red Lodge, MT",
+    "Host": "Canine Connection, LLC",
+    "EventLink": "https://canineconnection23.godaddysites.com/",
+    "TrialTypes": "L2C, L3I, SMT",
+    "EventCount": 3,
+    "Latitude": 45.2036,
+    "Longitude": -109.2505
   },
   {
     "Date": "2027-06-19",
@@ -8587,18 +8614,8 @@ const TRIALS_DATA =
     "EventLink": "https://newk9scentwork.com/",
     "TrialTypes": "SMT",
     "EventCount": 1,
-    "Latitude": 44.484,
-    "Longitude": -88.0144
-  },
-  {
-    "Date": "2027-06-19",
-    "Location": "Red Lodge, MT",
-    "Host": "Canine Connection, LLC",
-    "EventLink": "https://canineconnection23.godaddysites.com/",
-    "TrialTypes": "L2I, L1I, SMT",
-    "EventCount": 3,
-    "Latitude": 45.1445,
-    "Longitude": -109.2434
+    "Latitude": 44.4574,
+    "Longitude": -88.0201
   },
   {
     "Date": "2027-06-19",
@@ -8607,8 +8624,8 @@ const TRIALS_DATA =
     "EventLink": "https://www.superdogevents.com/",
     "TrialTypes": "NW3, ELT",
     "EventCount": 2,
-    "Latitude": 42.4702,
-    "Longitude": -88.2237
+    "Latitude": 42.4552,
+    "Longitude": -88.26
   },
   {
     "Date": "2027-06-26",
@@ -8617,8 +8634,8 @@ const TRIALS_DATA =
     "EventLink": "https://www.k9inscentives.com/",
     "TrialTypes": "NW3, NW1, L2I",
     "EventCount": 3,
-    "Latitude": 39.9971,
-    "Longitude": -74.997
+    "Latitude": 40.0308,
+    "Longitude": -74.9081
   },
   {
     "Date": "2027-06-26",
@@ -8627,8 +8644,8 @@ const TRIALS_DATA =
     "EventLink": "https://www.outsidetheboxdogtraining.com/events",
     "TrialTypes": "ELT, NW2",
     "EventCount": 2,
-    "Latitude": 44.8264,
-    "Longitude": -93.0682
+    "Latitude": 44.8463,
+    "Longitude": -93.0343
   },
   {
     "Date": "2027-06-29",
@@ -8637,8 +8654,8 @@ const TRIALS_DATA =
     "EventLink": "https://ev-ryearthdog.com/",
     "TrialTypes": "ELT-P, NW2, NW1, L1I, L2C",
     "EventCount": 5,
-    "Latitude": 40.0519,
-    "Longitude": -74.9899
+    "Latitude": 39.9661,
+    "Longitude": -74.9111
   },
   {
     "Date": "2027-07-02",
@@ -8647,8 +8664,8 @@ const TRIALS_DATA =
     "EventLink": "https://shamrockpotofgoldk9scenter.com/",
     "TrialTypes": "ELT-P, NW3, ELT-S, NW2",
     "EventCount": 4,
-    "Latitude": 42.1961,
-    "Longitude": -72.879
+    "Latitude": 42.2422,
+    "Longitude": -72.91
   },
   {
     "Date": "2027-07-24",
@@ -8657,8 +8674,18 @@ const TRIALS_DATA =
     "EventLink": "https://www.sniffingminpin.com/",
     "TrialTypes": "NW3, ELT",
     "EventCount": 2,
-    "Latitude": 44.9526,
-    "Longitude": -92.9587
+    "Latitude": 44.9169,
+    "Longitude": -92.9004
+  },
+  {
+    "Date": "2027-08-07",
+    "Location": "Pillager, MN",
+    "Host": "Nose 2 Tail Dog Training, LLC",
+    "EventLink": "https://nose2tail.net/",
+    "TrialTypes": "NW1, NW2, NW3",
+    "EventCount": 3,
+    "Latitude": 46.3159,
+    "Longitude": -94.4994
   },
   {
     "Date": "2027-08-21",
@@ -8667,8 +8694,8 @@ const TRIALS_DATA =
     "EventLink": "http://mountaindogs.org",
     "TrialTypes": "NW3, NW2, NW1, L1C",
     "EventCount": 4,
-    "Latitude": 39.2338,
-    "Longitude": -105.2215
+    "Latitude": 39.3022,
+    "Longitude": -105.2688
   },
   {
     "Date": "2027-08-21",
@@ -8677,8 +8704,8 @@ const TRIALS_DATA =
     "EventLink": "https://nwk9sniffers.org/",
     "TrialTypes": "NW3, L2C, L1E",
     "EventCount": 3,
-    "Latitude": 47.4955,
-    "Longitude": -121.7361
+    "Latitude": 47.4754,
+    "Longitude": -121.7989
   },
   {
     "Date": "2027-09-05",
@@ -8687,18 +8714,18 @@ const TRIALS_DATA =
     "EventLink": "https://noseworkbreakfastclub.com/our-events/",
     "TrialTypes": "NW3, ELT",
     "EventCount": 2,
-    "Latitude": 46.6123,
-    "Longitude": -112.0374
+    "Latitude": 46.6086,
+    "Longitude": -112.0364
   },
   {
-    "Date": "2027-09-11",
+    "Date": "2027-09-10",
     "Location": "Bantam, CT",
     "Host": "Waggin' Work",
     "EventLink": "https://www.wagginwork.com/",
     "TrialTypes": "NW3, ELT, ELT-P",
     "EventCount": 3,
-    "Latitude": 41.7701,
-    "Longitude": -73.2764
+    "Latitude": 41.7179,
+    "Longitude": -73.2289
   },
   {
     "Date": "2027-09-11",
@@ -8707,8 +8734,8 @@ const TRIALS_DATA =
     "EventLink": "https://www.k9inscentives.com/",
     "TrialTypes": "NW1, NW2",
     "EventCount": 2,
-    "Latitude": 39.8944,
-    "Longitude": -74.8146
+    "Latitude": 39.8634,
+    "Longitude": -74.8036
   },
   {
     "Date": "2027-09-17",
@@ -8717,8 +8744,8 @@ const TRIALS_DATA =
     "EventLink": "https://everydognosework.com/trials",
     "TrialTypes": "NW3, NW2, ELT-S, L2E",
     "EventCount": 4,
-    "Latitude": 43.0539,
-    "Longitude": -83.6895
+    "Latitude": 43.047,
+    "Longitude": -83.7162
   },
   {
     "Date": "2027-09-17",
@@ -8727,8 +8754,8 @@ const TRIALS_DATA =
     "EventLink": "http://www.yourdogsplace.com/",
     "TrialTypes": "ELT, L2V, ELT-S, EST",
     "EventCount": 4,
-    "Latitude": 41.9232,
-    "Longitude": -75.6904
+    "Latitude": 41.8503,
+    "Longitude": -75.7549
   },
   {
     "Date": "2027-09-18",
@@ -8737,8 +8764,8 @@ const TRIALS_DATA =
     "EventLink": "https://www.nose-it-all.com/",
     "TrialTypes": "NW3, ELT",
     "EventCount": 2,
-    "Latitude": 40.741,
-    "Longitude": -79.5308
+    "Latitude": 40.7452,
+    "Longitude": -79.5205
   },
   {
     "Date": "2027-09-25",
@@ -8747,8 +8774,8 @@ const TRIALS_DATA =
     "EventLink": "https://www.noseworkaddictsllc.com/",
     "TrialTypes": "ELT, ELT-P",
     "EventCount": 2,
-    "Latitude": 41.6158,
-    "Longitude": -81.3911
+    "Latitude": 41.6403,
+    "Longitude": -81.4847
   },
   {
     "Date": "2027-10-29",
@@ -8757,8 +8784,8 @@ const TRIALS_DATA =
     "EventLink": "https://pawsplustraining.com/",
     "TrialTypes": "NW3, NW1, NW2, ELT",
     "EventCount": 4,
-    "Latitude": 37.8829,
-    "Longitude": -78.287
+    "Latitude": 37.861,
+    "Longitude": -78.2518
   },
   {
     "Date": "2027-10-30",
@@ -8767,8 +8794,8 @@ const TRIALS_DATA =
     "EventLink": "https://www.nose-it-all.com/",
     "TrialTypes": "NW3, ELT",
     "EventCount": 2,
-    "Latitude": 40.2039,
-    "Longitude": -79.7364
+    "Latitude": 40.1513,
+    "Longitude": -79.7193
   },
   {
     "Date": "2027-11-06",
@@ -8777,8 +8804,8 @@ const TRIALS_DATA =
     "EventLink": "https://www.nmcsw.com/",
     "TrialTypes": "NW3, L2C, NW2",
     "EventCount": 3,
-    "Latitude": 35.0357,
-    "Longitude": -106.6019
+    "Latitude": 35.1272,
+    "Longitude": -106.6311
   },
   {
     "Date": "2027-11-27",
@@ -8787,8 +8814,8 @@ const TRIALS_DATA =
     "EventLink": "http://www.siriusk9solutions.net/",
     "TrialTypes": "NW3, ELT",
     "EventCount": 2,
-    "Latitude": 40.6473,
-    "Longitude": -74.8421
+    "Latitude": 40.6789,
+    "Longitude": -74.8515
   },
   {
     "Date": "2027-11-27",
@@ -8797,8 +8824,8 @@ const TRIALS_DATA =
     "EventLink": "https://www.sniffhappenstx.com/",
     "TrialTypes": "L1E, L2E, NW3",
     "EventCount": 3,
-    "Latitude": 29.7233,
-    "Longitude": -98.1169
+    "Latitude": 29.6912,
+    "Longitude": -98.1522
   }
 ]
 ;
